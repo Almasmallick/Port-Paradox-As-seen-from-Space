@@ -1,0 +1,37 @@
+port_key,fy_or_period,figure,value,unit,source_document,page,note
+ALL,2005-2019,DEA (BCC-VRS) average efficiency across 13 major ports,0.39,score 0-1,Research/143141.pdf (Detwal & Agrawal),6,relative to sample frontier
+KPL,2005-2019,DEA average efficiency,0.83,score 0-1,Research/143141.pdf,6,highest in sample
+PPA,2005-2019,DEA average efficiency,0.75,score 0-1,Research/143141.pdf,6,
+CoPA,2005-2019,DEA average efficiency,0.66,score 0-1,Research/143141.pdf,6,
+ChPA,2005-2019,DEA average efficiency,0.64,score 0-1,Research/143141.pdf,6,
+NMPA,2005-2019,DEA average efficiency,0.59,score 0-1,Research/143141.pdf,6,
+ChPA,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.318 -> 0.569 (+78.9%),score,Research/143141.pdf,6,
+CoPA,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.439 -> 0.619 (+40.9%),score,Research/143141.pdf,6,
+DPA,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.129 -> 0.170 (+31.8%),score,Research/143141.pdf,6,lowest in sample
+HDC,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.168 -> 0.392 (+133.2%),score,Research/143141.pdf,6,largest improvement
+JNPA,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.540 -> 0.520 (-3.7%),score,Research/143141.pdf,6,only decline
+KPL,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.766 -> 0.826 (+7.8%),score,Research/143141.pdf,6,
+KDS,2005-14 vs 2015-19,DEA avg efficiency pre/post 2014,0.251 -> 0.387 (+54.6%),score,Research/143141.pdf,6,
+JNPA,2007,DEA slack: labour reducible by,557,employees,Research/143141.pdf,8,theta=0.68
+CoPA,2017,DEA slack: labour reducible by,735,employees,Research/143141.pdf,8,theta=0.6
+DPA,FY2021-22,Capacity / traffic / utilisation,267 / 127 / 48,MT / MT / %,Research/CRISIL-Report-Study-on-ports-sector-in-India-v2.pdf,32,cross-check vs BPS
+PPA,FY2021-22,Capacity / traffic / utilisation,249 / 116 / 47,MT / MT / %,Research/CRISIL...pdf,32,
+JNPA,FY2021-22,Capacity / traffic / utilisation,139 / 76 / 55,MT / MT / %,Research/CRISIL...pdf,32,
+ChPA,FY2021-22,Capacity / traffic / utilisation,135 / 49 / 36,MT / MT / %,Research/CRISIL...pdf,32,
+VPA,FY2021-22,Capacity / traffic / utilisation,134 / 69 / 51,MT / MT / %,Research/CRISIL...pdf,32,
+VOCPA,FY2021-22,Capacity / traffic / utilisation,111 / 34 / 31,MT / MT / %,Research/CRISIL...pdf,32,
+NMPA,FY2021-22,Capacity / traffic / utilisation,105 / 39 / 38,MT / MT / %,Research/CRISIL...pdf,32,
+KPL,FY2021-22,Capacity / traffic / utilisation,91 / 39 / 43,MT / MT / %,Research/CRISIL...pdf,32,
+SMP,FY2021-22,Capacity / traffic / utilisation,83 / 58 / 71,MT / MT / %,Research/CRISIL...pdf,32,
+CoPA,FY2021-22,Capacity / traffic / utilisation,79 / 35 / 44,MT / MT / %,Research/CRISIL...pdf,32,
+MbPA,FY2021-22,Capacity / traffic / utilisation,79 / 60 / 76,MT / MT / %,Research/CRISIL...pdf,32,
+MoPA,FY2021-22,Capacity / traffic / utilisation,63 / 18 / 29,MT / MT / %,Research/CRISIL...pdf,32,
+ALL,FY2021-22,Capacity / traffic / utilisation,1535 / 720 / 47,MT / MT / %,Research/CRISIL...pdf,32,
+DPA,latest,Tank farm capacity,3486000,KL,Research/CRISIL...pdf,48,
+PPA,latest,Tank farm capacity,2487981,KL,Research/CRISIL...pdf,48,
+JNPA,latest,Tank farm capacity,1534686,KL (186 tanks),Research/CRISIL...pdf,48,
+ALL,latest,Projects at major ports: total / completed / under implementation / planning,168 (Rs 64181 cr) / 110 (Rs 28041 cr) / 27 (Rs 16500 cr) / 31 (Rs 19639 cr),projects (Rs crore),Research/1794477526_Ports-August-2026.pdf (IBEF),14,
+ALL,2010-11 vs 2021-22,Capacity utilisation of major ports fell from 85% (2000-01) to 45% (2021-22),85 -> 45,%,Research/DP-300-Prabir-De-and-Arpirt-Barman_1.pdf (RIS),6,
+ALL,2000-01 vs 2021-22,Average TRT all major ports,101.76 -> 53.34,hours,Research/DP-300...pdf (RIS),7,
+ALL,1990-91 vs 2021-22,Average OSBD all major ports,3372 -> 21002,tonnes,Research/DP-300...pdf (RIS),7,
+VPA,FY2021-22,Cargo handled as printed in RIS Table 1,69.30,MT,Research/DP-300...pdf (RIS),6,BPS FY2024-25 Table 3.2.2 prints 69.03: likely digit swap in RIS

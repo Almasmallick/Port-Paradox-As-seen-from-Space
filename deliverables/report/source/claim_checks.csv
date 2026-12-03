@@ -1,0 +1,80 @@
+check_id,claim,claimed,recomputed,abs_diff,tolerance,status,source,period
+A1-1,Major-port cargo FY2010-11 (MT),570.1,570.09,0.01,0.05,PASS,port_year_panel ALL,FY2010-11
+A1-2,Major-port cargo FY2024-25 (MT),854.9,854.86,0.04,0.05,PASS,port_year_panel ALL,FY2024-25
+A1-3,CAGR 14y (%),2.94,2.936,0.004,0.01,PASS,port_year_panel ALL,FY2010-11..FY2024-25
+A1-4,CAGR pre-COVID 9y (%),2.39,2.387,0.003,0.01,PASS,port_year_panel ALL,FY2010-11..FY2019-20
+A1-5,CAGR recent 5y (%),3.93,3.932,0.002,0.01,PASS,port_year_panel ALL,FY2019-20..FY2024-25
+A1-6,Major share of all-India cargo FY2010-11 (%),64.4,64.383,0.017,0.05,PASS,port_year_panel ALL/INDIA,FY2010-11
+A1-7,Major share of all-India cargo FY2024-25 (%),53.5,53.52,0.02,0.05,PASS,port_year_panel ALL/INDIA,FY2024-25
+A1-8,Non-major CAGR (%),6.31,6.306,0.004,0.01,PASS,INDIA - ALL,FY2010-11..FY2024-25
+A1-9,Major share of all-India increase (%),40.0,40.006,0.006,0.05,PASS,"INDIA, ALL",FY2010-11..FY2024-25
+A1-10,12-port cargo increase (MT),284.8,284.78,0.02,0.1,PASS,port_year_panel ports,FY2010-11..FY2024-25
+A1-11,Paradip + Deendayal share of increase (%),57.1,57.114,0.014,0.1,PASS,port_year_panel,FY2010-11..FY2024-25
+A1-KPL,KPL cargo CAGR 14y (%),11.16,11.158,0.002,0.01,PASS,port_year_panel,FY2010-11..FY2024-25
+A1-PPA,PPA cargo CAGR 14y (%),7.31,7.307,0.003,0.01,PASS,port_year_panel,FY2010-11..FY2024-25
+A1-MoPA,MoPA cargo CAGR 14y (%),-7.0,-6.998,0.002,0.01,PASS,port_year_panel,FY2010-11..FY2024-25
+A1-ChPA,ChPA cargo CAGR 14y (%),-0.8,-0.795,0.005,0.01,PASS,port_year_panel,FY2010-11..FY2024-25
+A1-12,Container cargo all major FY2024-25 (MT),193.52,193.52,0.0,0.01,PASS,port_year_panel ALL,FY2024-25
+A2-1,ALL TRT old def. start (h),127.0,126.96,0.04,0.05,PASS,A2_TRT_period_change,FY2010-11
+A2-2,ALL TRT old def. end (h),65.5,65.52,0.02,0.05,PASS,A2_TRT_period_change,FY2018-19
+A2-3,ALL TRT old-def trend (%/yr),-7.2,-7.229,0.029,0.05,PASS,A2_TRT_period_change,old def.
+A2-4,ALL TRT revised start (h),50.9,50.88,0.02,0.05,PASS,A2_TRT_period_change,FY2019-20
+A2-5,ALL TRT revised end (h),58.6,58.58,0.02,0.05,PASS,A2_TRT_period_change,FY2024-25
+A2-6,DPA TRT revised start (h),61.0,60.96,0.04,0.05,PASS,A2_TRT_period_change,FY2019-20
+A2-7,DPA TRT revised end (h),125.8,125.84,0.04,0.05,PASS,A2_TRT_period_change,FY2024-25
+A2-8,JNPA TRT revised end (h),26.4,26.35,0.05,0.05,PASS,A2_TRT_period_change,FY2024-25
+A2-9,PPA TRT revised end (h),44.9,44.88,0.02,0.05,PASS,A2_TRT_period_change,FY2024-25
+A2-10,ALL TRT step at definition break (%),-22.3,-22.344,0.044,0.1,PASS,port_year_panel ALL,FY2018-19->FY2019-20
+A2-11,ALL PBDT FY2024-25 (h),23.55,23.55,0.0,0.01,PASS,port_year_panel ALL,FY2024-25
+A2-12,DPA PBDT FY2024-25 (h),68.8,68.78,0.02,0.05,PASS,port_year_panel DPA,FY2024-25
+A2-13,ALL OSBD 2-yr avg FY2010-12 (t),9858.0,9857.5,0.5,1.0,PASS,port_year_panel ALL,FY2010-12
+A2-14,ALL OSBD 2-yr avg FY2017-19 (t),21210.0,21210.0,0.0,1.0,PASS,port_year_panel ALL,FY2017-19
+B-1,SUM12 operating income FY2010-11 nominal (Rs cr),7577.0,7576.84,0.16,1.0,PASS,B1_revenue_trends,FY2010-11
+B-2,SUM12 operating income FY2024-25 (Rs cr),21243.0,21243.33,0.33,1.0,PASS,B1_revenue_trends,FY2024-25
+B-3,SUM12 nominal income CAGR (%),7.6,7.642,0.042,0.05,PASS,B1_revenue_trends,FY2010-11..FY2024-25
+B-4,SUM12 real income CAGR (%),3.0,2.961,0.039,0.05,PASS,B1_revenue_trends,FY2010-11..FY2024-25
+B-5,SUM12 real revenue per tonne FY2010-11 (Rs),247.7,247.65,0.049,0.05,PASS,B1_revenue_per_tonne,FY2010-11
+B-6,SUM12 real revenue per tonne FY2024-25 (Rs),248.5,248.498,0.002,0.05,PASS,B1_revenue_per_tonne,FY2024-25
+B-7,SUM12 real opex per tonne FY2010-11 (Rs),160.0,160.289,0.289,0.5,PASS,B3 + B1 deflator,FY2010-11
+B-8,SUM12 real opex per tonne FY2024-25 (Rs),105.0,105.387,0.387,0.5,PASS,B3 + B1 deflator,FY2024-25
+B-9,SUM12 operating ratio 2-yr avg FY2010-12 (%),65.9,65.895,0.005,0.05,PASS,B3_operating_ratio,FY2010-12
+B-10,SUM12 operating ratio 2-yr avg FY2023-25 (%),42.6,42.634,0.034,0.05,PASS,B3_operating_ratio,FY2023-25
+B-11,Mumbai loss years (of 15),11.0,11.0,0.0,0.0,PASS,B4_surplus_and_profitability,FY2010-11..FY2024-25
+C-1,System utilisation FY2024-25 (%),50.9,50.857,0.043,0.05,PASS,C1_capacity_vs_cargo_growth,FY2024-25
+C-2,System headroom FY2024-25 (MT),826.0,826.07,0.07,0.5,PASS,C1_capacity_vs_cargo_growth,FY2024-25
+C-MbPA,MbPA utilisation 2-yr avg FY2023-25 (%),79.7,79.706,0.006,0.05,PASS,C1_capacity_vs_cargo_growth,FY2023-25
+C-SMP,SMP utilisation 2-yr avg FY2023-25 (%),70.1,70.092,0.007,0.05,PASS,C1_capacity_vs_cargo_growth,FY2023-25
+C-JNPA,JNPA utilisation 2-yr avg FY2023-25 (%),61.0,60.993,0.007,0.05,PASS,C1_capacity_vs_cargo_growth,FY2023-25
+C-MoPA,MoPA utilisation 2-yr avg FY2023-25 (%),30.6,30.568,0.032,0.05,PASS,C1_capacity_vs_cargo_growth,FY2023-25
+D-1,"Official overseas cargo CAGR, 11 geographies (%)",5.78,5.78,0.0,0.01,PASS,D2_cargo_growth_agreement,FY2020-21..FY2024-25
+D-2,"PortWatch trade CAGR, 11 geographies (%)",5.84,5.844,0.003,0.01,PASS,D2_cargo_growth_agreement,FY2020-21..FY2024-25
+D-3,DPA PortWatch/official ratio (mean),0.315,0.315,0.0,0.001,PASS,D2_cargo_growth_agreement,FY2020-21..FY2024-25
+D-4,Paradip coastal share of FY2020-25 increase (%),92.0,92.248,0.248,0.5,PASS,port_year_panel PPA,FY2020-21..FY2024-25
+E-1,FY2029-30 central (MT),946.2,946.215,0.015,0.05,PASS,E3_aggregate_cargo_forecast,FY2029-30
+E-2,FY2029-30 80% low (MT),884.0,884.067,0.067,0.5,PASS,E3_aggregate_cargo_forecast,FY2029-30
+E-3,FY2029-30 80% high (MT),1091.0,1090.822,0.178,0.5,PASS,E3_aggregate_cargo_forecast,FY2029-30
+E-4,Forecast CAGR FY2024-25..FY2029-30 (%),2.05,2.051,0.001,0.01,PASS,E3 + panel,FY2024-25..FY2029-30
+E-MbPAc,MbPA projected utilisation FY2029-30 central (%),79.0,79.341,0.341,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-MbPAh,MbPA projected utilisation FY2029-30 80% high (%),104.0,104.073,0.073,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-JNPAc,JNPA projected utilisation FY2029-30 central (%),70.0,69.959,0.041,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-JNPAh,JNPA projected utilisation FY2029-30 80% high (%),100.0,100.026,0.026,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-SMPc,SMP projected utilisation FY2029-30 central (%),69.0,68.749,0.251,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-SMPh,SMP projected utilisation FY2029-30 80% high (%),83.0,83.08,0.08,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-KPLc,KPL projected utilisation FY2029-30 central (%),64.0,63.678,0.322,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-KPLh,KPL projected utilisation FY2029-30 80% high (%),105.0,104.686,0.314,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-PPAc,PPA projected utilisation FY2029-30 central (%),63.0,63.365,0.365,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-PPAh,PPA projected utilisation FY2029-30 80% high (%),71.0,70.758,0.242,0.5,PASS,E5_capacity_adequacy,FY2029-30
+E-5,System projected utilisation FY2029-30 (%),56.0,56.291,0.291,0.5,PASS,E5_capacity_adequacy,FY2029-30
+F-1,Plan vs actual gap (MT),740.2,740.21,0.01,0.05,PASS,S03 p36; panel ALL,plan FY2025-26 vs actual FY2024-25
+F-2,Major share FY2007-08 (%),70.24,70.236,0.004,0.01,PASS,S03 p2,FY2007-08
+F-3,Constant-share counterfactual (MT),1121.9,1121.866,0.034,0.1,PASS,calculated,FY2024-25
+F-4,Share-shift component (%),36.0,36.072,0.072,0.5,PASS,calculated,
+F-5,Slower-growth component (%),64.0,63.928,0.072,0.5,PASS,calculated,
+F-6,Plan implied CAGR (%),6.43,6.434,0.004,0.01,PASS,calculated,FY2007-08..FY2025-26
+F-7,Actual major CAGR since FY2007-08 (%),2.98,2.977,0.003,0.01,PASS,calculated,FY2007-08..FY2024-25
+F-8,Actual all-India CAGR since FY2007-08 (%),4.64,4.637,0.003,0.01,PASS,calculated,FY2007-08..FY2024-25
+F-9,All-India cargo FY2024-25 (MT),1597.27,1597.27,0.0,0.01,PASS,port_year_panel INDIA,FY2024-25
+F-10,Mumbai deficit before tax = op. surplus + F&M income - F&M expenditure (Rs cr),-1031.73,-1031.73,0.0,0.01,PASS,F2_mumbai_fy2025_bridge,FY2024-25
+F-11,Retirement charges / operating surplus (x),1.83,1.834,0.004,0.005,PASS,F2_mumbai_fy2025_bridge,FY2024-25
+F-12,Pension + gratuity charges (Rs cr),2493.71,2493.71,0.0,0.01,PASS,F2_mumbai_fy2025_bridge,FY2024-25
+F-13,Schedule XII components sum to total (Rs cr),2761.29,2761.29,0.0,0.01,PASS,F2_mumbai_fy2025_bridge,FY2024-25

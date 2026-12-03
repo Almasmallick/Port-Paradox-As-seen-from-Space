@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Port Paradox, Seen from Space</title>
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+<!-- ===================== COVER ===================== -->
+<section class="cover">
+  <img class="cover-img" src="../assets/cover_main_pixabay.jpg" alt="">
+  <div class="cover-shade"></div>
+  <div class="cover-top">
+    <div class="cover-kicker">Research report · November 2026</div>
+    <h1 class="cover-title">The Port Paradox,<br>Seen from Space</h1>
+    <div class="cover-sub">India's Major Ports: Growth, Efficiency, Financial Strength and the Road to 2030</div>
+  </div>
+  <div class="cover-bottom">
+    <div class="cover-q">Are India's major ports converting cargo growth into competitiveness, and what must change before 2030?</div>
+    <div class="cover-row">
+      <div class="cover-meta"><span class="cover-by">Independent study conducted by</span><br><span class="cover-name">Almas Uddin Mallick</span><br>Evidence base: MoPSW Basic Port Statistics FY2010-11 to FY2024-25 · IMF PortWatch satellite-AIS data · port annual accounts</div>
+    </div>
+    <div class="cover-credit">Cover photograph: harbour at dusk, Tenerife (Canary Islands), by zlapane_chwile on Pixabay (image 10088999), Pixabay Content License. Used as an illustration; it does not show an Indian port. See Appendix E.</div>
+  </div>
+</section>
+
+<!-- ===================== COPYRIGHT / DISCLAIMER ===================== -->
+<section class="front plain">
+  <div class="imprint">
+    <h3>About this report</h3>
+    <p>This report answers one research question with three kinds of evidence: official port statistics published by the Ministry of Ports, Shipping and Waterways (MoPSW), an independent satellite-derived activity series from the International Monetary Fund's PortWatch platform, and a small number of official accounts and planning documents. All calculations were carried out in a documented Python notebook on a cleaned and audited copy of the official data. Every number in the text traces to an analytical table listed in Appendix E.</p>
+    <h3>How to read the evidence</h3>
+    <p>Statements carry one of five labels where the distinction matters: <span class="tag pd">Project data</span> (reported or calculated from the official or PortWatch series), <span class="tag ext">External evidence</span> (an identified official or institutional source), <span class="tag inf">Inference</span> (a reasoned interpretation the data support but do not prove), <span class="tag hyp">Hypothesis</span> (a candidate explanation not tested) and <span class="tag rec">Recommendation</span>. Associations are not causal claims. Forecasts are conditional extrapolations, not predictions of policy outcomes.</p>
+    <h3>Conventions</h3>
+    <p>Financial years run April to March (FY2024-25 = 1 April 2024 to 31 March 2025). MT = million tonnes. Money is in Indian rupees crore (Rs cr; 1 crore = 10 million). <em>Real</em> values are in constant FY2024-25 rupees, deflated with the World Bank GDP deflator for India; <em>nominal</em> values are as printed. CAGR periods are stated with each figure. "System" means the sum of the 12 major port authorities unless noted.</p>
+    <h3>Disclaimer</h3>
+    <p>This is an independent research publication prepared for academic evaluation and portfolio purposes. It is not affiliated with, commissioned by or endorsed by MoPSW, the Indian Ports Association, any port authority, the IMF or the World Bank. Satellite-derived estimates are modelled by their publisher and are used here as a diagnostic, not as ground truth. Nothing in this report is investment advice.</p>
+    <h3>Data acknowledgements</h3>
+    <p>Port statistics: MoPSW, <em>Basic Port Statistics of India</em>. Satellite-AIS activity: IMF PortWatch (sources as stated by PortWatch: Kpler; UN Global Platform; IMF PortWatch). GDP deflator: World Bank, World Development Indicators (underlying data: MoSPI national accounts). Financial accounts: Mumbai Port Authority, <em>Annual Accounts 2024-25</em>.</p>
+    <p class="small">© 2026 Almas Uddin Mallick. Text and original exhibits may be quoted with attribution. Underlying data remain subject to their publishers' terms.</p>
+  </div>
+</section>
+
+<!-- ===================== CONTENTS ===================== -->
+<section class="front" id="contents">
+  <h2 class="fm-title">Contents</h2>
+  {{TOC}}
+</section>
+
+<section class="front">
+  <h2 class="fm-title">Exhibits and tables</h2>
+  {{LOX}}
+</section>
+
+<section class="front">
+  <h2 class="fm-title">Abbreviations</h2>
+  <table class="abbr">
+    <tr><td>AIS</td><td>Automatic Identification System (ship transponder data)</td><td>MbPA</td><td>Mumbai Port Authority</td></tr>
+    <tr><td>BPS</td><td><em>Basic Port Statistics of India</em> (MoPSW, annual)</td><td>MoPA</td><td>Mormugao Port Authority</td></tr>
+    <tr><td>CAGR</td><td>Compound annual growth rate</td><td>MoPSW</td><td>Ministry of Ports, Shipping and Waterways</td></tr>
+    <tr><td>ChPA</td><td>Chennai Port Authority</td><td>MPA Act</td><td>Major Port Authorities Act, 2021</td></tr>
+    <tr><td>CoPA</td><td>Cochin Port Authority</td><td>MT</td><td>Million tonnes</td></tr>
+    <tr><td>DEA</td><td>Data envelopment analysis</td><td>NMPA</td><td>New Mangalore Port Authority</td></tr>
+    <tr><td>DFC</td><td>Dedicated freight corridor (rail)</td><td>OSBD</td><td>Output per ship-berth-day (tonnes)</td></tr>
+    <tr><td>DPA</td><td>Deendayal Port Authority (Kandla)</td><td>PBDT</td><td>Pre-berthing detention time (waiting before berthing)</td></tr>
+    <tr><td>DPE / DPD</td><td>Direct port entry / delivery</td><td>PCS</td><td>Port community system</td></tr>
+    <tr><td>FY</td><td>Financial year (April–March)</td><td>POL</td><td>Petroleum, oil and lubricants</td></tr>
+    <tr><td>HDC</td><td>Haldia Dock Complex (part of SMP)</td><td>PPA</td><td>Paradip Port Authority</td></tr>
+    <tr><td>IPA</td><td>Indian Ports Association</td><td>PPP</td><td>Public-private partnership</td></tr>
+    <tr><td>JNPA</td><td>Jawaharlal Nehru Port Authority</td><td>PW</td><td>IMF PortWatch</td></tr>
+    <tr><td>KDS</td><td>Kolkata Dock System (part of SMP)</td><td>SMP</td><td>Syama Prasad Mookerjee Port, Kolkata (KDS + HDC)</td></tr>
+    <tr><td>KPL</td><td>Kamarajar Port Limited (Ennore)</td><td>SUM12</td><td>Sum of the 12 major port authorities (calculated)</td></tr>
+    <tr><td>MAKV 2047</td><td>Maritime Amrit Kaal Vision 2047 (MoPSW)</td><td>TRT</td><td>Turnaround time (hours)</td></tr>
+    <tr><td>WAPE</td><td>Weighted absolute percentage error</td><td>VOCPA</td><td>V.O. Chidambaranar Port Authority (Tuticorin)</td></tr>
+    <tr><td>WDI</td><td>World Development Indicators (World Bank)</td><td>VPA</td><td>Visakhapatnam Port Authority</td></tr>
+  </table>
+</section>
+
+<!-- ===================== EXECUTIVE SUMMARY ===================== -->
+<section class="front" id="executive-summary">
+  <div class="eyebrow">Executive summary</div>
+  <h1 class="es-head">India's major ports are converting growth into scale, not yet into competitiveness</h1>
+  <p class="lead">Between FY2010-11 and FY2024-25 the 12 major port authorities handled half as much cargo again, ran far leaner and turned ships round much faster. Yet the national market grew faster still, the efficiency gains belong mostly to the years before FY2019-20, and the financial gains came from cutting cost per tonne rather than from growth. Satellite data confirm the system's growth but not every port's.</p>
+  <div class="hero">
+    <div><div class="hero-n">855 MT</div><div class="hero-l">Major-port cargo in FY2024-25, up from 570 MT in FY2010-11 (2.9% a year)</div></div>
+    <div><div class="hero-n">64% → 54%</div><div class="hero-l">Major ports' share of all-India cargo, FY2010-11 to FY2024-25</div></div>
+    <div><div class="hero-n">66% → 43%</div><div class="hero-l">Operating ratio (cost per rupee of operating income), while real revenue per tonne stayed flat</div></div>
+  </div>
+  <h3 class="es-sub">What we found</h3>
+  <ol class="findings">
+    <li><b>Growth is real but slower than the market, and concentrated.</b> Cargo rose 2.9% a year (3.9% since FY2019-20); non-major ports grew 6.3% a year and took 60% of India's cargo increase. Paradip and Deendayal delivered 57% of the 12-port increase.</li>
+    <li><b>Operational gains stalled after FY2019-20.</b> Under the old definition, system turnaround time fell from 127 to 66 hours (FY2010-11 to FY2018-19). Under the revised definition it moved from 51 to 59 hours (FY2019-20 to FY2024-25). The two series cannot be joined. Only Paradip now combines clear growth with clear operational improvement.</li>
+    <li><b>Deendayal is the outlier.</b> Its turnaround time doubled (61 to 126 hours) while it remained one of the strongest ports financially and used only about half its stated capacity. The cause is not identified.</li>
+    <li><b>Financial strength came from cost discipline, not pricing power.</b> Real revenue per tonne was Rs 248 at both ends of the period; real operating cost per tonne fell 34%. Ports with weak cargo growth improved their ratios as much as fast growers.</li>
+    <li><b>Legacy costs absorb operating gains in places.</b> In FY2024-25 Mumbai's pension and gratuity charges were 1.83 times its operating surplus, producing a Rs 1,032 crore deficit before tax.</li>
+    <li><b>Capacity is a local, not a national, constraint.</b> The system used 51% of stated capacity in FY2024-25; Mumbai (80%), Kolkata (70%) and JNPA (61%) are tight (two-year averages).</li>
+    <li><b>From space, the system checks out.</b> PortWatch's satellite-derived trade estimate grows at the same rate as official overseas cargo (5.8% a year, FY2020-21 to FY2024-25), but agrees on direction in only 70% of port-years and sees about a third of Deendayal's overseas tonnes.</li>
+    <li><b>The 2030 outlook is growth with local pressure.</b> On historical trends cargo reaches about 946 MT in FY2029-30 (80% range 884–1,091 MT). With today's capacity, five ports pass 60% utilisation while the system stays near 56%.</li>
+    <li><b>Long-range plans have missed before.</b> The c.2008 Perspective Plan expected 1,595 MT at major ports by 2025-26. Assuming major ports had kept their FY2007-08 share, about two-thirds of the 740 MT gap reflects a national market that grew slower than assumed and one-third share lost to non-major ports.</li>
+  </ol>
+</section>
+
+<section class="front">
+  <div class="implic">
+    <h3>What this means</h3>
+    <div class="implic-grid">
+      <div><h4>For MoPSW and IPA</h4><p>Fix measurement first: a published data dictionary, bridges across definition changes, a correction log and a split of PPP and authority cargo and capacity. Without these, efficiency claims cannot be checked.</p></div>
+      <div><h4>For port authorities</h4><p>Target non-port-account waiting through berth windows and cargo-readiness rules; at Deendayal, diagnose call-level delays before any capacity decision. Report operating and legacy-liability results separately.</p></div>
+      <div><h4>For investors and lenders</h4><p>Read major-port finances as cost-led, not price-led, and check below-the-line liabilities. Capacity pressure, and therefore investment need, is concentrated in the Mumbai–JNPA cluster, Kolkata, Kamarajar and Paradip.</p></div>
+    </div>
+  </div>
+  <h3 class="es-sub">The answer to the research question</h3>
+  <p><b>Partly, and mostly not through growth.</b> Cargo growth is confirmed independently from space at system level. Operational efficiency improved strongly up to FY2018-19 and has broadly stalled since. Financial strength improved almost everywhere, but through cost control, and it did not depend on growth. Strategically, the major ports are capturing a shrinking share of India's cargo. Satellite data corroborate the growth premise of the question; they cannot test the efficiency or financial findings.</p>
+  <h3 class="es-sub">What must change before 2030</h3>
+  <table class="tbl compact">
+    <thead><tr><th>Horizon</th><th>Priority actions</th><th>Lead</th></tr></thead>
+    <tbody>
+      <tr><td><b>Now (0–2 years)</b></td><td>Publish definitions, bridges and a PPP split (REC01) · Deendayal call-level diagnostic (REC02) · berth windows and cargo-readiness rules (REC03) · "use before build" at low-utilisation ports (REC05) · ring-fence Mumbai's legacy liabilities (REC06)</td><td>MoPSW, DPA, port authorities, MbPA</td></tr>
+      <tr><td><b>Plan now, build in stages (2–5 years)</b></td><td>Trigger-based Mumbai–JNPA capacity plan with Vadhavan as a separate scenario (REC04) · Kolkata restructuring (REC07) · coastal berths and rail-sea-rail economics (REC08) · commercial strategy and revenue-source reporting (REC09) · port-to-gate time at container gateways (REC10)</td><td>JNPA, SMP, MoPSW, port authorities</td></tr>
+      <tr><td><b>Pilot</b></td><td>Shore power where dwell is long; measure use, not installation (REC11)</td><td>Port authorities</td></tr>
+    </tbody>
+  </table>
+  <div class="box limits"><b>Coverage of the fourteen sub-questions.</b> Six are answered in full (Q1, Q2, Q3, Q4, Q5, Q9) and eight in part (Q6, Q7, Q8, Q10, Q11, Q12, Q13, Q14); none is left unanswered. Q8 (PPP terminals) and Q13 (capex) are answered for the samples that primary sources allow; see Table 1 and Chapter 17. Chapters 18 and 19 extend the outlook to 2047 and to resources from space.<br><b>What this report does not show.</b> It does not identify why Deendayal's turnaround time rose, why non-major ports win share, or whether Mumbai's losses in years other than FY2024-25 share the same cause. Its international comparisons rest on secondary sources. Its forecasts extrapolate history and hold capacity fixed.</div>
+</section>
+
+<section class="front" id="at-a-glance">
+  <div class="eyebrow">Key findings at a glance</div>
+  <h2 class="fm-title">Eight propositions and the strength of the evidence behind each</h2>
+  <table class="tbl glance">
+    <thead><tr><th style="width:4%">#</th><th style="width:36%">Proposition</th><th style="width:40%">Key evidence</th><th style="width:20%">Evidence strength</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>India's major ports are growing, but slower than the national market and unevenly</td><td>Cargo 570 → 855 MT; share 64.4% → 53.5%; PPA + DPA = 57% of increase</td><td><span class="str s3">Strong</span> printed totals, recomputed</td></tr>
+      <tr><td>2</td><td>Operational gains were broad to FY2018-19 and have largely stalled since; Deendayal is the outlier</td><td>TRT 127 → 66 h (old def.); 51 → 59 h (revised); DPA 61 → 126 h</td><td><span class="str s2">Moderate</span> 6 points in revised period</td></tr>
+      <tr><td>3</td><td>Financial strength improved through cost discipline, not pricing, and did not depend on growth</td><td>Real rev/t Rs 248 → 248; real opex/t −34%; ratio vs growth ρ = −0.19</td><td><span class="str s3">Strong</span> 15 years, reconciled</td></tr>
+      <tr><td>4</td><td>Capacity is not scarce for the system; pressure is local</td><td>System 51%; MbPA 80%, SMP 70%, JNPA 61%</td><td><span class="str s2">Moderate</span> capacity basis undefined</td></tr>
+      <tr><td>5</td><td>Satellite data confirm the system trend and expose port-level gaps</td><td>5.78% vs 5.84%/yr; 70% direction agreement</td><td><span class="str s3">Strong</span> system · <span class="str s1">Weak</span> port</td></tr>
+      <tr><td>6</td><td>FY2030 growth is plausible but slower, with wide uncertainty and local pressure</td><td>946 MT (884–1,091); five ports above 60%</td><td><span class="str s2">Moderate</span> conditional</td></tr>
+      <tr><td>7</td><td>International practice offers lessons to adapt, not templates</td><td>14 practices: 2 replicate, 9 adapt, 3 avoid</td><td><span class="str s1">Weak</span> secondary sources</td></tr>
+      <tr><td>8</td><td>The next phase needs measurement, operational discipline, legacy-finance repair and targeted investment</td><td>11 recommendations; 5 low-cost Tier 1 actions</td><td><span class="str s2">Moderate</span> derived from 1–7</td></tr>
+    </tbody>
+  </table>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Major ports handle more cargo every year, but a shrinking share of India's total</h4>
+    <div class="exh-sub">Cargo handled at major and non-major ports (MT) and major-port share of all-India cargo (%), FY2010-11 to FY2024-25</div>
+    <img src="../assets/fig_share.png" alt="">
+    <div class="note"><b>Note:</b> Non-major cargo = all-India total (BPS Table 3.1.1) minus major-port total (calculated). Shares are of tonnes handled.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics (editions FY2010-11 to FY2024-25); author's analysis (<code>port_year_panel.csv</code>).</div>
+  </figure>
+</section>
+
+<!-- ===================== CHAPTER 1 ===================== -->
+<section class="chapter" id="ch1">
+  <div class="ch-num">01</div>
+  <div class="ch-kicker">Introduction and research question</div>
+  <h1 class="ch-title">More cargo is not the same as a better port</h1>
+  <p class="ch-intro">This chapter sets out why the question matters, what the report asks, and how it reaches its answers.</p>
+</section>
+<section class="body">
+  <h2>The question began with a single port's accounts</h2>
+  <p>The project started from an observation made during a finance internship at the Visakhapatnam Port Authority: revenue had grown by about 13%, but costs had risen faster. If a growing port can become financially weaker, then cargo growth, the headline indicator of port success in India, says little on its own about whether a port is becoming more competitive. Competitiveness depends on what growth is converted into: faster ship turnaround, more productive berths, better cost cover and enough capacity in the right places.</p>
+  <p>India's 12 major port authorities make a good test case. They publish a long, consistent statistical series; their governance was reformed under the Major Port Authorities Act, 2021; and they compete with a fast-growing group of non-major ports, many of them private. Independent data now exist to check their reported activity: the IMF's PortWatch platform estimates port calls and trade volumes from ship-transponder (AIS) signals received by satellites.</p>
+  <h2>One research question, fourteen sub-questions</h2>
+  <div class="box rq"><b>Research question.</b> Are India's major ports converting cargo growth into operational efficiency and financial strength, and does independent satellite-derived activity data corroborate official reporting?</div>
+  <p>The project's scoping document set fourteen sub-questions (Q1–Q14). Not all of them can be answered with the data the project holds. Rather than stretch the evidence, the scope is narrowed where data are missing: a question is marked <b>partly answered</b> when only part of it is supported. Two questions first marked not answerable (Q8, Q13) were re-opened with new primary sources and are now answered for the samples those sources cover. No number in this report is estimated to fill a gap. Chapter 17 gives the answer to each question.</p>
+  <div class="tblwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">Six questions are fully answered and eight in part; none is left unanswered</h4>
+    <table class="tbl">
+      <thead><tr><th style="width:5%">#</th><th style="width:43%">Question</th><th style="width:30%">Coverage in this report</th><th style="width:10%">Status</th><th style="width:12%">Chapter</th></tr></thead>
+      <tbody>
+        <tr><td class="id">Q1</td><td>How much has cargo grown at each major port, and which ports and commodities drove it?</td><td>Full: port CAGRs, contributions, commodity mix</td><td><span class="st a">Answered</span></td><td>4</td></tr>
+        <tr><td class="id">Q2</td><td>Are major ports losing share (especially container cargo) to non-major ports?</td><td>Total-cargo share and container-tonne share (BPS Table 3.3.2, FY2012-13 onwards); TEU share not published</td><td><span class="st a">Answered</span></td><td>2, 4, 11, 17</td></tr>
+        <tr><td class="id">Q3</td><td>As cargo grew, were ships handled faster, and did pre-berthing detention and idle time improve?</td><td>Full: TRT (two definitions), PBDT, idle time, output per berth-day</td><td><span class="st a">Answered</span></td><td>5</td></tr>
+        <tr><td class="id">Q4</td><td>Is reported utilisation ahead of or behind productive capacity?</td><td>Utilisation vs operations and berth output; berth occupancy not analysed</td><td><span class="st a">Answered</span></td><td>7</td></tr>
+        <tr><td class="id">Q5</td><td>Has real revenue per tonne and the operating ratio kept pace with cargo growth, and how does cargo mix affect it?</td><td>Full for revenue and ratio; mix effect described, not decomposed</td><td><span class="st a">Answered</span></td><td>6</td></tr>
+        <tr><td class="id">Q6</td><td>Are costs rising faster than revenue, and is it operating or capital intensity?</td><td>Operating side answered; capital intensity not in the data</td><td><span class="st p">Partly</span></td><td>6</td></tr>
+        <tr><td class="id">Q7</td><td>Which ports are relatively efficient (DEA or partial productivity), and is inefficiency managerial or scale?</td><td>Partial productivity only; DEA not defensible, so managerial vs scale cannot be separated</td><td><span class="st p">Partly</span></td><td>3, 7</td></tr>
+        <tr><td class="id">Q8</td><td>Has private/PPP terminal participation improved productivity vs publicly operated berths?</td><td>JNPA container terminals: CAG audit 2010-15 and port data FY2024-26; mixed CAG results at three other ports; not causal</td><td><span class="st p">Partly</span></td><td>7</td></tr>
+        <tr><td class="id">Q9</td><td>How closely do PortWatch calls and volumes track official figures, and what do the gaps suggest?</td><td>Full, for FY2020-21 to FY2024-25</td><td><span class="st a">Answered</span></td><td>8</td></tr>
+        <tr><td class="id">Q10</td><td>What does higher-frequency PortWatch data reveal that annual statistics hide?</td><td>Daily zero-call runs only; monthly seasonality not analysed</td><td><span class="st p">Partly</span></td><td>8, 17</td></tr>
+        <tr><td class="id">Q11</td><td>How far do hinterland evacuation and post-clearance logistics, rather than quay capacity, constrain throughput?</td><td>Proxies (non-port waiting) and cited studies; no evacuation data</td><td><span class="st p">Partly</span></td><td>5, 13, 17</td></tr>
+        <tr><td class="id">Q12</td><td>Where will each port's cargo be by FY2030, will capacity be enough, and how sensitive is that to evacuation improvements?</td><td>Cargo and capacity answered to FY2029-30, scenarios to FY2046-47; connectivity sensitivity not modelled</td><td><span class="st p">Partly</span></td><td>9, 18</td></tr>
+        <tr><td class="id">Q13</td><td>What is the composition of recent capex (core vs non-core), and what productivity return is visible?</td><td>Port-level actual capex FY2018-19 to FY2024-25 (Notes on Demands for Grants via BPS Table 5.6); composition only for listed projects and an attributed press report</td><td><span class="st p">Partly</span></td><td>7</td></tr>
+        <tr><td class="id">Q14</td><td>What disruptions or long-run forces (chokepoints, climate, accidents, trade shifts, space resources) could change the FY2030 picture?</td><td>Cited outlooks, PortWatch disruption alerts, energy-transition scenarios to 2047 and a space-resources horizon scan</td><td><span class="st p">Partly</span></td><td>9, 18, 19</td></tr>
+      </tbody>
+    </table>
+    <div class="src"><b>Source:</b> project scoping document (<code>docs/SCOPE_AND_QUESTIONS.md</code>, Q1–Q14); author's assessment of coverage.</div>
+  </div>
+  <h2>Each chapter moves from question to implication</h2>
+  <p>Analytical chapters follow the same sequence: the question, the evidence, its interpretation and the implication. Each opens with key messages and closes with a short takeaway. Limitations are stated where they bite, not only at the end. The report deliberately builds no composite "port score": operational, financial and capacity performance are kept separate because the evidence shows they do not move together (Chapter 16).</p>
+  <div class="take"><b>Takeaway.</b> The report tests whether growth became competitiveness, using official data, an independent satellite cross-check and published accounts, and keeps what is measured, inferred and unknown visibly apart.</div>
+</section>
+
+<!-- ===================== CHAPTER 2 ===================== -->
+<section class="chapter" id="ch2">
+  <div class="ch-num">02</div>
+  <div class="ch-kicker">India's maritime and port-sector context</div>
+  <h1 class="ch-title">The 12 major ports still carry more than half of India's cargo, but their share has fallen</h1>
+  <ul class="km">
+    <li>Twelve major port authorities, governed under the Major Port Authorities Act, 2021, handled 855 MT in FY2024-25: 53.5% of India's port cargo, down from 64.4% in FY2010-11.</li>
+    <li>Much of the cargo at major ports is now handled by private terminal operators under a landlord model, which changes what the authorities' own accounts measure.</li>
+    <li>Coastal shipping is a large and growing part of major-port traffic (197 MT, 23%, in FY2024-25).</li>
+  </ul>
+</section>
+<section class="body">
+  <h2>Two classes of port with different rules</h2>
+  <p>India's ports are divided into <b>major ports</b>, administered by the central government through port authorities, and <b>non-major ports</b>, regulated by coastal state governments and frequently developed and operated privately. The 12 major authorities in this report are, west to east: Deendayal (Kandla), Mumbai, Jawaharlal Nehru (JNPA), Mormugao, New Mangalore, Cochin, V.O. Chidambaranar (Tuticorin), Chennai, Kamarajar (Ennore), Visakhapatnam, Paradip and Syama Prasad Mookerjee (Kolkata, comprising the Kolkata Dock System and the Haldia Dock Complex).</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Cargo is concentrated in a few large gateways on both coasts</h4>
+    <div class="exh-sub">Location of the 12 major port authorities and of other Indian ports tracked by PortWatch; circle area = cargo handled in FY2024-25 (MT)</div>
+    <img src="../assets/fig_port_map.png" alt="">
+    <div class="note"><b>Note:</b> No basemap: positions are the port coordinates in the PortWatch ports database. Mumbai and JNPA share one PortWatch location and are offset slightly. Labels sit outside the coastline and are joined to their port by a line. Kolkata cargo is reported only for SMP (KDS + HDC); Haldia is shown by location only.</div>
+    <div class="src"><b>Source:</b> IMF PortWatch ports database; MoPSW, Basic Port Statistics FY2024-25; author's analysis.</div>
+  </figure>
+  <h2>The landlord model separates the authority from much of the cargo</h2>
+  <p>Over the past two decades the major ports have moved towards a landlord model in which private operators run terminals under concessions and the authority earns royalties or revenue shares rather than handling charges. By 31 March 2020, about 44% of major-port capacity was under PPP or captive operation (NITI Aayog 2021, Vol. II, PDF p. 182). A 2026 industry report puts the private-terminal share of major-port cargo at about 66% (FICCI and Kearney 2026, PDF p. 9; secondary). This matters for interpretation: authority employees and operating costs no longer cover all the cargo counted in "cargo handled", which is one reason the report does not run a data envelopment analysis (Chapter 3).</p>
+  <p>Tariff-setting for major ports was historically constrained by a central tariff authority, which a World Bank review identified as a limit on commercial flexibility (World Bank 2013, PDF p. 19). The Major Port Authorities Act, 2021 gave port boards more autonomy; non-major private terminals have long set tariffs more freely.</p>
+  <h2>Non-major ports have taken most of the national growth</h2>
+  <p>Exhibit 1 shows the central context for this report. All-India port cargo grew 4.3% a year between FY2010-11 and FY2024-25, from 885 MT to 1,597 MT. Non-major ports grew 6.3% a year; major ports 2.9%. The major ports took only 40% of the national increase, and their share fell in 8 of 14 years <span class="tag pd">Project data</span>. Why non-major ports won share (tariff freedom, location, private investment speed, captive industrial cargo) is not tested in this report; it is listed as an evidence gap.</p>
+  <h2>Coastal cargo is a growing part of the picture</h2>
+  <p>In FY2024-25 major ports handled 197 MT of coastal cargo, 23% of their total (BPS). A MoPSW committee report puts Paradip's coastal cargo at 63.7 MT, about a third of the major-port total, mainly thermal coal moving to power plants on the west and south coasts (MoPSW Committee on Coastal Shipping 2026, Table 3, PDF p. 15). Coastal cargo matters twice in this report: it drives Paradip's growth, and it is invisible to the satellite estimate, which covers international trade only.</p>
+  <div class="take"><b>Takeaway.</b> Major ports should be judged against a national market growing faster than they are, under a landlord model that separates authority accounts from much of the cargo.</div>
+</section>
+
+<!-- ===================== CHAPTER 3 ===================== -->
+<section class="chapter" id="ch3">
+  <div class="ch-num">03</div>
+  <div class="ch-kicker">Data sources and research methodology</div>
+  <h1 class="ch-title">One official dataset, one satellite cross-check and a handful of published accounts</h1>
+  <ul class="km">
+    <li>The core is 15 editions of MoPSW's <em>Basic Port Statistics</em>, cleaned and audited into a single panel of 12 ports × 15 years.</li>
+    <li>IMF PortWatch supplies an independent activity series for FY2020-21 to FY2024-25, compared only with like-for-like official measures.</li>
+    <li>Rules were fixed before results: definition breaks are never bridged, money is shown nominal and real, and every value is labelled reported, calculated or assumed.</li>
+  </ul>
+</section>
+<section class="body">
+  <h2>Five evidence sources, each used for what it can show</h2>
+  <div class="tblwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">Each source answers a different part of the question</h4>
+    <table class="tbl">
+      <thead><tr><th>Source</th><th>Coverage used</th><th>What it measures</th><th>Main limitation</th></tr></thead>
+      <tbody>
+        <tr><td>MoPSW, <em>Basic Port Statistics of India</em></td><td>Editions FY2010-11 to FY2024-25 (20 editions downloaded; 15-year analysis window; capacity FY2019-20 to FY2024-25)</td><td>Cargo by type and commodity, ship calls, TRT, PBDT, idle time, OSBD, income and expenditure, capacity</td><td>Definition changes (TRT), undefined capacity basis, some conflicting tables</td></tr>
+        <tr><td>IMF PortWatch daily port data</td><td>12 geographies, 1 Apr 2020 – 31 Mar 2025 (vintage of 20 Nov 2026)</td><td>Port calls by vessel type; modelled import and export volumes from AIS draught changes</td><td>International trade only; levels indicative; Mumbai + JNPA one geography</td></tr>
+        <tr><td>World Bank WDI GDP deflator</td><td>FY2010-11 to FY2024-25 (fiscal-year basis)</td><td>Conversion of rupee values to constant FY2024-25 prices</td><td>Economy-wide, not a port-tariff index</td></tr>
+        <tr><td>Mumbai Port Authority, <em>Annual Accounts 2024-25</em></td><td>FY2024-25 and FY2023-24 comparatives</td><td>Operating-to-net surplus bridge; audit comments</td><td>One port, one year</td></tr>
+        <tr><td>Planning and institutional documents</td><td>c.2008 Perspective Plan; MAKV 2047; MoPSW coastal report (2026); World Bank, NITI Aayog, PIB, FICCI-Kearney and others</td><td>Plans, targets, context, international practice</td><td>Read at the sections cited; international evidence secondary</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Scope and matching decisions</h2>
+  <p><b>Ports.</b> The 12 major authorities are analysed individually; the system is their sum (SUM12) for finance, because the printed all-ports row does not always equal the sum of ports for surplus lines. Kolkata's two docks are reported separately for operations; additive measures are summed into SMP and labelled calculated, and time measures for SMP are weighted by ship calls only where that rule reproduces the printed all-ports value.</p>
+  <p><b>Periods.</b> The full window is FY2010-11 to FY2024-25 (14 growth years). The recent window starts at FY2019-20, the last pre-COVID year, so that recent growth is not measured from the COVID trough. Capacity is analysed for FY2019-20 to FY2024-25, the years with a consistent capacity table.</p>
+  <p><b>PortWatch matching.</b> PortWatch trade estimates exclude coastal cargo, so they are compared only with official <em>overseas</em> cargo. PortWatch port calls are compared with official vessels sailed as a proxy. Mumbai and JNPA form one PortWatch geography and are compared with the sum of their official figures. Growth agreement is the primary test, following PortWatch's own guidance that relative changes are its most reliable signal (IMF PortWatch, Data and Methodology).</p>
+  <div class="box side"><h4>Why the report does not rank ports with DEA</h4><p>Data envelopment analysis ranks units by how much output they produce from their inputs. Here the only input with the same scope as cargo is capacity: authority staff and operating costs exclude the PPP terminals that handle much of the cargo. Cargo per employee ranges from about 19,000 tonnes at Mormugao to 504,000 tonnes at Kamarajar in FY2024-25, a 26-fold spread driven by outsourcing, not efficiency. A DEA ranking would measure landlordisation and cargo mix. Partial indicators are used instead <span class="tag pd">Project data</span>.</p></div>
+  <h2>Analytical rules fixed before the results</h2>
+  <ul class="tight">
+    <li><b>Definition breaks are never bridged.</b> Turnaround time is analysed separately for FY2010-11 to FY2018-19 (old definition) and FY2019-20 to FY2024-25 (revised, pilot boarding to pilot de-boarding).</li>
+    <li><b>Trend classes</b> require both consistency (Kendall test, p &lt; 0.10) and size (≥ 2% a year for turnaround; ≥ 10% change in two-year averages for other indicators).</li>
+    <li><b>Money</b> is shown nominal where printed and real (constant FY2024-25 rupees) for comparisons across years. Revenue per tonne = operating income ÷ cargo handled.</li>
+    <li><b>Operating ratio</b> is calculated as operating expenditure ÷ operating income. The printed BPS ratio differs by more than 1 percentage point in 22 entity-years; those discrepancies are logged, not overwritten.</li>
+    <li><b>Utilisation</b> = cargo ÷ end-of-year stated capacity, which reproduces the official measure in 52 of 62 port-years (the 10 exceptions are editions that print the previous year's capacity).</li>
+    <li><b>Forecast models</b> were selected by a rule fixed before results, using a rolling-origin backtest (Chapter 9).</li>
+  </ul>
+  <h2>Validation</h2>
+  <p>Before this report was written, 79 headline numbers were recomputed from the analytical tables and all matched; the scanned source pages behind the 2008 plan comparison and the Mumbai bridge were re-read from page images. All 117 analytical output files were left unchanged. Details are in Appendix E.</p>
+  <div class="take"><b>Takeaway.</b> The evidence base is narrow but deep: one consistent official series, audited and recomputed, checked against an independent satellite series where the two measure the same thing.</div>
+</section>
+
+<!-- ===================== CHAPTER 4 ===================== -->
+<section class="chapter" id="ch4">
+  <div class="ch-num">04</div>
+  <div class="ch-kicker">Cargo growth and composition</div>
+  <h1 class="ch-title">Cargo grew by half, but two bulk ports delivered most of it</h1>
+  <ul class="km">
+    <li>Major-port cargo rose from 570 MT (FY2010-11) to 855 MT (FY2024-25): 2.9% a year, accelerating to 3.9% after FY2019-20.</li>
+    <li>Paradip (+94 MT) and Deendayal (+68 MT) delivered 57% of the increase; Mormugao and Chennai shrank.</li>
+    <li>Coal and "other" cargo, including containers, replaced iron ore as the growth engines.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> How much did cargo grow, where, and in what?</p>
+  <h2>Growth accelerated after FY2019-20, despite COVID</h2>
+  <p>Cargo at the 12 authorities grew at a compound 2.94% a year over 14 years (log-linear trend 3.19%). Growth was slower before COVID (2.39% a year, FY2010-11 to FY2019-20) than after (3.93%, FY2019-20 to FY2024-25), even though FY2020-21 fell 4.6% <span class="tag pd">Project data</span>. The five-year rate depends on two endpoints and contains the COVID dip and rebound, so it is read alongside the trend.</p>
+  <h2>Two ports account for most of the increase</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Paradip and Deendayal delivered 57% of the 12-port cargo increase</h4>
+    <div class="exh-sub">Change in cargo handled by port, FY2010-11 to FY2024-25 (MT; share of the +285 MT total in brackets)</div>
+    <img class="w80" src="../assets/figures/A1_3_growth_contribution.png" alt="">
+    <div class="note"><b>Note:</b> Port abbreviations as in the Abbreviations list. SMP = Kolkata (KDS + HDC). Contributions in tonnes favour large ports by construction.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>A1_growth_contribution.csv</code>, Chart A1_3).</div>
+  </figure>
+  <p>Paradip (+94.4 MT, 33%) and Deendayal (+68.3 MT, 24%) together delivered 57.1% of the increase; with Kamarajar (+37.4 MT) the three account for 70%. Kamarajar grew fastest (11.2% a year) but from an 11 MT base and with high volatility. Paradip is the most robust high-growth port: 7.3% a year, only one year of decline in 14, and growth even through FY2020-21. Mormugao lost 31.9 MT (−7.0% a year), almost exactly its fall in iron ore; Chennai declined slightly (−0.8% a year). Goa's mining restrictions and the shift of coal handling from Chennai to Kamarajar are plausible explanations but were not tested <span class="tag hyp">Hypothesis</span>.</p>
+  <p>Momentum has also shifted. JNPA's growth rose from 0.7% a year before COVID to 6.1% after, almost all of it containers; Cochin slowed from 7.4% to 2.1%; Kolkata stalled (64.0 MT in both FY2019-20 and FY2024-25).</p>
+  <h2>The cargo mix moved from iron ore to coal and general cargo</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Coal and "other" cargo replaced iron ore as the growth engines</h4>
+    <div class="exh-sub">Cargo handled by commodity, all 12 major ports, FY2010-11 to FY2024-25 (MT)</div>
+    <img class="w90" src="../assets/figures/A1_4_commodity_mix_all_major.png" alt="">
+    <div class="note"><b>Note:</b> BPS reports "Others" as containers plus other cargo (FY2024-25 edition, PDF pp. 117, 123). Containers are a reported series; "other cargo" is the calculated residual. Commodity data are missing for some port-years (Cochin, Kamarajar and Mumbai FY2013-14 to FY2016-17); system totals reconcile to cargo handled within 0.006 MT in all complete port-years.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 3.2.3; author's analysis (<code>A1_commodity_all_major.csv</code>, Chart A1_4).</div>
+  </figure>
+  <p>"Others" grew by 190.6 MT, two-thirds of the system increase. Of that, containers contributed 79.4 MT and the unnamed residual 111.2 MT. Coal added 75.0 MT (its share rose from 13.2% to 17.6%), POL 54.5 MT, while iron ore fell 38.4 MT (share 15.4% to 5.8%). The mix matters for the finance chapter: Paradip's growth came from coal (+37.6 MT) and POL (+24.1 MT), which earn less per tonne than containers. Since FY2020-21, 92% of Paradip's increase has been <b>coastal</b> cargo.</p>
+  <p class="q"><b>Implication.</b> System averages describe two or three ports more than twelve. Port policy that treats "major ports" as one unit will misread both the successes (Paradip) and the stalls (Kolkata, Cochin, Mormugao).</p>
+  <div class="take"><b>Takeaway.</b> Growth is real and recently faster, but it is concentrated in bulk energy cargo at a few ports, while the national market grows faster still.</div>
+</section>
+
+<!-- ===================== CHAPTER 5 ===================== -->
+<section class="chapter" id="ch5">
+  <div class="ch-num">05</div>
+  <div class="ch-kicker">Operational performance</div>
+  <h1 class="ch-title">Ships were turned round twice as fast by FY2018-19; since then progress has stalled</h1>
+  <ul class="km">
+    <li>Under the old definition, system turnaround time fell from 127 to 66 hours (FY2010-11 to FY2018-19); 9 of 12 ports improved consistently.</li>
+    <li>Under the revised definition (from FY2019-20), it moved from 51 to 59 hours. The two series cannot be joined.</li>
+    <li>Deendayal's turnaround time doubled; the recent rise in waiting is booked mainly to non-port account.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Did ships move through ports faster, and did berths work harder, as cargo grew?</p>
+  <div class="box side"><h4>The FY2019-20 definition change is a break, not an improvement</h4><p>From FY2019-20, BPS measures turnaround time from pilot boarding to pilot de-boarding. The system value dropped 22.3% in the changeover year, more than any single-year change in either period, and ports moved by very different amounts (Deendayal −46%, JNPA −42%, but Chennai +1%). No single factor can bridge the two series. Any "long-run improvement" across FY2019-20, including the 60 → 49 hour figure reported by FICCI and Kearney (2026, PDF p. 9), is not comparable. One BPS note dates the change to FY2018-19; using that date changes the classification of three ports but none of the conclusions.</p></div>
+  <h2>Turnaround time: broad gains, then a stall</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Turnaround fell almost everywhere to FY2018-19; under the revised definition Deendayal stands out</h4>
+    <div class="exh-sub">Average turnaround time by port (hours), old definition FY2010-11 to FY2018-19 (white) and revised definition FY2019-20 to FY2024-25 (grey)</div>
+    <img class="tall" src="../assets/figures/A2_1_trt_trends_definition_break.png" alt="">
+    <div class="note"><b>Note:</b> Lines are deliberately not joined across the break. Trend labels use a rule fixed in advance (sustained = |trend| ≥ 2% a year and Kendall p &lt; 0.10). SMP is calculated (ship-call-weighted KDS + HDC). Cross-port levels are indicative: BPS scope differs (Kamarajar coal only; Mumbai and Mormugao include stream vessels).</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 2.1.14; author's analysis (<code>A2_TRT_period_change.csv</code>, Chart A2_1).</div>
+  </figure>
+  <p>Under the old definition the system average fell 48%, a trend of −7.2% a year, improving in 7 of 8 years. Nine authorities show sustained improvement; JNPA and Cochin, already the fastest, were stable. Under the revised definition the system average rose from 50.9 to 58.6 hours (+1.9% a year, not significant), and FY2024-25 is the highest value of the period <span class="tag pd">Project data</span>. Excluding Deendayal, the vessel-weighted average still improved slightly, from 49.2 to 46.1 hours: one port moves the system.</p>
+  <p>Paradip (56.2 → 44.9 hours) and JNPA (29.5 → 26.4 hours, fastest every revised year) kept improving. V.O. Chidambaranar deteriorated (40.1 → 55.5 hours). With six annual points, most recent trends are weak evidence.</p>
+  <div class="box spot"><h4>Spotlight: Deendayal</h4><p>Deendayal's revised-definition turnaround time rose from 61.0 hours in FY2019-20 to 125.8 hours in FY2024-25 while its cargo grew 22.5% and vessels sailed 21.3%. The values for FY2022-23 and FY2023-24 are printed identically in two editions, so a data error is unlikely. In FY2024-25 its average pre-berthing wait was 68.8 hours, of which 60.5 hours was booked to non-port account. At about 51% utilisation, and with fuller years elsewhere going with <em>shorter</em> turnaround (Chapter 7), a capacity shortage does not explain it <span class="tag pd">Project data</span>. Candidate causes (cargo and document readiness, berth allocation by cargo type, the scope of offshore terminals in Deendayal's statistics) are untested <span class="tag hyp">Hypothesis</span>.</p></div>
+  <h2>Waiting before berthing: the recent rise is outside the port account</h2>
+  <p>System pre-berthing detention fell 44% in the old period (two-year averages 52.4 → 29.2 hours). In the recent period it shows no consistent trend, but FY2024-25 jumped from 14.1 to 23.6 hours, with non-port-account waiting rising from 8.4 to 19.9 hours and port-account waiting falling. Non-port delays (for example cargo readiness or shipper scheduling) are not a measure of port management; the true source of waiting is not visible in the published data.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Waiting before berthing fell to FY2018-19; the FY2024-25 rise is mostly non-port account</h4>
+    <div class="exh-sub">Average pre-berthing detention by port (hours), split into port account (dark) and non-port account (light), FY2010-11 to FY2024-25</div>
+    <img class="tall" src="../assets/figures/A2_4_pbdt_port_vs_nonport.png" alt="">
+    <div class="note"><b>Note:</b> × marks years where two BPS tables disagree by more than three times; conclusions rest on two-year averages, which these years barely move. BPS does not define port and non-port account; Visakhapatnam books 100% of recent waiting as port account, Kamarajar about 0%, so cross-port comparison of the split is unreliable.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 2.1.24; author's analysis (<code>A2_PBDT_*.csv</code>, Chart A2_4).</div>
+  </figure>
+  <h2>Berth productivity more than doubled, then slowed</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Berth output more than doubled to FY2018-19 and has grown slowly since</h4>
+    <div class="exh-sub">Output per ship-berth-day by port, index FY2010-11 = 100 (panel titles: tonnes, FY2010-11 → FY2024-25); dashed line = all major ports</div>
+    <img class="tall" style="max-height:122mm" src="../assets/figures/A2_7_osbd_index.png" alt="">
+    <div class="note"><b>Note:</b> Numerator and denominator are not published; levels depend on cargo type. Mormugao's rise while its cargo fell is likely a cargo-mix effect <span class="tag hyp">Hypothesis</span>. Kolkata shown as docks.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>A2_OSBD_*.csv</code>, Chart A2_7).</div>
+  </figure>
+  <p>Output per ship-berth-day rose from 9,858 to 21,210 tonnes (two-year averages, FY2010-12 to FY2017-19), the largest operational improvement in the data, and it was not explained by bigger parcels. Since FY2019-20 it has grown about 2.3% a year without a consistent trend. Ports that grew faster recently also raised berth output more (ρ = 0.55, p = 0.08). Idle time at berth rose in the old period (23.5% to 29.0%) and fell in the recent one (28.4% to 21.7%).</p>
+  <p class="q"><b>Interpretation.</b> An independent academic study of 1990-91 to 2020-21 likewise found that every major port improved over time, with JNPT standing out and Haldia, Kolkata and Cochin lagging on at least two indicators (Kader and Tantri 2023, PDF p. 3). Combining the four indicators with a rule fixed in advance, eight ports were improving in the old period, regardless of their growth. In the recent period only Paradip combines strong growth with clear improvement; the other ports are mixed or lack enough data to classify. Long-run correlations hint that faster-growing ports improved turnaround less (ρ = 0.53, p = 0.08), but neither this nor any other growth–efficiency association is strong enough to state as a rule.</p>
+  <div class="take"><b>Takeaway.</b> The easy gains were captured before FY2019-20. Further improvement now depends on port-specific fixes, starting with Deendayal and with waiting that sits outside the port account.</div>
+</section>
+
+<!-- ===================== CHAPTER 6 ===================== -->
+<section class="chapter" id="ch6">
+  <div class="ch-num">06</div>
+  <div class="ch-kicker">Financial performance</div>
+  <h1 class="ch-title">Ports became more profitable by cutting cost per tonne, not by earning more per tonne</h1>
+  <ul class="km">
+    <li>Real operating income grew 3.0% a year, matching cargo; real revenue per tonne was Rs 248 in both FY2010-11 and FY2024-25.</li>
+    <li>Real operating cost per tonne fell 34%, taking the system operating ratio from 66% to 43%.</li>
+    <li>Ratio improvement did not depend on growth, and part of the cost burden sits below the operating line, most visibly at Mumbai.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Did cargo growth make the ports financially stronger, and how?</p>
+  <h2>Revenue grew with tonnage, not with price</h2>
+  <p>Operating income of the 12 authorities rose from Rs 7,577 crore in FY2010-11 to Rs 21,243 crore in FY2024-25: 7.6% a year nominal, but 3.0% a year in constant FY2024-25 rupees, against cargo growth of 2.9%. About two-thirds of nominal revenue growth was inflation. Real revenue per tonne moved from Rs 247.7 to Rs 248.5 (+0.02% a year) <span class="tag pd">Project data</span>. Across ports, real income growth tracks cargo growth closely (ρ = 0.92).</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Revenue per tonne fell at Paradip, Kamarajar and Kolkata and rose at Deendayal and Mormugao</h4>
+    <div class="exh-sub">Real operating income per tonne of cargo handled, two-year averages FY2010-12 (grey) and FY2023-25 (blue), constant FY2024-25 Rs</div>
+    <img class="w80" src="../assets/figures/B2_revenue_per_tonne.png" alt="">
+    <div class="note"><b>Note:</b> Revenue = BPS operating income, which includes vessel, estate and royalty income as well as cargo charges. Deflator = World Bank GDP deflator (economy-wide, not a port-price index). Mormugao's rise partly reflects its falling cargo denominator.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 3.2.10; World Bank WDI; author's analysis (<code>B1_revenue_per_tonne.csv</code>, Chart B2).</div>
+  </figure>
+  <p>Two of the three fastest-growing ports earn less per tonne each year: Paradip's real revenue per tonne fell from Rs 218 to Rs 167 and Kamarajar's from Rs 284 to Rs 238, consistent with growth in low-revenue bulk cargo. The landlord model is a likely further reason why authority revenue per tonne is flat: as more tonnes pass through PPP terminals, the authority earns royalties rather than handling charges <span class="tag inf">Inference</span>. Authority income by source is not published, so this cannot be tested.</p>
+  <h2>Costs, not prices, explain the stronger margins</h2>
+  <p>Real operating expenditure was flat (−0.1% a year) while the ports handled half as much cargo again, so real operating cost per tonne fell from Rs 160 to Rs 105. The system operating ratio fell from 65.9% to 42.6% (two-year averages), and was still improving in the recent window. Ten of 12 ports improved, including Cochin (96% → 45%), Deendayal (79% → 38%) and Mumbai (81% → 45%). Kamarajar deteriorated but remains the lowest (19% → 24%); Kolkata has no consistent trend and the highest ratio (about 69%).</p>
+
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Operating ratios fell at 10 of 12 ports; Kamarajar is the exception and Kolkata the highest</h4>
+    <div class="exh-sub">Operating expenditure as % of operating income by port, FY2010-11 to FY2024-25 (calculated); orange circles = BPS-printed ratio where it differs</div>
+    <img class="tall" src="../assets/figures/B4_operating_ratio_trends.png" alt="">
+    <div class="note"><b>Note:</b> Lower is better. Dotted line = 100% (costs equal income). The printed ratio differs from expenditure ÷ income by more than 1 percentage point in 22 entity-years; the calculated ratio is used for consistency.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 3.2.10; author's analysis (<code>B3_operating_ratio.csv</code>, Chart B4).</div>
+  </figure>
+ <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Income outgrew operating cost at every port except Kamarajar and Kolkata</h4>
+    <div class="exh-sub">Nominal CAGR of operating income (x-axis) and operating expenditure (y-axis) by port, FY2010-11 to FY2024-25 (%)</div>
+    <img class="w70" src="../assets/figures/B3_revenue_vs_expenditure_growth.png" alt="">
+    <div class="note"><b>Note:</b> Points below the dashed 45° line had income growing faster than operating cost.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>B2_expenditure_trends.csv</code>, Chart B3).</div>
+  </figure>
+  <p class="q"><b>Interpretation.</b> Ratio improvement was broad-based and <b>not</b> a by-product of growth. Across the 12 ports, cargo growth is strongly associated with real income growth (ρ = 0.92) and real cost growth (ρ = 0.69) but not with the change in operating ratio (ρ = −0.19, p = 0.56). Mumbai, JNPA, Mormugao, New Mangalore, Chennai and Visakhapatnam all improved financially without strong cargo growth. The paradox is not that growth fails to produce financial strength; it is that financial strength did not need growth.</p>
+  <h2>Below the operating line: the Mumbai case</h2>
+  <p>Operating ratios overstate the gain in overall financial strength. Non-operating expenditure rose from 33% to 43% of total expenditure (two-year averages), and the gap between operating margin (33% → 57%) and net margin (24% → 37%) widened. Mumbai made a net loss before tax in 11 of 15 years despite operating surpluses; Kolkata in 6, Mormugao in 5 including the last two <span class="tag pd">Project data</span>.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">In FY2024-25, Mumbai's retirement-benefit charges turned a Rs 1,359 crore operating surplus into a Rs 1,032 crore deficit</h4>
+    <div class="exh-sub">Mumbai Port Authority, bridge from operating surplus to surplus/(deficit) before tax, FY2024-25 (Rs crore, nominal)</div>
+    <img src="../assets/fig_mumbai_bridge.png" alt="">
+    <div class="note"><b>Note:</b> Pension and gratuity contributions include FY2024-25 provisions of Rs 600.00 cr and Rs 24.77 cr shown separately on the profit and loss account (inferred from the totals reconciling). Prior-period items and "other" are sums of Schedule XII lines. Schedule XII contains no interest-on-borrowings line.</div>
+    <div class="src"><b>Source:</b> Mumbai Port Authority, Annual Accounts 2024-25: profit and loss account, printed p. 12 (PDF p. 16); Schedule XII, printed p. 31 (PDF p. 37); author's analysis (<code>F2_mumbai_fy2025_bridge.csv</code>).</div>
+  </figure>
+  <p>The FY2024-25 accounts show an operating surplus of Rs 1,359.49 crore and finance and miscellaneous income of Rs 370.07 crore, against finance and miscellaneous expenditure of Rs 2,761.29 crore. Contributions to the pension fund (Rs 2,176.50 crore) and gratuity fund (Rs 317.21 crore) total Rs 2,493.71 crore, <b>1.83 times</b> the operating surplus (1.36 times in FY2023-24). The result is a deficit before tax of Rs 1,031.73 crore <span class="tag ext">External evidence</span>. Even excluding the Rs 624.77 crore of catch-up provisions, the year would still show a deficit of about Rs 407 crore (calculated). No interest on borrowings is reported, so debt is not the driver in this year.</p>
+  <p>The auditors report that liabilities to the pension, gratuity and leave-encashment funds were under-provided by Rs 905.95 crore at 31 March 2025 and that this has been pointed out since 2012-13; management's reply puts the shortfall at Rs 678.43 crore and states that the board resolved to direct 75% of asset-monetisation proceeds to the pension fund (Mumbai Port Authority 2025, printed pp. 84–85). These are, respectively, an audit finding and a management claim. <b>This evidence covers FY2024-25 only.</b> The eleven loss years come from Module B; whether retirement costs explain each of them is not established.</p>
+  <div class="take"><b>Takeaway.</b> Major-port finances are cost-led, not price-led, and their improvement did not depend on growth. Where legacy liabilities are large, operating gains do not reach the bottom line.</div>
+</section>
+
+<!-- ===================== CHAPTER 7 ===================== -->
+<section class="chapter" id="ch7">
+  <div class="ch-num">07</div>
+  <div class="ch-kicker">Capacity and productivity</div>
+  <h1 class="ch-title">Half of stated capacity is unused, yet three ports are running tight</h1>
+  <ul class="km">
+    <li>The system used 50.9% of its stated capacity in FY2024-25, with 826 MT of headroom.</li>
+    <li>Mumbai (80%), Kolkata (70%) and JNPA (61%) are tight; Mormugao, V.O. Chidambaranar, Chennai and New Mangalore have large apparent spare capacity.</li>
+    <li>Fuller years have gone with <em>better</em> berth use, not more waiting, up to about 80% utilisation.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Is capacity keeping up with cargo, and where does it bind?</p>
+  <h2>The system is tightening slowly from a low base</h2>
+  <p>Between FY2019-20 and FY2024-25, cargo grew 3.9% a year and stated capacity 1.8% a year; the two added similar tonnages (+150 MT and +146 MT). System utilisation fell to 43.1% in FY2020-21 and rose to 50.9% in FY2024-25. Cargo outpaced capacity at 10 of 12 ports <span class="tag pd">Project data</span>. BPS does not say whether its capacity figure is rated, design or installed capacity, or how PPP terminals are counted, so "headroom" is relative to the Ministry's stated norm, not proven physical spare capacity.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Mumbai, Kolkata and JNPA are the only ports above 60% of stated capacity</h4>
+    <div class="exh-sub">Capacity utilisation by port (cargo ÷ end-of-year stated capacity, %), FY2020-21 to FY2024-25, sorted by FY2023-25 average</div>
+    <img class="w80" src="../assets/figures/C2_utilisation_heatmap.png" alt="">
+    <div class="note"><b>Note:</b> 60% ("approaching pressure") and 40% ("substantial spare") are reference bands set before the analysis. They are not engineering or congestion thresholds. Capacity grows in steps (7 single-year additions above 5%), so utilisation drops at a step and then rebuilds.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics, Table 1.6; author's analysis (<code>C1_capacity_utilisation.csv</code>, Chart C2).</div>
+  </figure>
+  <p>Using two-year averages for FY2023-24 and FY2024-25, Mumbai runs at 79.7% (headroom 17.9 MT), Kolkata at 70.1% and JNPA at 61.0% (63.2% in FY2024-25 alone). JNPA is the only port combining high growth with pressure: its cargo grew 6.1% a year against capacity growth of 1.0%. Kamarajar is tightening fastest (28.5% to 49.9%). At the other end, Mormugao uses 30.6% of capacity sized for iron-ore volumes that collapsed, and V.O. Chidambaranar, Chennai and New Mangalore sit near or below 40%. Deendayal and Paradip have large absolute headroom (146 MT and 139 MT) after adding capacity ahead of demand.</p>
+  <h2>No congestion signal at observed utilisation</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Across ports, utilisation is unrelated to operating performance; within ports, fuller years go with better berth use</h4>
+    <div class="exh-sub">Mean utilisation vs mean turnaround time, pre-berthing detention, idle time and output per ship-berth-day, FY2020-21 to FY2024-25</div>
+    <img src="../assets/figures/C3_utilisation_vs_operations.png" alt="">
+    <div class="note"><b>Note:</b> Associations only. "Within ports" uses each port's deviation from its own mean (60 port-years). Excluding FY2020-21, the within-port turnaround association strengthens to ρ = −0.41 (p = 0.004).</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>C2_capacity_productivity_correlations.csv</code>, Chart C3).</div>
+  </figure>
+  <p>Up to about 80% of stated capacity, more cargo has meant more intensive berth use (shorter turnaround, less idle time, higher output per berth-day) and no increase in waiting. This is why Deendayal's long waits at about 51% utilisation are not a capacity story. It does not mean Mumbai's 80% is safe: ports need buffers, and the data do not extend above that level. A rating agency has warned that aggressive capacity additions could create cluster-level supply–demand mismatches and pricing pressure (ICRA 2026, p. 4). Earnings per unit of capacity follow utilisation closely (real operating surplus per tonne of capacity vs utilisation, ρ = 0.80), while capacity growth has not yet shown up in faster revenue growth (ρ = 0.25).</p>
+  <div class="box side"><h4>Capacity followed bulk growth, not container growth</h4><p>Against the c.2008 Perspective Plan, stated capacity in FY2024-25 had reached 81% of the plan's 2025-26 total (1,681 of 2,074 MT) while cargo reached 54% of its forecast. Capacity overshot the plan at Paradip (177%) and Deendayal (111%) and fell short at JNPA (37%), Kolkata (42%) and Mumbai (52%) <span class="tag ext">External evidence</span> + calculation. Plan and BPS capacity definitions may differ.</p></div>
+  <h2>At JNPA, PPP terminals out-performed the port-run terminal; elsewhere the record is mixed</h2>
+  <p><b>The cleanest test of private operation is inside one port and one cargo.</b> At JNPA, public and private container terminals shared a channel, a hinterland and a customs regime. The Comptroller and Auditor General compared them for 2010-15: the PPP terminals averaged 42,257 t (GTI) and 30,015 t (NSICT) per ship-berth-day against 20,461 t at the port-run JNPCT, with shorter port-account turnaround (0.92 and 1.19 days against 1.91) and less pre-berthing detention (1.4 and 2.4 hours against 10.6) (CAG 2015, para 4.4.1). At Deendayal, Visakhapatnam and Kamarajar the audit found mixed results and concluded it "could not conclude regarding significant improvement in the quality of service" after PPP.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">PPP terminals at JNPA handled 1.5 to 2 times more cargo per berth-day than the port-run terminal</h4>
+    <div class="exh-sub">Left: output per ship-berth-day, '000 tonnes, JNPA container terminals FY2010-11 to FY2014-15. Right: TEU per ship-berth-day by terminal, FY2025-26, with average ship parcel</div>
+    <img src="../assets/fig_q8_ppp.png" alt="">
+    <div class="note"><b>Note:</b> Association, not causation: PPP berths are newer and serve larger ships (APMT's average parcel is 2.5 times NSFT's), and bigger parcels raise output per berth-day mechanically. NSFT is the former JNPCT, operated privately since February 2023.</div>
+    <div class="src"><b>Source:</b> CAG, Report No. 49 of 2015, para 4.4.1(i); JNPA, Operating Performance Profile (FY2024-25 and FY2025-26); author's analysis.</div>
+  </figure>
+  <p><b>The handover of JNPCT gives a before-and-after view.</b> After a JM Baxi and CMA Terminals joint venture took over JNPCT as NSFT in February 2023, average total turnaround fell from 2.95 days in the transition year to 1.09-1.31 days in FY2023-24 to FY2025-26, and TEUs rose from 562,154 to 837,121. NSFT still trails the larger terminals on output per berth-day, mainly because it serves smaller ships. By 2026 every container terminal at JNPA is privately operated, so no public comparator remains. The ministry reports the PPP share of major-port cargo at about 44% in 2013-14 and 66% in 2025-26, with a target of 85% by 2030 (PIB 2026b); the ministry lists the terminals developed under PPP at each port in the last ten years (PIB 2026c).</p>
+  {{T:JNPA_TERM}}
+  <h2>Capital spending has risen 2.6-fold in two years and is concentrated at JNPA</h2>
+  <p><b>Port capex can now be traced to a primary budget source.</b> Basic Port Statistics Table 5.6 reproduces the approved outlay and actual expenditure of each major port from the Notes on Demands for Grants. Actual spending by the 12 ports totalled Rs 19,504 crore over FY2020-21 to FY2024-25, 97% of approved outlay, and sector spending including inland waterways and shipping companies rose from Rs 3,843 crore (FY2022-23) to Rs 9,903 crore (FY2024-25). JNPA's FY2023-24 figure (Rs 769.32 crore) matches its own administration report.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">JNPA spent more than a third of all major-port capex but added 7 MT of stated capacity</h4>
+    <div class="exh-sub">Central plan actual capital expenditure FY2020-21 to FY2024-25 (Rs crore, nominal), with change in stated capacity FY2019-20 to FY2024-25 (MT)</div>
+    <img src="../assets/fig_q13_capex.png" alt="">
+    <div class="note"><b>Note:</b> Central plan spending only; investment by PPP concessionaires (for example PSA's Rs 7,915 crore Bharat Mumbai Container Terminal) is excluded. JNPA's FY2024-25 spending (Rs 3,659 crore, 180% of outlay) probably includes outlays linked to Vadhavan; this is not verified. Rank correlation of capex with capacity added is 0.37 and with cargo added 0.44 (12 ports).</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics 2024-25, Table 5.6 (from Notes on Demands for Grants 2025-26); capacity and cargo from this report's Chapters 4 and 7; author's analysis.</div>
+  </figure>
+  <p><b>Composition is visible only in fragments, and the return cannot be identified.</b> A press report of a ministry review puts 280 of 681 planned projects, worth Rs 12,549 crore or 11.4% of a Rs 1.10 lakh crore pipeline, in non-core categories such as housing, offices, cruise and IT, and JNPA's pipeline at 70.5% non-core by value (ET Infra 2026; the underlying document is not public). The ministry's itemised list for Tamil Nadu's ports is mostly berths, dredging and rail links, with a few amenity buildings (PIB 2026a). No ex-post evaluation links any project to later productivity, so the productivity return on capex is not measurable with published data.</p>
+  <div class="box side"><h4>Why capital intensity stays unmeasured</h4><p>Basic Port Statistics publishes "capital employed" each year, but 12 of 143 printed port-year values are negative, and the same year is restated between editions (Mumbai FY2022-23: minus Rs 86 crore in one edition, plus Rs 1,674 crore in the next). A ratio built on it would rank accounting choices, not capital use, so Q6's capital side is answered through capex flows above and the depreciation share of cost (JNPA: 14% to 25% of operating expenditure in FY2024-25).</p></div>
+  <div class="take"><b>Takeaway.</b> The question is where capacity sits, not how much exists. Investment need is concentrated in the Mumbai–JNPA cluster and Kolkata; elsewhere the priority is to fill what has been built. Private operation is associated with higher terminal output where it has been tested, but capex has not been tied to measurable returns.</div>
+</section>
+
+<!-- ===================== CHAPTER 8 ===================== -->
+<section class="chapter" id="ch8">
+  <div class="ch-num">08</div>
+  <div class="ch-kicker">From space: satellite and AIS validation</div>
+  <h1 class="ch-title">From space, the system trend checks out; several ports do not</h1>
+  <ul class="km">
+    <li>PortWatch's satellite-derived trade estimate grows at the official rate for the system: 5.84% vs 5.78% a year (FY2020-21 to FY2024-25).</li>
+    <li>Port by port, directions agree in only 70% of port-years; Deendayal is the largest unresolved gap.</li>
+    <li>Paradip's growth is coastal and invisible to satellite trade estimates by design.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Does independent satellite-derived activity data corroborate official reporting?</p>
+  <div class="box side"><h4>What PortWatch can and cannot see</h4><p>PortWatch combines AIS transponder signals with vessel characteristics to count port calls and to estimate import and export volumes from changes in ships' draught. It covers <b>international trade only</b>, only AIS-equipped vessels, and its publisher advises reading relative changes rather than levels (IMF PortWatch, FAQ; Data and Methodology). It measures <b>activity</b>: it cannot test waiting times, berth productivity or finances. The extract used here is complete (1,826 days for each of 12 geographies, no gaps), so differences are not missing data.</p></div>
+  <h2>System growth agrees almost exactly; levels do not</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Official and satellite series move together at Mumbai + JNPA and Kamarajar, but not at Deendayal or Visakhapatnam</h4>
+    <div class="exh-sub">Overseas cargo (MT): official (blue) vs PortWatch trade estimate (orange, dashed), FY2020-21 to FY2024-25; panel title = mean PortWatch/official ratio</div>
+    <img class="tall" style="max-height:130mm" src="../assets/figures/D1_official_vs_portwatch_cargo.png" alt="">
+    <div class="note"><b>Note:</b> Official overseas cargo only (PortWatch excludes coastal). Mumbai and JNPA are one PortWatch geography and are compared with the sum of their official figures; Kolkata = KDS + HDC vs official SMP. Each panel has its own scale.</div>
+    <div class="src"><b>Source:</b> IMF PortWatch (Kpler; UN Global Platform; IMF PortWatch), vintage 20 Nov 2026; MoPSW, Basic Port Statistics; author's analysis (<code>D2_overseas_cargo_comparison.csv</code>, Chart D1).</div>
+  </figure>
+  <p>Across the 11 cargo geographies, official overseas cargo grew 5.78% a year and the PortWatch estimate 5.84% <span class="tag pd">Project data</span>. Vessel activity agrees less closely (official vessels sailed 4.68% a year, PortWatch calls 6.58%). In levels, PortWatch sees about three-quarters of official overseas tonnes, and the ratio varies widely by port, from 0.32 at Deendayal to 1.31 at Visakhapatnam. The level gaps are not explained by cargo mix (correlations with container or POL share are weak and not significant), so the earlier hypothesis that container ports are systematically under-estimated is not supported.</p>
+  <h2>Port-year swings are only weakly corroborated</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Official and satellite year-on-year growth agree on direction in 70% of port-years</h4>
+    <div class="exh-sub">Year-on-year growth of official overseas cargo | PortWatch trade estimate, by port and year (%); rows sorted by number of agreeing years</div>
+    <img src="../assets/fig_growth_agreement_matrix.png" alt="">
+    <div class="note"><b>Note:</b> Each cell reads "official | satellite". Teal = both series moved the same way; amber and bold = opposite directions. Across all 44 cells the Spearman correlation of the two growth rates is 0.16 (p = 0.31). FY2020-21 is the COVID trough, so FY2021-22 changes are large.</div>
+    <div class="src"><b>Source:</b> IMF PortWatch; MoPSW, Basic Port Statistics; author's analysis (<code>D2_overseas_cargo_comparison.csv</code>, redrawn as a matrix).</div>
+  </figure>
+  <p>Agreement is strongest at Mumbai + JNPA (10.0% vs 11.8% a year, 4 of 4 directions, stable ratio), V.O. Chidambaranar and New Mangalore. The largest disagreements are unresolved:</p>
+  <ul class="tight">
+    <li><b>Deendayal:</b> PortWatch sees 27–40% of official overseas tonnes and almost no growth (0.1% vs 7.0% a year), and its calls fall while official vessels rise. Deendayal's growth is international, so this is a genuine discrepancy. Offshore terminals outside the PortWatch polygon could explain the level gap <span class="tag hyp">Hypothesis</span>; the polygon has not been checked.</li>
+    <li><b>Visakhapatnam:</b> the ratio fell from 1.59 to 1.00, with PortWatch −25% and official +15% in FY2023-24. A neighbouring private port inside the polygon is a candidate explanation <span class="tag hyp">Hypothesis</span>.</li>
+    <li><b>Mormugao:</b> official cargo fell 9.6% a year while PortWatch rose 3.7%; Mormugao also shows 92–163 zero-call days a year.</li>
+    <li><b>Paradip:</b> 92% of its FY2020-25 increase was coastal, so its growth cannot be checked from space.</li>
+  </ul>
+  <p>Of 48 flagged cargo and call anomalies, 35 cannot be attributed with the available data. The comparison bounds uncertainty; it does not identify causes.</p>
+  <div class="take"><b>Takeaway.</b> Satellite data strengthen the cargo-growth premise at system level and for the main container gateway, but cannot confirm Deendayal's growth or test any efficiency or financial finding. Use them as a monitoring layer and a trigger for review, never as ground truth.</div>
+</section>
+
+<!-- ===================== CHAPTER 9 ===================== -->
+<section class="chapter" id="ch9">
+  <div class="ch-num">09</div>
+  <div class="ch-kicker">FY2030 outlook</div>
+  <h1 class="ch-title">On current trends, cargo reaches about 946 MT by FY2029-30, with pressure in five ports</h1>
+  <ul class="km">
+    <li>A backtested central path reaches 946 MT in FY2029-30 (80% range 884–1,091 MT), about 2% a year.</li>
+    <li>Paradip and Deendayal deliver 63% of the forecast increase; six ports have no reliable trend and are held flat.</li>
+    <li>With FY2024-25 capacity held fixed, Mumbai, JNPA, Kolkata, Kamarajar and Paradip pass 60% utilisation; the system reaches about 56%.</li>
+    <li>Route disruption is the nearest external risk: UNCTAD projects zero growth in world seaborne trade in 2026.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> If recent history continues, how much cargo will the major ports handle in FY2029-30, and where will capacity bind?</p>
+  <div class="box limits"><b>How to read this chapter.</b> The outlook is a conditional extrapolation of each port's history, selected by out-of-sample accuracy. It contains no commodity, macroeconomic or policy drivers, and it holds capacity at FY2024-25 levels as a what-if. It is a central scenario with an uncertainty range, not a target or a prediction of what policy will achieve.</div>
+  <h2>Simple trend models beat "no change" for the system, not for half the ports</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">For the system, every trend model beats the no-change benchmark at horizons beyond one year</h4>
+    <div class="exh-sub">Rolling-origin backtest accuracy (WAPE, %) by forecast horizon, origins FY2017-18 to FY2023-24; all 12 ports summed (left) and median port (right)</div>
+    <img src="../assets/figures/E1_backtest_accuracy.png" alt="">
+    <div class="note"><b>Note:</b> WAPE = weighted absolute percentage error, lower is better. Selection rule fixed before results: lowest WAPE over horizons 1–5, the simplest model within 1 percentage point, and the no-change (naive) model if nothing beats it.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>E2_model_accuracy_summary.csv</code>, Chart E1).</div>
+  </figure>
+  <p>Over horizons of one to five years, the no-change model misses system cargo by 9.2% on average, against 5.3–6.0% for trend models. At port level the picture differs: trend models clearly win at Paradip, Deendayal, Kamarajar and Cochin, but at Mumbai, Mormugao, V.O. Chidambaranar, Chennai, Visakhapatnam and Kolkata no model beats "no change" by more than a percentage point. Those six ports are forecast flat. A flat forecast means "no reliable trend detected", not "no growth expected"; in the backtest the no-change model under-forecast Visakhapatnam, V.O. Chidambaranar and Mumbai.</p>
+  <h2>A central path of about 946 MT, with a wide range</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Major-port cargo reaches about 946 MT in FY2029-30, within an 80% range of 884–1,091 MT</h4>
+    <div class="exh-sub">Cargo handled by the 12 major ports, actual FY2010-11 to FY2024-25 and forecast FY2025-26 to FY2029-30 (MT)</div>
+    <img class="w80" src="../assets/figures/E2_aggregate_forecast.png" alt="">
+    <div class="note"><b>Note:</b> Forecast = sum of port-level models. The 80% interval uses each series' own backtest errors, widening with the square root of the horizon. Cross-checks: a direct drift model on the total gives 957 MT; each port's most accurate model gives 945 MT; continuing the 15-year log trend gives 1,000 MT.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>E3_aggregate_cargo_forecast.csv</code>, Chart E2).</div>
+  </figure>
+  <p>The central path grows 2.05% a year, below both the long-run rate (2.94%) and the recent rate (3.93%), because six ports are held flat. Continuing the long-run trend (1,000 MT) lies inside the range. Paradip (to 183.6 MT) and Deendayal (174.5 MT) deliver 63% of the forecast increase; Kamarajar grows fastest (5.0% a year to 61.8 MT) but has the widest range (39–102 MT). COVID was a temporary dip for the system, but several ports remain below their pre-2020 paths, so structural breaks remain a risk.</p>
+  <h2>Pressure is local even in FY2029-30</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">Without new capacity, five ports would pass the 60% reference band by FY2029-30</h4>
+    <div class="exh-sub">Projected utilisation in FY2029-30 at FY2024-25 stated capacity (%; dot = central forecast, bar = 80% interval; grey = FY2024-25 actual)</div>
+    <img class="w80" src="../assets/figures/E5_projected_utilisation.png" alt="">
+    <div class="note"><b>Note:</b> Static capacity is a what-if, not a prediction. The 40%, 60% and 100% bands are references, not congestion limits: project data show no congestion signal up to about 80% (Chapter 7).</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics; author's analysis (<code>E5_capacity_adequacy.csv</code>, Chart E5).</div>
+  </figure>
+  <p>Central projected utilisation in FY2029-30 is 79% at Mumbai, 70% at JNPA, 69% at Kolkata, 64% at Kamarajar and 63% at Paradip; in the high case Mumbai, JNPA and Kamarajar reach or exceed 100%. Keeping these ports at or below 60% would need about 28 MT more capacity at Mumbai, 24 MT at JNPA, 16 MT at Paradip, 14 MT at Kolkata and 6 MT at Kamarajar. The system as a whole reaches about 56% (65% in the high case), with 735 MT of headroom. MoPSW's long-run capacity targets for 2047 already exceed these needs at Paradip, Kolkata and Kamarajar, but not at Mumbai (96 MT target vs 114 MT needed) or JNPA (160 vs 170 MT) (MoPSW, MAKV 2047, Table 46, PDF p. 287).</p>
+  <div class="box side"><h4>Vadhavan is a separate scenario, not part of these numbers</h4><p>A new deep-draft port at Vadhavan in the Mumbai–JNPA region is planned at 164 MTPA by 2030-31 (PIB 2026). The library contains no confirmation of construction status. It was originally proposed as a JNPT satellite with about 20 m of draft (Ministry of Shipping 2016, Sagarmala, PDF p. 243). It is excluded from every 12-port number here. It could relieve JNPA only if container cargo shifts there, could compete for JNPA's hinterland, and would not relieve Mumbai, whose cargo is mainly POL and bulk <span class="tag inf">Inference</span>.</p></div>
+  <h2>Risks to the outlook: disruption is now the norm, not the exception</h2>
+  <p>The forecast extrapolates the ports' own history; it does not model shocks. External outlooks published in 2026 show why that matters. UNCTAD projects zero growth in world seaborne trade in 2026, after 1.9% in 2025 (12.3 billion tons), and a recovery of 3.2% in 2027; ton-miles rise 1.5% in 2026 because disrupted routes lengthen voyages (UNCTAD 2026) <span class="tag ext">External evidence</span>. The WTO's October 2026 update forecasts world merchandise trade volume growth of 3.9% in 2026 and 4.1% in 2027, conditional on a timely resolution of the Middle East conflict (WTO 2026, p. 3). The two outlooks measure different things (tonnes by sea vs trade volume) and are not reconciled here.</p>
+  <p>Closer to India's ports, the IMF PortWatch disruptions database extract held by the project lists 12 red-alert events between December 2018 and October 2024 whose affected-port list includes one of the 12 major-port geographies: 7 tropical cyclones, 3 floods and 2 droughts. Paradip appears in 8 of them and the Kolkata docks in 6; on the west coast the Mumbai–JNPA geography appears in 3 and Mormugao in 1 <span class="tag pd">Project data</span> (descriptive count). The database records that a port lay in an alert area, not that its cargo fell, so no throughput impact is inferred.</p>
+  <p>Accident and climate risk are being studied with increasingly formal methods, but none of the studies in the library covers Indian ports. They include a climate-driven Bayesian-network model of incident risk on global container routes using climate projections for 2025–2069 (Azadnia and Miller-Hooks 2026) and machine-learning classifiers of accident type trained on Norwegian, Arctic and Chinese data (Munim et al. 2024; Demir, Erol and Yildiz 2024; Lan, Wang and Zhang 2024). They show what an Indian port-risk model would need, call-level incident and weather data, rather than providing Indian estimates.</p>
+  <div class="take"><b>Takeaway.</b> FY2030 growth is plausible but slower than recent years and uncertain. Capacity investment matters in the Mumbai–JNPA cluster, Kolkata, Kamarajar and Paradip; at Deendayal the constraint is operations, not berths. The c.2008 plan, which reached 54% of its cargo forecast but 81% of its planned capacity (Chapter 11), is the reason to plan on ranges and triggers.</div>
+</section>
+
+<!-- ===================== CHAPTER 10 ===================== -->
+<section class="chapter" id="ch10">
+  <div class="ch-num">10</div>
+  <div class="ch-kicker">The structural problems facing Indian ports</div>
+  <h1 class="ch-title">Sixteen structural problems cluster around measurement, operations, legacy finance and market share</h1>
+  <ul class="km">
+    <li>Twelve of the sixteen problems rest directly on project data; four (transshipment, hinterland time, green ports, shipbuilding) draw on external evidence only.</li>
+    <li>The highest-severity problems are Deendayal's turnaround, local capacity pressure, market-share loss, Mumbai's legacy liabilities and Kolkata's weak finances.</li>
+    <li>Inconsistent performance reporting is medium severity on its own but an enabler for every other fix.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> What are the structural problems behind the findings, and how sure are we of each?</p>
+  <p>The problem register translates the findings of Chapters 4–9, and a review of 40 external documents, into sixteen problems. Each records the symptom, the project finding or external source that evidences it, a candidate cause, the consequence, severity and confidence. Severity and confidence are qualitative judgements; no numerical score is attached.</p>
+  {{T:PROBLEMS}}
+  {{T:PROBLEMS_M}}
+  <p>Three features of the register shape the recommendations. First, several problems are measurement problems (P03, P10, P11): until definitions and attribution rules are fixed, operational claims cannot be checked. Second, two of the most severe problems are port-specific (Deendayal, Mumbai) and need diagnosis or financial restructuring, not system programmes. Third, the problems outside the project data (transshipment, hinterland time, green ports, shipbuilding) are real but rest on thinner, often secondary, evidence, so they receive lower-tier recommendations.</p>
+  <div class="take"><b>Takeaway.</b> India's major-port problems are less about national capacity than about measurement, port-specific operations, legacy costs and competitiveness against non-major ports.</div>
+</section>
+
+<!-- ===================== CHAPTER 11 ===================== -->
+<section class="chapter" id="ch11">
+  <div class="ch-num">11</div>
+  <div class="ch-kicker">Root causes and the port-level paradox</div>
+  <h1 class="ch-title">Some causes are established, several are inferred, and Deendayal's remains unknown</h1>
+  <ul class="km">
+    <li>The 2008 plan's 740 MT miss is mostly slower national growth (about 64%) and partly share loss (about 36%), under a constant-share assumption; containers were the largest single miss.</li>
+    <li>Mumbai's FY2024-25 loss is established from its accounts; Paradip's growth is established as coastal bulk.</li>
+    <li>Flat revenue per tonne and the post-2019 efficiency stall are inferences; Deendayal's deterioration is unresolved.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Why do the findings look the way they do, and how far can the evidence explain them?</p>
+  <div class="tblwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">Only three causes are established; most are inferences or hypotheses</h4>
+    <table class="tbl">
+      <thead><tr><th>Issue</th><th>Status of the cause</th><th>Basis</th></tr></thead>
+      <tbody>
+        <tr><td>Mumbai net loss (R02)</td><td><span class="tag pd">Established</span> for FY2024-25</td><td>Official accounts; persistence across years from BPS only</td></tr>
+        <tr><td>Paradip growth (R04)</td><td><span class="tag pd">Established</span></td><td>Coastal bulk: project data + MoPSW committee report</td></tr>
+        <tr><td>Major vs non-major gap (R05)</td><td><span class="tag pd">Established</span> as two components</td><td>Split rests on a constant-share assumption</td></tr>
+        <tr><td>Headroom vs local pressure (R06)</td><td><span class="tag inf">Inference</span>, well supported</td><td>Capacity followed bulk, not container, growth</td></tr>
+        <tr><td>Flat revenue per tonne (R07)</td><td><span class="tag inf">Inference</span></td><td>Landlordisation and cost restraint; income by source not published</td></tr>
+        <tr><td>JNPA pressure (R09)</td><td><span class="tag inf">Inference</span>, scenario-dependent</td><td>Containers 6.1%/yr vs capacity 1.0%/yr</td></tr>
+        <tr><td>Efficiency stall (R11)</td><td><span class="tag inf">Inference</span>, low confidence</td><td>Easy gains captured; remaining waiting non-port</td></tr>
+        <tr><td>Kolkata weakness (R03)</td><td><span class="tag hyp">Hypothesis</span></td><td>Draft limits, legacy costs, competition (untested)</td></tr>
+        <tr><td>PortWatch gaps (R08)</td><td>Paradip established; others <span class="tag hyp">Hypothesis</span></td><td>Polygons and AIS coverage not checked</td></tr>
+        <tr><td>Vadhavan effects (R10)</td><td>Scenarios only</td><td>Planned, not built</td></tr>
+        <tr><td>Deendayal turnaround (R01)</td><td><b>Unresolved</b></td><td>No reviewed source explains it; capacity ruled out</td></tr>
+      </tbody>
+    </table>
+    <div class="src"><b>Source:</b> author's analysis (<code>F2_root_cause_analysis.csv</code>).</div>
+  </div>
+  <h2>The 2008 plan: what went wrong, and what did not</h2>
+  <p>The Perspective Plan for Major Ports, prepared around 2008 with the Port of Rotterdam Authority as adviser, set out traffic forecasts and capacity plans to 2025-26. Its Appendix I forecasts major-port traffic of <b>1,595.07 MT in 2025-26</b>, from an actual 519.16 MT in 2007-08 (Ministry of Shipping c.2008, Appendix I, PDF p. 36; verified from the page image). In FY2024-25 the same 12 authorities handled 854.86 MT, 54% of the forecast, a gap of 740 MT. The comparison is one year short of the plan year; FY2025-26 data were not available to this project.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">About two-thirds of the 2008 plan's miss was slower market growth; containers were the largest single error</h4>
+    <div class="exh-sub">Left: decomposition of the gap between the plan's 2025-26 major-port forecast and FY2024-25 actual (MT). Right: plan vs actual by commodity (MT)</div>
+    <img class="w90" src="../assets/fig_plan_2008.png" alt="">
+    <div class="note"><b>Note:</b> The decomposition <b>assumes</b> major ports would otherwise have kept their FY2007-08 share of all-India cargo (70.24%): counterfactual = 1,597.27 MT × 70.24% = 1,121.9 MT. Share effect = 1,121.9 − 854.9 = 267 MT (36%); growth effect = 1,595.1 − 1,121.9 = 473 MT (64%). Plan period FY2025-26 vs actual FY2024-25. The plan's container tonnage basis is assumed comparable with BPS container tonnes.</div>
+    <div class="src"><b>Source:</b> Ministry of Shipping / IPA, Perspective Plans for Major Ports (c.2008), Appendix I, PDF p. 36 and p. 2; MoPSW, Basic Port Statistics FY2024-25; author's analysis (<code>F2_perspective_plan_check.csv</code>).</div>
+  </figure>
+  <p>The gap has two measurable components. The plan's path implied 6.43% a year for major ports. In the event, the whole Indian market grew 4.64% a year from FY2007-08 (739 to 1,597 MT), and major ports only 2.98%. If major ports had held their FY2007-08 share of 70.2%, they would have handled about 1,122 MT. On that assumption, <b>about 473 MT (64%) of the gap reflects a national market that grew slower than the plan's major-port path</b>, and <b>about 267 MT (36%) reflects share lost to non-major ports</b> <span class="tag inf">Inference, assumption-dependent</span>.</p>
+  <p>Three cautions follow. First, the all-India total in FY2024-25 (1,597 MT) is almost identical to the plan's major-port forecast (1,595 MT). That is a coincidence of levels, because the national base was larger (739 vs 519 MT); it does not show the plan "got the total right". Second, the miss is not simply "planning optimism": share redistribution to non-major ports accounts for a third of it, and the plan could not control the national growth rate. Third, the error was concentrated: the plan forecast 680 MT of containers against 194 MT handled, a miss of 486 MT on its own, along with iron ore (140 vs 49 MT). Capacity, by contrast, reached 81% of the plan, and it was built mainly at bulk ports.</p>
+  <h2>Deendayal: what is known and what is not</h2>
+  <p>Known: turnaround time doubled under a consistent definition; waiting is long and mostly non-port account; finances are strong; capacity is ample. Not known: which part of each call (anchorage, berth, post-operation) grew, for which cargo and terminal, and how port and non-port delays are attributed. Two printed editions agree, so a data error is unlikely. The decisive data are call-level records the port already holds.</p>
+  <h2>Kolkata: a river port with legacy costs</h2>
+  <p>Kolkata combines operational gains at Haldia with the weakest finances among the 12 ports and stalled cargo. Draft limits on the Hooghly, a legacy cost base and competition from deeper east-coast ports are plausible causes (draft limits are noted in Sinha 2024, p. 9, and in the c.2008 plan) but were not tested here <span class="tag hyp">Hypothesis</span>.</p>
+  <div class="take"><b>Takeaway.</b> The paradox has several causes: a few established, many inferred, and Deendayal's still open.</div>
+</section>
+
+<!-- ===================== CHAPTER 12 ===================== -->
+<section class="chapter" id="ch12">
+  <div class="ch-num">12</div>
+  <div class="ch-kicker">International benchmarking</div>
+  <h1 class="ch-title">Other countries offer lessons to adapt, not templates to copy</h1>
+  <ul class="km">
+    <li>Fourteen international practices were matched to Indian problems: 2 to replicate, 9 to adapt, 3 to avoid or hold until evidenced.</li>
+    <li>China's operational practices are transferable; its state-financed model is not.</li>
+    <li>All evidence in this chapter is secondary. No primary foreign source has yet been reviewed.</li>
+  </ul>
+</section>
+<section class="body">
+  <div class="box limits"><b>Evidence limitation: secondary-source review.</b> This chapter rests on sources already in the project library: two World Bank reports (2013, 2022), a CSIS brief, the USTR Section 301 report, the GPIP integrity platform and a one-page Kearney summary within an industry report. It reports policy descriptions and outcomes <em>as claimed by those sources</em>; it does not establish comparative performance, and it makes no productivity comparison between Indian and foreign ports. Five primary sources (Singapore MPA, Port of Rotterdam, Portbase, Busan Port Authority, US MARAD) have been identified but await the project owner's approval to download. Practices that depend on them are classed "avoid until evidenced"; Singapore's Tuas terminal, for example, appears in the library only in an opinion piece (Gavankar 2026).</div>
+  <p class="q"><b>Question.</b> Which international practices address India's specific problems, and how transferable are they?</p>
+  {{T:BENCHMARKS}}
+  {{T:BENCH_M}}
+  <h2>Separate operational practice from governance and finance</h2>
+  <p>China's port expansion rested on fiscal scale, state banks, provincial port groups and central mandates; a CSIS estimate puts state support to Chinese shipping and shipbuilding at about US$132 billion over 2010–18 (CSIS 2020, p. 1), and the practice prompted a US Section 301 investigation (USTR 2025). That model is neither reproducible nor desirable for India. The World Bank itself presents China's experience as "not a blueprint" (World Bank 2022, PDF p. 15). What does transfer is operational: dry-port services with regular rail links (Ningbo-Zhoushan), integrated customs clearance, which the World Bank reports saved about 9 hours (World Bank 2022, Table 2.4), and enforced use of shore power. India already runs a single window (Sagar Setu; FICCI and Kearney 2026, PDF p. 10); the transferable element is measuring the end-to-end time saved.</p>
+  <p>Rotterdam's and Dubai's cluster models depend on port land and commercial autonomy. They suit land-rich ports (Paradip, Deendayal, and in future Vadhavan) rather than city ports such as Mumbai and Kolkata. The cheapest lesson is the most transferable: across 303 ports in the GPIP assessment, only 16% fully implement published integrity commitments (GPIP 2026, p. 4). Publishing policies and procedures costs little.</p>
+  <div class="take"><b>Takeaway.</b> India should replicate low-cost transparency and measurement practices, adapt hinterland and cluster models to its landlord structure, and avoid state-finance models. Stronger claims await primary sources.</div>
+</section>
+
+<!-- ===================== CHAPTER 13 ===================== -->
+<section class="chapter" id="ch13">
+  <div class="ch-num">13</div>
+  <div class="ch-kicker">Solutions and policy interventions</div>
+  <h1 class="ch-title">The highest-value interventions are low-cost changes to rules, data and incentives</h1>
+  <ul class="km">
+    <li>Fifteen interventions address the sixteen problems; eight can start within two years at low or low-to-medium cost.</li>
+    <li>Diagnosis comes before capacity at Deendayal; "use before build" applies at low-utilisation ports.</li>
+    <li>Each intervention carries a named lead, a success metric and its own drawbacks.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> What would address the problems, who would do it, and how would we know it worked?</p>
+  {{T:SOLUTIONS}}
+  <p>Three design principles run through the register. <b>Measure before managing:</b> standard definitions, attribution rules and a PPP split (S02) are preconditions for evaluating nearly every other intervention. <b>Diagnose before building:</b> at Deendayal, a call-level decomposition (S01) costs months, while new capacity would address a problem the data say is not capacity. <b>Plan on ranges:</b> capacity in the Mumbai–JNPA cluster should be staged to utilisation triggers under central and high cases (S05), with Vadhavan treated as upside only once construction milestones are met.</p>
+  <p>Each intervention has costs. Fixing definitions breaks comparability once more; berth windows can shift waiting outside the port; ring-fencing Mumbai's liabilities may show larger short-term losses and divert monetisation proceeds from capacity at a pressured port.</p>
+  <div class="take"><b>Takeaway.</b> Most of what India's major ports need first is institutional rather than physical, and inexpensive.</div>
+</section>
+
+<!-- ===================== CHAPTER 14 ===================== -->
+<section class="chapter" id="ch14">
+  <div class="ch-num">14</div>
+  <div class="ch-kicker">Opportunities in India's maritime ecosystem</div>
+  <h1 class="ch-title">The opportunities are in coastal shipping, digital coordination and port-led industry</h1>
+  <ul class="km">
+    <li>Eight opportunities were identified; the strongest evidence of demand is for coastal shipping and digital coordination.</li>
+    <li>No reliable market sizes exist in the library, so opportunities are assessed qualitatively.</li>
+    <li>Several depend on policy that has lapsed or is not yet in place.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> Where could India's maritime ecosystem create value, and how strong is the evidence?</p>
+  {{T:OPPORTUNITIES}}
+  {{T:OPP_M}}
+  <p><b>Coastal shipping and inland waterways</b> have the strongest evidence: coastal cargo is 23% of major-port traffic and drives Paradip's growth, and the MoPSW committee projects net coastal cargo of 240–250 MT by FY2029-30 even in its pessimistic case (MoPSW Committee on Coastal Shipping 2026, s. 4.11, p. 91; the committee's own scenario). <b>Digital coordination</b> builds on platforms already in place, such as the Indian Ports Association's PCS1x port community system (Rathi, Singh and Narayanaswami 2020, PDF p. 10), and addresses the delay that now dominates: waiting outside the port account and time beyond the gate. <b>Port financing and monetisation</b> is large in pipeline terms (31 port projects worth Rs 12,828 crore over FY2022-25 in the National Monetisation Pipeline; NITI Aayog 2021, PDF p. 181), but realised proceeds are not published, and at Mumbai proceeds may fund pensions rather than capacity.</p>
+  <p>Shipbuilding and green infrastructure are weakly evidenced here: the 2016 shipbuilding assistance policy lapsed on 31 March 2026 with no successor in the library (Ministry of Shipping 2016, clause 1b).</p>
+  <div class="take"><b>Takeaway.</b> The near-term opportunities lie where the project data already show demand: coastal cargo and coordination. The long-term ones need policy and evidence that do not yet exist.</div>
+</section>
+
+<!-- ===================== CHAPTER 15 ===================== -->
+<section class="chapter" id="ch15">
+  <div class="ch-num">15</div>
+  <div class="ch-kicker">Strategic priorities and recommendations</div>
+  <h1 class="ch-title">Five actions can start now; capacity investment should follow triggers</h1>
+  <ul class="km">
+    <li>Eleven recommendations in three tiers: five to do now, five to plan now and build in stages, one pilot.</li>
+    <li>All five Tier 1 actions are low-cost and rest on strong project evidence.</li>
+    <li>Each names a lead, supporting stakeholders and a success metric.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> In what order should India act, who should lead, and how should progress be measured?</p>
+  {{T:RECS}}
+  {{T:RECS_M}}
+  <h2>A staged roadmap to 2030</h2>
+  <div class="roadmap">
+    <div class="rm-col"><div class="rm-h">0–2 years · Do now</div><ul><li>Next BPS edition with a data dictionary, definition bridges, correction log and PPP split (REC01)</li><li>Deendayal call-level diagnostic published (REC02)</li><li>Berth windows and cargo-readiness rules at Deendayal and Chennai first (REC03)</li><li>Capex at Mormugao, V.O. Chidambaranar, Chennai and New Mangalore tied to utilisation (REC05)</li><li>Mumbai actuarial gap and funding schedule published (REC06)</li></ul></div>
+    <div class="rm-col"><div class="rm-h">2–5 years · Plan now, build in stages</div><ul><li>JNPA capacity staged to utilisation triggers; Vadhavan milestones tracked separately (REC04)</li><li>Kolkata plan centred on Haldia, mechanisation and inland waterways (REC07)</li><li>Mechanised coastal berths and rail-sea-rail freight at high-coastal ports (REC08)</li><li>Revenue-by-source reporting and commodity revenue benchmarks (REC09)</li><li>Published port-to-gate times at container gateways (REC10)</li></ul></div>
+    <div class="rm-col"><div class="rm-h">Pilot and review</div><ul><li>Shore power where dwell is long, measured by use (REC11)</li><li>Annual review against the success metrics</li><li>Monthly satellite activity monitoring as a trigger for review (S11)</li></ul></div>
+  </div>
+  <h2>Success measures to track</h2>
+  <p>A short headline set covers the whole programme: major-port share of national cargo; revised-definition turnaround time by port; non-port-account waiting; utilisation and real operating surplus per tonne of capacity; Mumbai's actuarial funding gap; coastal tonnes by port; and the direct-port-entry share and gate-to-ship time at container gateways. Most can be reported from data the ports already hold.</p>
+  <div class="take"><b>Takeaway.</b> Measurement, operations and legacy finances come first because they are cheap, evidence-backed and preconditions for judging everything else; capacity follows triggers where pressure is real.</div>
+</section>
+
+<!-- ===================== CHAPTER 16 ===================== -->
+<section class="chapter" id="ch16">
+  <div class="ch-num">16</div>
+  <div class="ch-kicker">Integrated outlook and implications</div>
+  <h1 class="ch-title">Growth, efficiency and financial strength do not move together, so they must be managed separately</h1>
+  <ul class="km">
+    <li>Nine tensions recur across the modules: the dimensions of port performance diverge at the same port.</li>
+    <li>Only Paradip is strong on growth, operations and finance in the recent period.</li>
+    <li>Each port faces a different binding constraint: capacity, operations, cargo or legacy cost.</li>
+  </ul>
+</section>
+<section class="body">
+  <p class="q"><b>Question.</b> What does the evidence say when the modules are read together?</p>
+  <div class="tblwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">The same port can be strong on one dimension and weak on another</h4>
+    <table class="tbl">
+      <thead><tr><th style="width:38%">Tension</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td>Strong finances can coexist with deteriorating operations</td><td>Deendayal: operating ratio 79% → 38% while turnaround time doubled</td></tr>
+        <tr><td>Cargo growth does not imply financial strength</td><td>Paradip and Kamarajar grow fastest but earn less per tonne; ratio change unrelated to growth</td></tr>
+        <tr><td>Spare system capacity does not remove local pressure</td><td>System about 51% (56% in FY2029-30); Mumbai 80%, Kolkata 70%, JNPA 61% (FY2023-25 averages)</td></tr>
+        <tr><td>Satellites corroborate the system, not every port</td><td>System growth 5.78% vs 5.84%; port-year directions agree 70% of the time</td></tr>
+        <tr><td>Higher capacity does not mean higher productivity</td><td>Weak productivity despite spare capacity at Chennai, V.O. Chidambaranar, Mormugao; surplus per tonne of capacity follows utilisation</td></tr>
+        <tr><td>Forecast uncertainty should shape infrastructure decisions</td><td>FY2029-30 range 884–1,091 MT; the 2008 plan reached 54% of its cargo forecast but 81% of its capacity</td></tr>
+        <tr><td>Operational strength, financial weakness at Kolkata</td><td>Haldia turnaround improving; Kolkata has the highest operating ratio</td></tr>
+        <tr><td>Vadhavan may change the region without fixing existing ports</td><td>Planned 164 MTPA by 2030-31; relief for JNPA only if cargo shifts</td></tr>
+        <tr><td>Mumbai's pension funding competes with cluster capex</td><td>Monetisation proceeds routed to pensions (management claim)</td></tr>
+      </tbody>
+    </table>
+    <div class="src"><b>Source:</b> author's analysis (<code>F7_integrated_evidence_map.csv</code>; Chapters 4–9).</div>
+  </div>
+  <h2>Each port has a different binding constraint</h2>
+  {{T:OUTLOOK}}
+  <p>Reading the table by constraint rather than by port gives the policy map. <b>Capacity</b> binds first in the Mumbai–JNPA cluster, then Kolkata, Kamarajar and Paradip. <b>Operations</b> bind at Deendayal. <b>Cargo</b> is the constraint at V.O. Chidambaranar and Mormugao, which have berths but not volume. <b>Legacy cost</b> binds at Mumbai and Kolkata. A single national programme cannot address all four; port-level plans with common measurement can.</p>
+  <div class="take"><b>Takeaway.</b> No composite score would capture this. The evidence supports separate levers for growth, efficiency and finance, applied port by port.</div>
+</section>
+
+<!-- ===================== CHAPTER 17 ===================== -->
+<section class="chapter" id="ch17">
+  <div class="ch-num">17</div>
+  <div class="ch-kicker">Conclusion</div>
+  <h1 class="ch-title">India's major ports are converting growth into scale, not yet into competitiveness</h1>
+</section>
+<section class="body">
+  <h2>The answer</h2>
+  <p>Are India's major ports converting cargo growth into operational efficiency and financial strength? <b>Partly, and mostly not through growth.</b> Cargo rose by half in fifteen years, and satellite data confirm the system's recent growth. Ships were turned round far faster and berths worked twice as hard by FY2018-19, but under the revised measure progress has stalled, and Deendayal has gone sharply backwards. Finances improved almost everywhere, through lower real cost per tonne rather than higher revenue per tonne, and the improvement did not depend on growth. Meanwhile the national market grew faster than the major ports, and their share of it fell by eleven points.</p>
+  <p>Does independent satellite data corroborate official reporting? <b>For the system, yes; for individual ports, only partly.</b> Growth rates agree almost exactly; levels and year-to-year swings often do not, and the largest gaps (Deendayal, Visakhapatnam, Mormugao) remain unexplained. Coastal cargo, the main driver at Paradip, is invisible by design.</p>
+  <h2>Answers to the fourteen sub-questions</h2>
+  <div class="tblwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">What the evidence says for each question, and where it stops</h4>
+    <table class="tbl">
+      <thead><tr><th style="width:5%">#</th><th style="width:71%">Answer</th><th style="width:24%">Limit of the evidence</th></tr></thead>
+      <tbody>
+        <tr><td class="id">Q1</td><td>Cargo rose from 570 to 855 MT (2.9% a year; 3.9% since FY2019-20). Paradip (+94 MT) and Deendayal (+68 MT) delivered 57% of the increase; coal and "other" cargo including containers drove it, while iron ore fell 38 MT.</td><td>"Other cargo" is an unnamed BPS residual</td></tr>
+        <tr><td class="id">Q2</td><td>Yes, and fastest in containers: the major ports' share of national cargo fell from 64.4% to 53.5%, and their share of container tonnes from 82.8% (FY2012-13) to 55.0% (FY2024-25), with Gujarat's non-major ports holding 93% of non-major container tonnes. Non-major ports grew 6.3% a year and took 60% of total cargo growth. About a third of the 2008 plan's miss is share loss (assumption-dependent).</td><td>Tonnes, not TEUs; non-major containers sit inside "others" before FY2012-13</td></tr>
+        <tr><td class="id">Q3</td><td>Yes before FY2019-20: turnaround fell from 127 to 66 hours and pre-berthing waits by 44%. Since then turnaround rose from 51 to 59 hours under the revised definition, waiting shows no consistent trend, and idle time improved (28% to 22%).</td><td>Definition break; six recent data points</td></tr>
+        <tr><td class="id">Q4</td><td>Behind: the system used 51% of stated capacity, and up to about 80% fuller years went with better berth use. Mumbai (80%), Kolkata (70%) and JNPA (61%) are the exceptions.</td><td>Capacity basis undefined; berth occupancy not analysed</td></tr>
+        <tr><td class="id">Q5</td><td>Real revenue per tonne stayed flat (Rs 248); the operating ratio fell from 66% to 43%. Fast-growing bulk ports (Paradip, Kamarajar) earn less per tonne each year.</td><td>Mix effect not decomposed</td></tr>
+        <tr><td class="id">Q6</td><td>Not on the operating line: real operating cost per tonne fell 34%. Below the line, non-operating costs rose from 33% to 43% of total expenditure; at Mumbai in FY2024-25 retirement charges were 1.83 times the operating surplus.</td><td>Capital intensity not measurable with BPS data</td></tr>
+        <tr><td class="id">Q7</td><td>Partial indicators show high utilisation and earnings per tonne of capacity at Mumbai and JNPA, and weak productivity despite spare capacity at Chennai, V.O. Chidambaranar and Mormugao.</td><td>DEA not defensible; managerial vs scale not separable</td></tr>
+        <tr><td class="id">Q8</td><td>At JNPA, yes in association: in 2010-15 the PPP terminals averaged 30,000-42,000 t per ship-berth-day against 20,500 t at the port-run JNPCT (CAG 2015); after JNPCT passed to a private operator in 2023, its turnaround fell from 2.95 to about 1.15 days. At three other ports CAG found mixed results. The ministry puts the PPP share of major-port cargo at 66% (2025-26).</td><td>One port for containers; ship size and terminal age not controlled; not causal</td></tr>
+        <tr><td class="id">Q9</td><td>Closely at system level (overseas cargo 5.78% vs PortWatch 5.84% a year), weakly by port (70% direction agreement). Deendayal, Visakhapatnam and Mormugao gaps remain unexplained; Paradip's coastal growth is invisible to satellites.</td><td>Five years; international trade only</td></tr>
+        <tr><td class="id">Q10</td><td>Daily data reveal long runs of zero port calls that annual totals hide: 92–163 days a year at Mormugao and 45–89 at the Kolkata Dock System, plus 490 days with calls but no estimated trade.</td><td>Monthly seasonality and named shocks not analysed</td></tr>
+        <tr><td class="id">Q11</td><td>Probably significant, but not measurable here. Non-port-account waiting more than doubled in FY2024-25 (8.4 to 19.9 hours). An industry report citing the national Time Release Study puts the post-approval interval at about 84% of measured export time (FICCI and Kearney 2026, secondary).</td><td>No rail or road evacuation data</td></tr>
+        <tr><td class="id">Q12</td><td>About 946 MT in FY2029-30 (80% range 884–1,091 MT). With today's capacity, five ports pass 60% utilisation; the system stays near 56%.</td><td>Connectivity sensitivity not modelled</td></tr>
+        <tr><td class="id">Q13</td><td>Actual capex of the 12 ports was Rs 19,504 crore over FY2020-21 to FY2024-25 (97% of approved outlay); JNPA took 36% while adding 7 MT of stated capacity, and capex ranks only weakly with capacity added (Spearman 0.37). A press report of a ministry review puts 11.4% of a Rs 1.10 lakh crore pipeline in non-core projects.</td><td>Central plan spending only; composition from a press report; return not identifiable</td></tr>
+        <tr><td class="id">Q14</td><td>Chokepoint disruption is the nearest risk (UNCTAD projects zero seaborne trade growth in 2026); east-coast ports, Paradip above all, appear most often in PortWatch's cyclone and flood alerts; space resources are not a factor before 2030.</td><td>No quantified scenarios</td></tr>
+      </tbody>
+    </table>
+    <div class="src"><b>Source:</b> Chapters 2–16 and the sources cited there.</div>
+  </div>
+  <h2>What India's next phase requires</h2>
+  <p>The gains of the past decade came from two sources that are now running down: a broad operational push completed before FY2019-20, and cost restraint that has already taken the operating ratio to 43%. The next phase of competitiveness therefore depends less on building and more on four things: <b>measurement</b> that allows performance to be checked; <b>operational discipline</b> aimed at the waiting that now sits outside the port account and at Deendayal; <b>repair of legacy finances</b> so that operating gains reach the balance sheet; and <b>targeted, trigger-based investment</b> where capacity genuinely binds, above all in the Mumbai–JNPA cluster. The 2008 plan's experience is the reason to plan that investment on ranges rather than targets.</p>
+  <p><b>What would change this conclusion:</b> call-level data on Deendayal's turnaround, authority income split by source, primary international sources, and FY2025-26 statistics showing whether the stall persists.</p>
+  <p><b>Beyond FY2030.</b> Chapter 18 extends the outlook to 2047 under energy-transition and climate scenarios; Chapter 19 assesses resources from space as a speculative horizon.</p>
+  <div class="final">More cargo has made India's major ports bigger and leaner. Making them more competitive is the work of the next five years.</div>
+</section>
+
+<!-- ===================== BACK MATTER ===================== -->
+<!-- ===================== CHAPTER 18 ===================== -->
+<section class="chapter" id="ch18">
+  <div class="ch-num">18</div>
+  <div class="ch-kicker">Looking to 2047: models, energy transition and climate</div>
+  <h1 class="ch-title">By 2047 the ports' problem is too much capacity, not too little, unless cargo follows policy targets</h1>
+  <ul class="km">
+    <li>Long-range models miss when the economy changes gear: forecasts made in FY2009-10 were 74-90% too high by FY2024-25.</li>
+    <li>Scenarios put FY2046-47 cargo at about 1,160-1,650 MT, inside the 1,728 MTPA already in place.</li>
+    <li>Coal and oil (45% of cargo) carry the transition risk; green ammonia replaces only a fraction.</li>
+  </ul>
+</section>
+<section class="body">
+  <h2>Long-range models fail when the economy changes gear</h2>
+  <p><b>The first test of a long forecast is how wrong the same method would have been.</b> Three standard time-series models from <code>statsmodels</code> (a log-linear trend, a damped-trend exponential smoothing model and an ARIMA(0,1,1) model with drift) were fitted to major-port cargo from FY1991-92 (Basic Port Statistics Table 3.2.1). Fitted on data to FY2009-10, all three expected the boom of the 2000s to continue and over-forecast FY2024-25 by 74-90%; the stall of FY2011-12 to FY2013-14 broke them. Fitted on data to FY2014-15, the damped-trend model's average error over ten years was 7.4%, and all ten actual years fell inside its 80% range.</p>
+  {{T:BACKTEST47}}
+  <p>The damped-trend model is therefore the central model. Its forecast for FY2025-26 (880 MT) was 3.8% below the provisional outturn (915 MT). It differs from Chapter 9's port-by-port forecast for FY2029-30 (981 MT against 946 MT) because it uses the national total and a longer history; Chapter 9 remains the report's FY2030 answer.</p>
+  <h2>Three paths to 2047</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">On every path, cargo in FY2046-47 stays below the 1,728 MTPA of capacity in place in 2026</h4>
+    <div class="exh-sub">Major-port cargo, million tonnes, FY1991-92 to FY2024-25 (actual) and FY2025-26 to FY2046-47 (scenarios)</div>
+    <img src="../assets/fig_2047_fan.png" alt="">
+    <div class="note"><b>Note:</b> S1 = damped-trend model with 80% range. S2 = S1 adjusted for an energy transition: coal tonnage peaks in FY2029-30 and then falls 3% a year; crude and products plateau from FY2034-35 and fall 1.5% a year after FY2039-40; green-ammonia exports start in FY2030-31. S3 = the major ports keep their FY2024-25 share (53.5%) of the Maritime India Vision 2030 throughput target of 2,200 MT, then grow at the S1 rate. All S2 and S3 adjustments are assumptions, not forecasts.</div>
+    <div class="src"><b>Source:</b> MoPSW, Basic Port Statistics 2024-25, Table 3.2.1; MoPSW monthly cargo bulletin, March 2026 (provisional); PIB (2026a, 2026b); author's model (<code>outputs/extension/</code>).</div>
+  </figure>
+  {{T:SCEN47}}
+  <p><b>The capacity question reverses.</b> The ministry's Maritime Amrit Kaal Vision 2047 aims for more than 10,000 MTPA of port capacity across all ports, against 2,818 MTPA in 2025-26 (MoPSW n.d., pp. 13-14; PIB 2026b). If the major ports kept their present 61% share of that capacity, they would have about 6,130 MTPA, and even the policy-target path would use 27% of it. The 1,728 MTPA already in place would be 67-95% used by FY2046-47. The binding constraints in Chapters 5 and 7 (waiting, landside logistics, where capacity sits) matter more than the total.</p>
+  <h2>The energy transition takes tonnes out of the bulk ports</h2>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">A coal and oil transition would remove about 240 MT by FY2046-47; green ammonia would add back about 28 MT</h4>
+    <div class="exh-sub">Coal, crude and products, and green-ammonia exports in the S1 (trend share) and S2 (transition) scenarios, million tonnes, FY2025-26 to FY2046-47</div>
+    <img src="../assets/fig_2047_transition.png" alt="">
+    <div class="note"><b>Note:</b> Ammonia tonnage assumes half of India's green hydrogen is exported as ammonia: 5 MMT of hydrogen by 2030 (the National Green Hydrogen Mission target) rising to an assumed 10 MMT by 2047. One tonne of hydrogen travels as 5.63 tonnes of ammonia (ratio of molar masses, 17.03/3.02). Coal and oil paths are illustrative assumptions.</div>
+    <div class="src"><b>Source:</b> PIB (2025); author's model (<code>X3_2047_scenarios.csv</code>).</div>
+  </figure>
+  <p><b>Coal and oil are 45% of major-port cargo today and the most exposed.</b> Coal (150 MT) and crude and products (234 MT) made up 45% of FY2024-25 cargo. UNCTAD expects coal to be the only major energy cargo to decline in 2026 and 2027, by about 1% a year, as China and India produce more at home (UNCTAD 2026, <em>Review of Maritime Transport</em>). In the transition scenario, coal at the major ports falls to about 103 MT by FY2046-47 instead of 241 MT, and oil to 272 MT instead of 376 MT. Paradip, Deendayal, Visakhapatnam and Kamarajar carry most of this risk, because coal and oil drove their growth (Chapter 4).</p>
+  <p><b>Green hydrogen gives three bulk ports a new role, not a replacement volume.</b> In October 2025 the Ministry of New and Renewable Energy named Deendayal, V.O. Chidambaranar and Paradip as green-hydrogen hubs; Kandla has commissioned a 140-tonne-a-year electrolyser and V.O. Chidambaranar a pilot plant, and a green-methanol bunkering facility is planned for a Kandla–Tuticorin green shipping corridor (PIB 2025). The Vision 2047 aims for hydrogen or ammonia bunkering and carbon-neutral operation at every major port (MoPSW n.d.). Even with half of a 10 MMT hydrogen industry exported as ammonia, the 28 MT that results replaces only about an eighth of the 240 MT of coal and oil tonnes the transition would remove.</p>
+  <p><b>The fleet is changing faster than port fuel supply.</b> About 46% of the global orderbook by tonnage was alternative-fuel capable in 2026, while 5.2% of the operating fleet (excluding LNG carriers) was (UNCTAD 2026, <em>Review of Maritime Transport</em>, ch. II). Ports that offer methanol, ammonia or shore power early will matter to these ships; Recommendation 11 (shore-power pilots) is the first step.</p>
+  <h2>Climate risk is real at the berth and unquantified at the port</h2>
+  <p><b>Cyclones close ports for days, not months.</b> Across 12 port-cyclone pairs (seven cyclones) at Indian major ports between 2019 and 2024 recorded in IMF PortWatch, daily port calls during the storm fell by a median 40% compared with the week before (by 83-100% for Nisarga at Mumbai–JNPA, Yaas at Paradip and Tauktae at Mormugao), and in 10 of the 12 cases recovered to at least the pre-storm level within a week. A five-day storm at the median effect removes about two days of calls, roughly 0.5% of a year, before any catch-up. East-coast ports (Paradip, Haldia, Kolkata) appear in most events.</p>
+  <p><b>Sea-level rise is the slower risk, and no Indian port-level estimate exists.</b> The IPCC finds that coastal infrastructure, including ports, faces growing exposure to sea-level rise, storm surge and coastal flooding, and that adaptation needs rise sharply with warming (IPCC 2022, Chapter 6 and Technical Summary). The project's sources contain no quantified flooding or sea-level assessment for any Indian major port, so none is made here; such a study is a precondition for the 2047 capacity plan.</p>
+  <div class="box limits"><b>Limits of this chapter.</b> The models extrapolate one national series and ignore prices, GDP and policy except through stated assumptions; their 15-year backtest error was about 50%. The transition paths, the ammonia volumes and the major-port share of future capacity are assumptions chosen to show sensitivity, not forecasts. Port-level 2047 figures are not produced because the port series are too short and volatile.</div>
+  <div class="take"><b>Takeaway.</b> Plan the 2047 port system on ranges and triggers: fill and re-purpose bulk capacity exposed to coal and oil, build fuel and power supply for the new fleet, and commission a port-level climate-risk study before adding capacity on vulnerable coasts.</div>
+</section>
+
+<!-- ===================== CHAPTER 19 ===================== -->
+<section class="chapter" id="ch19">
+  <div class="ch-num">19</div>
+  <div class="ch-kicker">Horizon scan: resources from space <span class="tag hyp">Speculative</span></div>
+  <h1 class="ch-title">Space mining will not move Indian port cargo before 2047; its effects, if any, arrive through minerals and fuels</h1>
+  <ul class="km">
+    <li>Space mining is a demonstration market of about USD 1.4 billion, aimed at use in space.</li>
+    <li>Its law and governance are unsettled; sceptics put asteroid mining about 30 years away.</li>
+    <li>Any effect on Indian ports before 2047 is indirect, through minerals and fuels, and unquantifiable.</li>
+  </ul>
+</section>
+<section class="body">
+  <h2>The industry is a demonstration market measured in single-digit billions</h2>
+  <p><b>Hardware has barely left Earth.</b> The start-up AstroForge launched its first asteroid spacecraft, Odin, in February 2025 at a cost of about USD 6.5 million and then lost reliable contact with it; the only asteroid samples returned so far come from state missions such as Japan's Hayabusa probes and NASA's OSIRIS-REx (Sims 2025). Launch costs have fallen from about USD 10,000 per pound fifteen years ago to a few thousand, the change that makes the idea discussable at all (Sims 2025).</p>
+  <p><b>The market is small and inward-looking.</b> A commercial market study values space mining at USD 1.44 billion in 2025 and USD 4.07 billion by 2034, with the Moon (61%) and water/ice (51%) the largest segments in 2026 and North America holding 72% of the market (Fortune Business Insights 2026). Water matters because it can become rocket propellant and life support in space; little of the value comes from shipping material to Earth. These are a market-research firm's estimates, not official data.</p>
+  <figure class="exh">
+    <div class="exh-label">Exhibit {{EX}}</div>
+    <h4 class="exh-title">The dated milestones run from demonstration missions to a 2047 port vision, with asteroid mining itself still beyond it</h4>
+    <div class="exh-sub">Dated events and forecasts in the sources reviewed, 2025 to 2055</div>
+    <img class="w80" src="../assets/fig_space_timeline.png" alt="">
+    <div class="note"><b>Note:</b> Forecast values (market sizes, the space economy) are third-party projections reported by the sources; none is endorsed here. Grey marks an item beyond 2047.</div>
+    <div class="src"><b>Source:</b> Sims (2025); Fortune Business Insights (2026); Santos and Carvalho (2026); PIB (2025); MoPSW (n.d.).</div>
+  </figure>
+  <h2>Governance, not technology, sets the pace</h2>
+  <p><b>The law is unsettled.</b> The 1967 Outer Space Treaty is the only binding instrument; the United States (2015) and Luxembourg have legislated private rights to extracted resources, while Russia and China read the treaty as prohibiting ownership (Conrad, Taylor and Wells 2024). For China, deep-sea and space resources are framed as strategic goals of becoming a maritime and space power rather than short-term commercial ventures (Yu 2024). Organisation scholars describe space mining as an emerging field shaped by competing entrepreneurial, sustainability and regulatory logics, with its governance regime not yet institutionalised (Modell 2025). A network framework for interplanetary logistics sets out a phased roadmap only to 2040, starting with terrestrial and cislunar logistics (Santos and Carvalho 2026).</p>
+  <h2>What it could mean for Indian ports</h2>
+  <div class="tblwrap mxwrap">
+    <div class="exh-label">Table {{TB}}</div>
+    <h4 class="exh-title">Four pathways from space resources to Indian ports, none likely to be material before 2047</h4>
+    <table class="mx">
+      <thead><tr><th class="corner"></th><th>Mechanism</th><th>Plausibility by 2047</th><th>Effect on major-port cargo</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><th class="rh">Metals shipped to Earth</th><td>Platinum-group metals or rare earths returned and sold on Earth</td><td><span class="chip lo">Low</span>Sceptics put asteroid mining about 30 years away</td><td><span class="chip lo">Negligible</span>Value per kilogram is high, tonnage tiny (rhodium about USD 183,000/kg)</td><td>Sims 2025</td></tr>
+        <tr><th class="rh">Prices of critical minerals</th><td>Credible future supply from space damps prices of minerals India imports by sea</td><td><span class="chip lo">Low</span>No production exists</td><td><span class="chip md">Indirect</span>Through import values, not tonnes</td><td>Inference</td></tr>
+        <tr><th class="rh">Space-industry supply chains</th><td>Launch, satellite and lunar hardware moved through container gateways</td><td><span class="chip md">Medium</span>Space economy growing</td><td><span class="chip lo">Small</span>High-value, low-volume container cargo</td><td>Sims 2025 (USD 1.8 trillion space economy forecast quoted)</td></tr>
+        <tr><th class="rh">Emissions and the green transition</th><td>Lower-carbon metal supply; if credible, adds to pressure on terrestrial mining and its bulk exports</td><td><span class="chip lo">Low</span>Single study</td><td><span class="chip lo">Negligible</span>by 2047</td><td>A 2018 study cited by Sims (2025): about 150 kg CO<sub>2</sub> per kg of asteroid platinum against 40,000 kg on Earth</td></tr>
+      </tbody>
+    </table>
+    <div class="mxlegend">Plausibility and effect are the author's qualitative judgements from the cited sources; no figure is estimated.</div>
+    <div class="src"><b>Source:</b> author's assessment of Sims (2025), Conrad, Taylor and Wells (2024), Yu (2024), Modell (2025), Santos and Carvalho (2026) and Fortune Business Insights (2026).</div>
+  </div>
+  <p><b>India's interest is strategic and indirect.</b> No source in the library quantifies an effect of space resources on Indian port traffic. The nearer link to the ports is the same one Chapter 18 describes: critical minerals and new fuels for the energy transition. A port system that measures its cargo well and plans on ranges can absorb these changes as they come; none of them justifies capacity today.</p>
+  <div class="take"><b>Takeaway.</b> Treat space resources as a watch item: track policy and market milestones, keep them out of capacity planning, and focus on the terrestrial critical-mineral and fuel flows that will reach the ports first.</div>
+</section>
+
+<section class="back" id="limitations">
+  <div class="eyebrow">Back matter</div>
+  <h1 class="bm-title">Methodological and data limitations</h1>
+  <h2>Methodological limitations</h2>
+  <ul class="tight">
+    <li><b>Association, not causation.</b> Cross-port correlations rest on 11–12 ports; within-port associations on 5–6 years. Only a few tests reach p &lt; 0.10, and some may be chance.</li>
+    <li><b>Short recent window.</b> The revised turnaround definition gives six annual points, so most recent operational trends are classed "mixed" or "insufficient evidence".</li>
+    <li><b>Rule-based classes.</b> Trend, financial, capacity and outlook classes use thresholds stated in advance (for example 2% a year, 10% change, 60%/40% utilisation, ±1% a year revenue per tonne). Different thresholds would move some ports between classes.</li>
+    <li><b>Forecasts.</b> Univariate extrapolations on 15 annual points; no commodity, macroeconomic or policy drivers; intervals assume errors grow with the square root of the horizon and that FY2017-25 errors are representative; capacity is held static.</li>
+    <li><b>2008 plan decomposition.</b> Depends on a constant-share counterfactual; compares a FY2025-26 plan with FY2024-25 actuals.</li>
+    <li><b>No efficiency frontier.</b> DEA was not run because input scope excludes PPP terminals; partial indicators cannot rank overall efficiency.</li>
+    <li><b>International evidence</b> is secondary; transferability judgements are qualitative.</li>
+    <li><b>Scope reductions.</b> Q8 (PPP vs public productivity) is answered for JNPA containers only and Q13 (capex) at port level only; Q6, Q7, Q10, Q11, Q12 and Q14 are also answered only in part (Table 1). The 2047 scenarios (Chapter 18) rest on stated assumptions and a model whose 15-year backtest error was about 50%. Risk and long-run forces (Q14) are covered by cited outlooks and a descriptive count, not by quantified scenarios.</li>
+  </ul>
+  <h2>Data limitations</h2>
+  <ul class="tight">
+    <li><b>Turnaround time</b> cannot be bridged across FY2019-20; the start year of the revised definition is contradictory within BPS (FY2018-19 vs FY2019-20).</li>
+    <li><b>Port vs non-port delay</b> is not defined in BPS and is attributed differently by different ports.</li>
+    <li><b>Capacity basis</b> (rated, design or installed; PPP treatment) is not stated; two editions print the previous year's capacity.</li>
+    <li><b>Conflicting tables:</b> printed operating ratios differ from income and expenditure in 22 entity-years; two pre-berthing tables disagree by more than three times in four port-years; printed all-ports net surplus differs from the sum of ports in 9 of 15 years.</li>
+    <li><b>Commodity data</b> are missing for some port-years; "other cargo" is an unnamed residual.</li>
+    <li><b>Finance:</b> no cost by nature (staff, pension), profit after tax, cash flow or return on capital in BPS; the deflator is economy-wide.</li>
+    <li><b>PortWatch</b> covers international trade by AIS-equipped vessels only, five financial years, with modelled volumes; Mumbai and JNPA cannot be separated.</li>
+    <li><b>External sources</b> were read at the sections cited, not cover to cover; several are dated or secondary.</li>
+  </ul>
+</section>
+
+<section class="back" id="references">
+  <h1 class="bm-title">References</h1>
+  <ol class="refs">
+    <li>Azadnia, A. and Miller-Hooks, E. (2026). <em>Incident Risk Prediction for Global Maritime Networks Under a Changing Climate</em>. Risk Analysis. <a href="https://doi.org/10.1111/risa.70340">https://doi.org/10.1111/risa.70340</a></li>
+    <li>Blanchette, J., Hillman, J. E., McCalpin, M. and Qiu, M. (2020). <em>Hidden Harbors: China's State-backed Shipping Industry</em>. CSIS Brief, July 2020, p. 1. <a href="https://www.csis.org/analysis/hidden-harbors-chinas-state-backed-shipping-industry">https://www.csis.org/analysis/hidden-harbors-chinas-state-backed-shipping-industry</a></li>
+    <li>CAG (2015). <em>Performance Audit on Public Private Partnership Projects in Major Ports</em>. Report No. 49 of 2015, Comptroller and Auditor General of India, para 4.4.</li>
+    <li>Conrad, C., Taylor, K. and Wells, M. (2024). <em>The Future of Mining in Outer Space</em>. The Regulatory Review (Penn Program on Regulation), 12 October 2024. <a href="https://www.theregreview.org/2024/10/12/the-future-of-mining-in-outer-space/">https://www.theregreview.org/2024/10/12/the-future-of-mining-in-outer-space/</a></li>
+    <li>Demir, M., Erol, S. and Yildiz, S. (2024). <em>A Prediction Model for Maritime Accidents and Associated Risks in Arctic Routes Using Deep Learning</em>. Turkish Journal of Fisheries and Aquatic Sciences 24(SI). <a href="https://doi.org/10.4194/TRJFAS27015">https://doi.org/10.4194/TRJFAS27015</a></li>
+    <li>ET Infra (2026). Manoj, P. <em>Ministry raps major port authorities for spike in non-core projects using own funds</em>. ET Infra, 16 November 2026 (reports a ministry document not made public). <a href="https://infra.economictimes.indiatimes.com/news/ports-shipping/ministry-raps-major-port-authorities-for-spike-in-non-core-projects-using-own-funds/135871125">Link</a></li>
+    <li>FICCI and Kearney (2026). <em>India's maritime agenda for 2030: From efficient ports to globally connected trade gateways</em>. November 2026. Cited pages: PDF pp. 9, 10, 12, 14. <a href="https://www.kearney.com/industry/transportation-travel/article/india-s-maritime-agenda-for-2030">https://www.kearney.com/industry/transportation-travel/article/india-s-maritime-agenda-for-2030</a></li>
+    <li>Fortune Business Insights (2026). <em>Space Mining Market Size, Share &amp; Industry Analysis, 2026–2034</em> (report FBI102669, summary page). Commercial market research. <a href="https://www.fortunebusinessinsights.com/space-mining-market-102669">https://www.fortunebusinessinsights.com/space-mining-market-102669</a></li>
+    <li>Gavankar (2026). <em>Ports as Engines of Resilience</em>. Observer Research Foundation, Expert Speak (opinion). <a href="https://www.orfonline.org/expert-speak/ports-as-engines-of-resilience">https://www.orfonline.org/expert-speak/ports-as-engines-of-resilience</a></li>
+    <li>Global Port Integrity Platform (2026). <em>GPIP: A Data-Driven Assessment of Port Integrity Worldwide</em>. White paper, May 2026, p. 4. <a href="https://www.porteconomics.eu/global-port-integrity-platform-a-data-driven-assessment-of-port-integrity-worldwide/">https://www.porteconomics.eu/global-port-integrity-platform-a-data-driven-assessment-of-port-integrity-worldwide/</a></li>
+    <li>ICRA (2026). <em>Indian Port &amp; Port Logistics Sector</em>. Sector outlook, 2026, p. 4. <a href="https://www.icra.in/Rating/DownloadResearchSpecialCommentReport?id=6943">https://www.icra.in/Rating/DownloadResearchSpecialCommentReport?id=6943</a></li>
+    <li>IMF PortWatch (2026). Daily Ports Data, Ports database and Disruptions database. International Monetary Fund; sources as stated by PortWatch: Kpler; UN Global Platform; IMF PortWatch. Vintage downloaded 20 November 2026. <a href="https://portwatch.imf.org/">https://portwatch.imf.org/</a></li>
+    <li>IMF PortWatch (2026). <em>Data &amp; Methodology</em> and <em>FAQs</em>. <a href="https://portwatch.imf.org/pages/data-and-methodology">https://portwatch.imf.org/pages/data-and-methodology</a></li>
+    <li>IPCC (2022). Dodman, D. et al. <em>Cities, Settlements and Key Infrastructure</em>, Chapter 6, and <em>Technical Summary</em>, in Climate Change 2022: Impacts, Adaptation and Vulnerability (AR6 WGII). Cambridge University Press.</li>
+    <li>JNPA (2026). <em>Operating Performance Profile</em> and <em>Container Terminals</em> web pages, Jawaharlal Nehru Port Authority (accessed 30 November 2026). <a href="https://www.jnport.gov.in/page/operating-performance-profile/VlBENDQ1TFJ3anBGd3ZHNGFYWm12UT09">Link</a></li>
+    <li>Kader, S. and Tantri, M. (2023). <em>Performance of Major Ports in India: Inter and Intra Port Analysis</em>. ISEC Working Paper 564, PDF p. 3. <a href="https://www.isec.ac.in/wp-content/uploads/2024/04/WP-564-Shafeeqe-Malini_Final.pdf">https://www.isec.ac.in/wp-content/uploads/2024/04/WP-564-Shafeeqe-Malini_Final.pdf</a></li>
+    <li>Lan, H., Wang, S. and Zhang, W. (2024). <em>Predicting types of human-related maritime accidents with explanations using selective ensemble learning and SHAP method</em>. Heliyon 10, e30046. <a href="https://doi.org/10.1016/j.heliyon.2024.e30046">https://doi.org/10.1016/j.heliyon.2024.e30046</a></li>
+    <li>Ministry of Ports, Shipping and Waterways (MoPSW). <em>Basic Port Statistics of India</em>, annual editions FY2010-11 to FY2024-25 (tables 1.6, 2.1.14, 2.1.24, 3.1.1, 3.2.3, 3.2.9, 3.2.10 and others as cited). Link: FY2024-25 edition; the URL of every edition is listed in the project file <code>data/raw/ministry/bps/_links.txt</code>. <a href="https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf">https://shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf</a></li>
+    <li>Ministry of Shipping (2016). <em>Guidelines for Implementation of Shipbuilding Financial Assistance Policy</em>. Clause 1(b) (validity to 31 March 2026). <a href="https://shipmin.gov.in/en/orders/guideline">https://shipmin.gov.in/en/orders/guideline</a></li>
+    <li>Ministry of Shipping (2016). <em>Sagarmala: National Perspective Plan</em> and annexes, PDF p. 243 (link: release of the plan). <a href="https://www.pib.gov.in/newsite/printrelease.aspx?relid=138881">https://www.pib.gov.in/newsite/printrelease.aspx?relid=138881</a></li>
+    <li>Ministry of Shipping / Indian Ports Association (c.2008). <em>Perspective Plans for Major Ports</em>. Port of Rotterdam Authority as adviser. Appendix I (PDF p. 36); p. 2. <a href="https://shipmin.gov.in/sites/default/files/27963559-Perspectiveplans.pdf">https://shipmin.gov.in/sites/default/files/27963559-Perspectiveplans.pdf</a></li>
+    <li>Modell, S. (2025). Space mining as an emerging organisational field: an institutional logics perspective. <em>Space Policy</em> 74, 101712.</li>
+    <li>MoPSW (2026). <em>Cargo handled at Major Ports, March 2026</em> (monthly bulletin, PDMP 2.0). Ministry of Ports, Shipping and Waterways.</li>
+    <li>MoPSW (n.d.). <em>Maritime Amrit Kaal Vision 2047</em>. Ministry of Ports, Shipping and Waterways, pp. 13-14 (strategic aspirations). shipmin.gov.in.</li>
+    <li>MoPSW Committee on Coastal Shipping (2026). <em>Coastal Shipping in India: Potential for Growth and Action Framework</em>. Table 3 (PDF p. 15), Table 58 (PDF p. 93), s. 4.11 (p. 91). <a href="https://dgma.gov.in/download/1769691524_697b598415456_coastal-committee-report-final-jan2026.pdf">https://dgma.gov.in/download/1769691524_697b598415456_coastal-committee-report-final-jan2026.pdf</a></li>
+    <li>MoPSW. <em>Maritime Amrit Kaal Vision 2047</em>. Table 46, PDF p. 287. <a href="https://shipmin.gov.in/en/content/maritime-amrit-kaal-vision-2047">https://shipmin.gov.in/en/content/maritime-amrit-kaal-vision-2047</a></li>
+    <li>Mumbai Port Authority (2025). <em>Annual Accounts 2024-25, with Separate Audit Report and Action Taken Note</em>. P&amp;L printed p. 12 (PDF p. 16); Schedule XII printed p. 31 (PDF p. 37); audit comment B.1 and reply printed pp. 84–85 (PDF pp. 90–91). <a href="https://shipmin.gov.in/en/content/annual-audit-report-mumbai-port-authority-year-2024-25">https://shipmin.gov.in/en/content/annual-audit-report-mumbai-port-authority-year-2024-25</a></li>
+    <li>Munim, Z. H., Sørli, M. A., Kim, H. and Alon, I. (2024). <em>Predicting maritime accident risk using Automated Machine Learning</em>. Reliability Engineering and System Safety 248, 110148. <a href="https://doi.org/10.1016/j.ress.2024.110148">https://doi.org/10.1016/j.ress.2024.110148</a></li>
+    <li>NITI Aayog (2021). <em>National Monetisation Pipeline</em>, Vol. II: Asset Pipeline. Ports chapter, PDF pp. 181–186 of the combined project copy. <a href="https://www.niti.gov.in/sites/default/files/2021-08/Vol_2_NATIONAL_MONETISATION_PIPELINE_23_Aug_2021.pdf">https://www.niti.gov.in/sites/default/files/2021-08/Vol_2_NATIONAL_MONETISATION_PIPELINE_23_Aug_2021.pdf</a></li>
+    <li>PIB (2025). <em>Unlocking India's Green Hydrogen Production Potential</em>. Press Information Bureau, 12 November 2025, Release ID 2189126. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2189126">Link</a></li>
+    <li>PIB (2026a). <em>Port Modernization and Expansion</em> (Rajya Sabha reply). Press Information Bureau, 28 July 2026, Release ID 2290493. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290493">Link</a></li>
+    <li>PIB (2026b). <em>Maritime India Vision 2030</em> (Rajya Sabha reply). Press Information Bureau, 21 July 2026, Release ID 2286971. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286971">Link</a></li>
+    <li>PIB (2026c). <em>Ownership of Ports in the Country</em> (Rajya Sabha reply). Press Information Bureau, 21 July 2026, Release ID 2286968. <a href="https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2286968">Link</a></li>
+    <li>Press Information Bureau (2026). <em>India Expedites Maritime Capacity Expansion</em>. MoPSW release PRID 2292046, 30 July 2026. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292046">https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292046</a></li>
+    <li>Rathi, A., Singh and Narayanaswami (2020). <em>Enhancing Port Performance: A Case of Jawaharlal Nehru Port Trust</em>. IIM Ahmedabad Working Paper, December 2020, PDF p. 10. <a href="https://www.iima.ac.in/publication/enhancing-port-performance-case-jawaharlal-nehru-port-trust">https://www.iima.ac.in/publication/enhancing-port-performance-case-jawaharlal-nehru-port-trust</a></li>
+    <li>Santos, C. C. R. and de Carvalho, L. S. (2026). A network-based framework for interplanetary logistics governance. <em>Transportation Research Interdisciplinary Perspectives</em> 36, 101848.</li>
+    <li>Sims, J. (2025). <em>Are we on the verge of mining metals from the asteroids above Earth?</em> BBC Future, 23 March 2025. <a href="https://www.bbc.com/future/article/20250320-how-close-are-we-really-to-mining-asteroids">https://www.bbc.com/future/article/20250320-how-close-are-we-really-to-mining-asteroids</a></li>
+    <li>Sinha (2024). <em>Building bridges across the Indian Ocean: Australia-India cooperation for port development</em>. United States Studies Centre, University of Sydney, 13 December 2024, p. 9. <a href="https://www.ussc.edu.au/building-bridges-across-the-indian-ocean-australia-india-cooperation-for-port-development">https://www.ussc.edu.au/building-bridges-across-the-indian-ocean-australia-india-cooperation-for-port-development</a></li>
+    <li>UNCTAD (2026). <em>Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty</em>. Press release UNCTAD/PRESS/PR/2026/020 on the Review of Maritime Transport 2026, 26 November 2026. <a href="https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty">https://unctad.org/press-material/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty</a></li>
+    <li>UNCTAD (2026). <em>Review of Maritime Transport 2026</em>. United Nations Conference on Trade and Development, Geneva (chapter I energy trades; chapter II, figure II.9, fleet and orderbook).</li>
+    <li>United States Trade Representative (2025). <em>Section 301 Investigation: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance</em>. <a href="https://ustr.gov/sites/default/files/enforcement/301Investigations/USTRReportChinaTargetingMaritime.pdf">https://ustr.gov/sites/default/files/enforcement/301Investigations/USTRReportChinaTargetingMaritime.pdf</a></li>
+    <li>World Bank (2013). <em>Reforming the Indian Ports Sector</em>. PDF pp. 13, 19. <a href="https://openknowledge.worldbank.org/entities/publication/e70dec2b-2c5b-56b2-9054-e3778e3991b9">https://openknowledge.worldbank.org/entities/publication/e70dec2b-2c5b-56b2-9054-e3778e3991b9</a></li>
+    <li>World Bank (2026). <em>World Development Indicators</em>: GDP deflator, India (NY.GDP.DEFL.ZS), fiscal-year basis; underlying data MoSPI. Accessed 29 November 2026. <a href="https://data.worldbank.org/indicator/NY.GDP.DEFL.ZS?locations=IN">https://data.worldbank.org/indicator/NY.GDP.DEFL.ZS?locations=IN</a></li>
+    <li>World Bank (Aritua, Chiu, Cheng, Farrell and de Langen) (2022). <em>Developing China's Ports: How the Gateways to Economic Prosperity Were Revived</em>. PDF p. 15; Box 2.10; Table 2.4; printed p. 62. <a href="https://doi.org/10.1596/978-1-4648-1849-3">https://doi.org/10.1596/978-1-4648-1849-3</a></li>
+    <li>WTO (2026). <em>Global Trade Outlook and Statistics: Update, October 2026</em>. p. 3. <a href="https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf">https://www.wto.org/english/res_e/booksp_e/gtos1026_e.pdf</a></li>
+    <li>Yu, H. (2024). The development of China's extraterritorial mineral resources exploration and exploitation in the deep seabed and outer space. <em>Resources Policy</em> 93, 105060.</li>
+  </ol>
+  <p class="small">Links were checked on 29 November 2026 and point to the publisher's own page or file wherever one exists (DOI for journal articles). Project outputs cited in exhibits (CSV tables and charts) are listed in Appendix E. Where a source names an institution only, the institution is cited; author initials are given where the source prints them.</p>
+</section>
+
+<section class="back" id="appendix-a">
+  <h1 class="bm-title">Appendix A. Port definitions and scope</h1>
+  {{T:PORTS}}
+  <p class="small">Major ports are those administered by the central government (Major Port Authorities Act, 2021; Kamarajar is a company owned by the central government and included in BPS major-port totals). The all-India total (BPS Table 3.1.1) includes non-major ports and is used only for share calculations.</p>
+</section>
+
+<section class="back" id="appendix-b">
+  <h1 class="bm-title">Appendix B. Detailed methodology</h1>
+  <table class="tbl">
+    <thead><tr><th style="width:24%">Item</th><th>Rule applied</th></tr></thead>
+    <tbody>
+      <tr><td>CAGR</td><td>(V<sub>end</sub> / V<sub>start</sub>)<sup>1/n</sup> − 1. Full window n = 14 (FY2010-11 → FY2024-25); pre-COVID n = 9; recent n = 5. Log-trend = exp(OLS slope of ln value on year) − 1.</td></tr>
+      <tr><td>Turnaround time</td><td>Hours (BPS days × 24 to the FY2020-21 edition). Old definition FY2010-11..FY2018-19; revised FY2019-20..FY2024-25; never joined. Trend = log-linear within period; sustained = |trend| ≥ 2%/yr and Kendall p &lt; 0.10; stable = |trend| &lt; 2%/yr.</td></tr>
+      <tr><td>Other operational indicators</td><td>Change = two-year average at end vs start of window; improving / deteriorating = Kendall p &lt; 0.10 in that direction and |change| ≥ 10%. Synthesis: improving = ≥ 2 of 4 indicators improving and none deteriorating.</td></tr>
+      <tr><td>Kolkata (SMP)</td><td>Additive measures = KDS + HDC (calculated). TRT and PBDT = ship-call-weighted (reproduces printed all-ports values within tolerance); idle time and OSBD kept by dock.</td></tr>
+      <tr><td>Real money</td><td>Constant FY2024-25 Rs using the WDI GDP deflator (fiscal-year basis; WDI year t = FY t to t+1, checked against the FY2020-21 contraction).</td></tr>
+      <tr><td>Revenue and cost per tonne</td><td>10 × Rs crore ÷ cargo handled (MT) = Rs per tonne.</td></tr>
+      <tr><td>Operating ratio</td><td>Operating expenditure ÷ operating income × 100 (calculated); printed ratio retained alongside.</td></tr>
+      <tr><td>Capacity utilisation</td><td>Cargo ÷ end-of-FY capacity (BPS Table 1.6) × 100. Bands: ≥ 60% approaching pressure; &lt; 40% substantial spare (reference only).</td></tr>
+      <tr><td>Correlations</td><td>Spearman rank correlation; leave-one-out ranges reported where n ≤ 12. Within-port analysis uses deviations from each port's own mean.</td></tr>
+      <tr><td>PortWatch</td><td>Daily data aggregated to financial years. Trade (imports + exports) vs official overseas cargo; calls vs vessels sailed (proxy). Corroborated = |CAGR gap| ≤ 3 pp and ≥ 3 of 4 year-on-year directions agree.</td></tr>
+      <tr><td>DEA decision</td><td>Not run: authority inputs exclude PPP terminals whose cargo is counted; a one-input DEA on capacity equals relative utilisation.</td></tr>
+      <tr><td>Evidence labels</td><td>Project data, external evidence, inference, hypothesis, recommendation; values labelled reported, calculated or assumed.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="back" id="appendix-c">
+  <h1 class="bm-title">Appendix C. Supplementary tables</h1>
+  {{T:SUPP}}
+</section>
+
+<section class="back" id="appendix-d">
+  <h1 class="bm-title">Appendix D. Forecast assumptions</h1>
+  <ul class="tight">
+    <li><b>Target:</b> cargo handled (MT) by each of the 12 authorities; FY2030 means FY2029-30.</li>
+    <li><b>Training data:</b> FY2010-11 to FY2024-25, observed values including FY2020-21 (COVID).</li>
+    <li><b>Candidate models:</b> naive (no change), drift, CAGR, linear trend, Holt damped trend.</li>
+    <li><b>Backtest:</b> rolling origin, origins FY2017-18 to FY2023-24, horizons 1–5 (25 forecasts per model and series), no look-ahead; plus a fixed holdout trained to FY2018-19.</li>
+    <li><b>Selection:</b> lowest WAPE over horizons 1–5; the simplest model within 1 percentage point; naive if nothing beats it. Fixed before results.</li>
+    <li><b>System:</b> sum of port forecasts (bottom-up). Cross-checks: direct drift on the total; each port's lowest-WAPE model; continued 15-year log trend.</li>
+    <li><b>Intervals:</b> 10th and 90th percentiles of each series' backtest log errors, scaled by √h.</li>
+    <li><b>Capacity:</b> held at FY2024-25 stated capacity; required capacity computed for ≤ 60% utilisation. Vadhavan excluded.</li>
+  </ul>
+  {{T:FORECASTS}}
+</section>
+
+<section class="back" id="appendix-e">
+  <h1 class="bm-title">Appendix E. Evidence and source notes</h1>
+  <h2>Traceability</h2>
+  <p>Every headline number in this report is recorded in <code>docs/FINAL_EVIDENCE_LEDGER.md</code> with its file, location, period, classification, confidence and limitation. Seventy-nine of them were recomputed from the analytical tables by <code>deliverables/report/source/audit_claims.py</code>; all matched (<code>claim_checks.csv</code>). The scanned pages behind the 2008 plan comparison (PDF p. 36) and the Mumbai bridge (PDF pp. 16, 37, 90) were re-read from page images.</p>
+  <h2>Analytical outputs used</h2>
+  <p class="small">Tables in <code>outputs/tables/</code>: port_year_panel; A1_cargo_cagr, A1_growth_contribution, A1_commodity_all_major; A2_TRT_period_change, A2_TRT_break_step_diagnostic, A2_PBDT_*, A2_OSBD_*, A2_operational_summary; B1_revenue_trends, B1_revenue_per_tonne, B2_expenditure_trends, B3_operating_ratio, B4_surplus_and_profitability, B5_cargo_financial_comparison; C1_capacity_utilisation, C1_capacity_vs_cargo_growth, C2_capacity_productivity_correlations, C4_DEA_feasibility_assessment; D2_overseas_cargo_comparison, D2_cargo_growth_agreement, D4_anomaly_register, D5_coastal_overseas_decomposition; E2_model_accuracy_summary, E3_aggregate_cargo_forecast, E3_port_cargo_forecasts, E5_capacity_adequacy, E6_integrated_port_outlook; F1–F7 registers, F2_perspective_plan_check, F2_mumbai_fy2025_bridge. Charts reused from <code>outputs/figures/</code> without modification: A1_3, A1_4, A2_1, A2_4, A2_7, B2, B3, B4, C2, C3, D1, E1, E2, E5. New report exhibits (cover, Exhibits 1, 2, 11, 17, 21) are built by <code>build_figures.py</code> from the same tables; Exhibits 14, 15 and 22-24 and the matrix views (Tables 5, 8, 11, 13) are built by <code>build_figures_ext.py</code> and <code>build_report.py</code> from <code>outputs/extension/</code> and <code>Research/SUPPLEMENTARY_RESEARCH/datasets/</code>.</p>
+  <h2>Report-level correction notes</h2>
+  <p class="small">No analytical output was changed. Report-level presentation decisions: (1) capacity utilisation is quoted as FY2023-25 two-year averages throughout (the F7 synthesis mixed a single-year JNPA value with two-year averages); (2) the Mumbai FY2024-25 finding is limited to that year, names all three under-provided funds and gives the management figure separately; (3) the PortWatch system result is described as growth agreement, not level agreement; (4) the 2008 plan decomposition is labelled assumption-dependent. Full list in <code>docs/FINAL_EVIDENCE_AUDIT.md</code>.</p>
+  <h2>Image attribution</h2>
+  <p class="small">Cover photograph: a harbour at dusk in Tenerife (Canary Islands), by the Pixabay contributor zlapane_chwile (Pixabay image 10088999, https://pixabay.com/), used under the Pixabay Content License, which allows free use including commercial use without attribution; credit is given anyway. The photograph is an illustration and does not show an Indian port. It replaces the earlier cover photographs, whose licences were not recorded. Exhibit 2 and the former cover graphic are drawn from the IMF PortWatch ports database.</p>
+  <h2>Reproducibility</h2>
+  <p class="small">Analysis: <code>notebooks/01_port_analysis.ipynb</code> on <code>excel/PortParadox_CLEAN_v4.xlsx</code>. Report: <code>deliverables/report/source/report.html</code> (master), <code>report.css</code>, <code>build_figures.py</code>, <code>build_report.py</code>.</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+port_key,official_name,authority,coast,portwatch_id,portwatch_name,mapping_note
+KDS,Kolkata Dock System,Syama Prasad Mookerjee Port Authority,East,port207,Kolkata (Syama Prasad Mookerje Port),1:1 - official stats report KDS and HDC as separate rows
+HDC,Haldia Dock Complex,Syama Prasad Mookerjee Port Authority,East,port442,Haldia,1:1
+PPA,Paradip,Paradip Port Authority,East,port883,Paradip,1:1
+VPA,Visakhapatnam,Visakhapatnam Port Authority,East,port1367,Visakhapatnam,1:1 - check whether PortWatch polygon also covers Gangavaram (private) next door
+KPL,Kamarajar (Ennore),Kamarajar Port Ltd,East,port534,Kamarajar Port,1:1 - Kattupalli (port2038; private) is adjacent and separate
+ChPA,Chennai,Chennai Port Authority,East,port235,Chennai (Madras),1:1
+VOCPA,V.O. Chidambaranar (Tuticorin),V.O. Chidambaranar Port Authority,East,port1331,Tuticorin,1:1
+CoPA,Cochin,Cochin Port Authority,West,port583,Cochin (Kochi),1:1 - Vizhinjam (port2150) is a separate non-major port
+NMPA,New Mangalore,New Mangalore Port Authority,West,port811,New Mangalore,1:1
+MoPA,Mormugao,Mormugao Port Authority,West,port709,Mormugao,1:1
+JNPA,Jawaharlal Nehru,Jawaharlal Nehru Port Authority,West,port776,Mumbai-Jawaharlal Nehru (Nhava Sheva),MANY:1 - PortWatch merges Mumbai + JNPA; sum official MbPA+JNPA before comparing
+MbPA,Mumbai,Mumbai Port Authority,West,port776,Mumbai-Jawaharlal Nehru (Nhava Sheva),MANY:1 - see JNPA
+DPA,Deendayal (Kandla),Deendayal Port Authority,West,port540,Kandla,1:1 - offshore oil terminals (Vadinar) may sit outside the PortWatch polygon

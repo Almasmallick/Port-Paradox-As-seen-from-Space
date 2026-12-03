@@ -1,0 +1,438 @@
+{
+ "total_check_max_gap_MT": 0.020000000000095497,
+ "perf_unit_by_edition": {
+  "2010-11": "days",
+  "2011-12": "days",
+  "2012-13": "days",
+  "2013-14": "days",
+  "2014-15": "days",
+  "2015-16": "days",
+  "2016-17": "days",
+  "2017-18": "days",
+  "2019-20": "days",
+  "2020-21": "days",
+  "2021-22": "hours",
+  "2022-23": "hours",
+  "2023-24": "hours",
+  "2024-25": "hours"
+ },
+ "n_yoy_outliers": 161,
+ "n_issues": 51,
+ "issues_by_severity": {
+  "Medium": 33,
+  "High": 14,
+  "Low": 4
+ },
+ "n_revisions_gt5pct": 39,
+ "coverage": [
+  {
+   "metric": "Cargo traffic",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Overseas cargo",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Coastal cargo",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Container tonnes",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Ships handled (no.)",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 9,
+   "FY_range_common_to_all_11": "2018-19..2018-19",
+   "verdict_10yr_panel": "PARTIAL"
+  },
+  {
+   "metric": "Turnaround time (TRT)",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Pre-berthing detention (PBDT)",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Output per ship berth-day",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Idle time at berth %",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Vessels sailed",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "PBDT port account",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2009-10..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Berth occupancy",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2013-14..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Capacity (Table 9 style)",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 0,
+   "FY_range_common_to_all_11": "2009-10..2017-18",
+   "verdict_10yr_panel": "NO"
+  },
+  {
+   "metric": "Capacity (series)",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 0,
+   "FY_range_common_to_all_11": "2018-19..2024-25",
+   "verdict_10yr_panel": "NO"
+  },
+  {
+   "metric": "Total revenue",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2007-08",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Total expenditure",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2007-08",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Operating income",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Operating expenditure",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Operating surplus",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Net surplus before tax",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2011-12",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Operating ratio",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 11,
+   "FY_range_common_to_all_11": "2005-06..2024-25",
+   "verdict_10yr_panel": "YES"
+  },
+  {
+   "metric": "Capital employed",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 0,
+   "FY_range_common_to_all_11": "none",
+   "verdict_10yr_panel": "NO"
+  },
+  {
+   "metric": "Employment",
+   "ports_with_>=10_consecutive_FY (of 11 non-Kolkata)": 0,
+   "FY_range_common_to_all_11": "2016-17..2024-25",
+   "verdict_10yr_panel": "NO"
+  }
+ ],
+ "portwatch": {
+  "api_rows": 34572,
+  "api_dup_dates": 0,
+  "portcalls_eq_sum_types_pct": 100.0,
+  "portcalls_cargo_eq_sum_types_pct": 42.5,
+  "import_eq_sum_types_pct": 67.94,
+  "share_zero_call_days": {
+   "Chennai (Madras)": 0.019,
+   "Cochin (Kochi)": 0.045,
+   "Haldia": 0.017,
+   "Kamarajar Port": 0.083,
+   "Kandla": 0.006,
+   "Kolkata (Syama Prasad Mookerje Port)": 0.194,
+   "Mormugao": 0.356,
+   "Mumbai-Jawaharlal Nehru (Nhava Sheva)": 0.0,
+   "New Mangalore": 0.051,
+   "Paradip": 0.035,
+   "Tuticorin": 0.019,
+   "Visakhapatnam": 0.012
+  },
+  "longest_zero_call_run_days": {
+   "Chennai (Madras)": 3,
+   "Cochin (Kochi)": 2,
+   "Haldia": 2,
+   "Kamarajar Port": 3,
+   "Kandla": 3,
+   "Kolkata (Syama Prasad Mookerje Port)": 7,
+   "Mormugao": 9,
+   "Mumbai-Jawaharlal Nehru (Nhava Sheva)": 1,
+   "New Mangalore": 5,
+   "Paradip": 4,
+   "Tuticorin": 2,
+   "Visakhapatnam": 2
+  },
+  "api_vs_web": {
+   "ChPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 3.0
+   },
+   "CoPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "HDC": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "DPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 3.0
+   },
+   "KDS": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 2.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "MoPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 2.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "MbPA+JNPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 4.0
+   },
+   "NMPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 2.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "PPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 2.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "VOCPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 3.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 2.0
+   },
+   "VPA": {
+    "days": 2881,
+    "calls_equal_pct": 100.0,
+    "import_within_5t_pct": 100.0,
+    "import_max_abs_diff_t": 2.0,
+    "export_within_5t_pct": 100.0,
+    "export_max_abs_diff_t": 3.0
+   }
+  },
+  "ratio_median_by_port": {
+   "ChPA": {
+    "calls_vs_ships_ratio": 1.02,
+    "calls_vs_sailed_ratio": 1.0,
+    "trade_vs_overseas_ratio": 0.52
+   },
+   "CoPA": {
+    "calls_vs_ships_ratio": 0.94,
+    "calls_vs_sailed_ratio": 0.94,
+    "trade_vs_overseas_ratio": 0.47
+   },
+   "DPA": {
+    "calls_vs_ships_ratio": 0.56,
+    "calls_vs_sailed_ratio": 0.56,
+    "trade_vs_overseas_ratio": 0.3
+   },
+   "HDC": {
+    "calls_vs_ships_ratio": 0.67,
+    "calls_vs_sailed_ratio": 0.7,
+    "trade_vs_overseas_ratio": 0.4
+   },
+   "JNPA+MbPA": {
+    "calls_vs_ships_ratio": 1.48,
+    "calls_vs_sailed_ratio": 1.44,
+    "trade_vs_overseas_ratio": 1.15
+   },
+   "KDS": {
+    "calls_vs_ships_ratio": 0.62,
+    "calls_vs_sailed_ratio": 0.62,
+    "trade_vs_overseas_ratio": 0.02
+   },
+   "KPL": {
+    "calls_vs_ships_ratio": 0.91,
+    "calls_vs_sailed_ratio": 0.92,
+    "trade_vs_overseas_ratio": 1.09
+   },
+   "MoPA": {
+    "calls_vs_ships_ratio": 0.85,
+    "calls_vs_sailed_ratio": 0.85,
+    "trade_vs_overseas_ratio": 0.76
+   },
+   "NMPA": {
+    "calls_vs_ships_ratio": 0.86,
+    "calls_vs_sailed_ratio": 0.86,
+    "trade_vs_overseas_ratio": 0.84
+   },
+   "PPA": {
+    "calls_vs_ships_ratio": 0.56,
+    "calls_vs_sailed_ratio": 0.56,
+    "trade_vs_overseas_ratio": 0.68
+   },
+   "VOCPA": {
+    "calls_vs_ships_ratio": 0.88,
+    "calls_vs_sailed_ratio": 1.06,
+    "trade_vs_overseas_ratio": 0.76
+   },
+   "VPA": {
+    "calls_vs_ships_ratio": 0.92,
+    "calls_vs_sailed_ratio": 0.92,
+    "trade_vs_overseas_ratio": 1.23
+   }
+  }
+ },
+ "dea_candidates": [
+  {
+   "variable": "Employment",
+   "role": "input (labour)",
+   "FY_with_all_11_ports": "2016-17..2024-25 (9 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Capacity (Table 9 style)",
+   "role": "input (infrastructure)",
+   "FY_with_all_11_ports": "2009-10..2024-25 (14 yrs)",
+   "kolkata_as": "KDS, HDC, SMP"
+  },
+  {
+   "variable": "Capacity (series)",
+   "role": "input (infrastructure)",
+   "FY_with_all_11_ports": "2018-19..2024-25 (7 yrs)",
+   "kolkata_as": "SMP"
+  },
+  {
+   "variable": "Operating expenditure",
+   "role": "input (cost)",
+   "FY_with_all_11_ports": "2005-06..2024-25 (20 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Capital employed",
+   "role": "input (capital)",
+   "FY_with_all_11_ports": "none",
+   "kolkata_as": ""
+  },
+  {
+   "variable": "Cargo traffic",
+   "role": "output",
+   "FY_with_all_11_ports": "2005-06..2024-25 (20 yrs)",
+   "kolkata_as": "SMP"
+  },
+  {
+   "variable": "Container tonnes",
+   "role": "output",
+   "FY_with_all_11_ports": "2005-06..2024-25 (20 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Ships handled (no.)",
+   "role": "output",
+   "FY_with_all_11_ports": "2018-19..2024-25 (6 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Operating income",
+   "role": "output (financial)",
+   "FY_with_all_11_ports": "2005-06..2024-25 (20 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Turnaround time (TRT)",
+   "role": "undesirable output / input-like",
+   "FY_with_all_11_ports": "2009-10..2024-25 (16 yrs)",
+   "kolkata_as": "KDS, HDC"
+  },
+  {
+   "variable": "Output per ship berth-day",
+   "role": "ratio (not for DEA)",
+   "FY_with_all_11_ports": "2009-10..2024-25 (16 yrs)",
+   "kolkata_as": "KDS, HDC"
+  }
+ ],
+ "employment_2024_25": {
+  "ALL": 15244.0,
+  "ChPA": 2483.0,
+  "CoPA": 780.0,
+  "DPA": 1856.0,
+  "HDC": 544.0,
+  "JNPA": 641.0,
+  "KDS": 1320.0,
+  "KPL": 96.0,
+  "MbPA": 3130.0,
+  "MoPA": 949.0,
+  "NMPA": 316.0,
+  "PPA": 470.0,
+  "VOCPA": 387.0,
+  "VPA": 2272.0
+ }
+}
