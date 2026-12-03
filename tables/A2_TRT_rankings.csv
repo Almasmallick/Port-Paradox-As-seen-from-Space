@@ -1,0 +1,13 @@
+entity,port,mean h (old),rank mean (old),rank FY2010-11,rank FY2018-19,trend %/yr (old),rank trend (old),class (old),mean h (revised),rank mean (revised),rank FY2019-20,rank FY2024-25,trend %/yr (revised),rank trend (revised),class (revised)
+DPA,Deendayal (Kandla),125.1467,12,10,12,-5.0696,8,sustained improvement,80.815,12,11,12,16.2095,12,sustained deterioration
+MbPA,Mumbai,94.1867,7,7,9,-9.8732,3,sustained improvement,49.2067,7,4,7,1.8756,9,stable (|trend| < 2%/yr)
+JNPA,Jawaharlal Nehru,53.84,2,2,6,-1.4715,11,stable (|trend| < 2%/yr),27.835,1,1,1,-2.2893,4,sustained improvement
+MoPA,Mormugao,120.1867,10,12,11,-12.6736,1,sustained improvement,58.5383,9,8,10,0.8224,7,stable (|trend| < 2%/yr)
+NMPA,New Mangalore,62.7467,3,3,2,-5.3709,7,sustained improvement,44.5517,4,6,3,-3.1507,3,mixed / not significant
+CoPA,Cochin,45.4133,1,1,3,0.4237,12,stable (|trend| < 2%/yr),36.9483,2,2,2,-2.0119,5,mixed / not significant
+VOCPA,V.O. Chidambaranar (Tuticorin),85.9467,6,5,1,-9.0683,5,sustained improvement,47.2133,5,3,9,6.7623,11,sustained deterioration
+ChPA,Chennai,68.64,4,6,5,-8.5332,6,sustained improvement,49.0467,6,7,6,-1.2139,6,stable (|trend| < 2%/yr)
+KPL,Kamarajar (Ennore),80.4533,5,4,4,-1.7504,10,stable (|trend| < 2%/yr),44.3567,3,5,5,1.6911,8,stable (|trend| < 2%/yr)
+VPA,Visakhapatnam,106.64,9,9,7,-10.5349,2,sustained improvement,67.7317,11,10,11,2.4275,10,mixed / not significant
+PPA,Paradip,121.04,11,11,7,-9.8391,4,sustained improvement,49.965,8,9,4,-6.3257,1,sustained improvement
+SMP,Syama Prasad Mookerjee (Kolkata),100.2962,8,8,10,-3.3273,9,sustained improvement,59.912,10,12,8,-4.5334,2,sustained improvement

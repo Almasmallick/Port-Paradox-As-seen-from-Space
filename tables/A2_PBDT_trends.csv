@@ -1,0 +1,226 @@
+entity,fy,total,port_ac,nonport_ac,value_type,port_ac_share_pct,flag
+DPA,FY2010-11,79.68,37.68,42.0,reported,47.2892,
+DPA,FY2011-12,89.76,42.72,47.04,reported,47.5936,
+DPA,FY2012-13,85.92,48.72,37.2,reported,56.7039,
+DPA,FY2013-14,65.28,14.16,51.12,reported,21.6912,
+DPA,FY2014-15,60.48,8.88,51.84,reported,14.6825,
+DPA,FY2015-16,47.52,3.6,43.92,reported,7.5758,
+DPA,FY2016-17,48.48,2.16,46.32,reported,4.4554,
+DPA,FY2017-18,45.6,2.88,42.72,reported,6.3158,
+DPA,FY2018-19,48.48,9.84,38.64,reported,20.297,
+DPA,FY2019-20,44.4,8.4,36.0,reported,18.9189,
+DPA,FY2020-21,67.36,17.32,50.04,reported,25.7126,
+DPA,FY2021-22,56.42,22.98,33.43,reported,40.7302,
+DPA,FY2022-23,54.21,36.74,17.47,reported,67.7735,
+DPA,FY2023-24,45.5,18.85,26.64,reported,41.4286,
+DPA,FY2024-25,68.78,8.25,60.53,reported,11.9948,
+MbPA,FY2010-11,29.52,6.72,22.8,reported,22.7642,
+MbPA,FY2011-12,32.88,6.0,26.88,reported,18.2482,
+MbPA,FY2012-13,38.88,6.0,32.64,reported,15.4321,
+MbPA,FY2013-14,28.32,7.44,20.88,reported,26.2712,
+MbPA,FY2014-15,40.56,5.52,35.04,reported,13.6095,
+MbPA,FY2015-16,30.48,5.76,24.48,reported,18.8976,
+MbPA,FY2016-17,11.04,1.68,9.36,reported,15.2174,
+MbPA,FY2017-18,23.04,0.48,22.56,reported,2.0833,
+MbPA,FY2018-19,25.68,0.0,25.68,reported,0.0,zero (port_ac): plausible: the other account carries all 25.68 h
+MbPA,FY2019-20,3.84,0.24,3.6,reported,6.25,
+MbPA,FY2020-21,2.45,0.95,1.5,reported,38.7755,
+MbPA,FY2021-22,0.95,0.35,0.6,reported,36.8421,
+MbPA,FY2022-23,0.5,0.0,0.5,reported,0.0,zero (port_ac): plausible: the other account carries all 0.50 h
+MbPA,FY2023-24,0.0,0.0,0.0,reported,,zero (total): genuine zero: performance table also ~0; zero (port_ac): zero because total is zero; zero (nonport_ac): zero because total is zero
+MbPA,FY2024-25,5.59,0.06,5.53,reported,1.0733,
+JNPA,FY2010-11,36.24,13.44,22.8,reported,37.0861,
+JNPA,FY2011-12,27.12,8.4,18.72,reported,30.9735,
+JNPA,FY2012-13,31.44,8.88,22.32,reported,28.2443,
+JNPA,FY2013-14,25.92,10.56,15.36,reported,40.7407,
+JNPA,FY2014-15,19.2,9.84,9.36,reported,51.25,
+JNPA,FY2015-16,28.08,8.64,19.44,reported,30.7692,
+JNPA,FY2016-17,18.48,6.48,12.0,reported,35.0649,
+JNPA,FY2017-18,22.08,8.16,13.92,reported,36.9565,
+JNPA,FY2018-19,19.68,6.48,13.2,reported,32.9268,
+JNPA,FY2019-20,18.48,5.28,13.2,reported,28.5714,
+JNPA,FY2020-21,21.73,6.34,15.38,reported,29.1763,
+JNPA,FY2021-22,21.58,8.07,13.51,reported,37.3957,
+JNPA,FY2022-23,26.32,10.4,15.92,reported,39.5137,
+JNPA,FY2023-24,16.34,5.92,10.42,reported,36.2301,
+JNPA,FY2024-25,17.46,5.42,12.04,reported,31.0424,
+MoPA,FY2010-11,97.68,12.72,84.96,reported,13.0221,
+MoPA,FY2011-12,70.56,14.4,56.4,reported,20.4082,
+MoPA,FY2012-13,38.88,16.56,22.08,reported,42.5926,
+MoPA,FY2013-14,35.28,8.16,27.12,reported,23.1293,
+MoPA,FY2014-15,38.64,5.76,32.88,reported,14.9068,
+MoPA,FY2015-16,33.12,3.84,29.28,reported,11.5942,
+MoPA,FY2016-17,40.08,7.2,32.88,reported,17.9641,
+MoPA,FY2017-18,31.44,7.44,24.0,reported,23.6641,
+MoPA,FY2018-19,29.76,3.84,25.92,reported,12.9032,
+MoPA,FY2019-20,29.04,1.44,27.6,reported,4.9587,
+MoPA,FY2020-21,30.22,2.75,27.47,reported,9.0999,
+MoPA,FY2021-22,18.85,2.69,16.16,reported,14.2706,
+MoPA,FY2022-23,16.15,1.81,14.33,reported,11.2074,
+MoPA,FY2023-24,22.91,1.67,21.24,reported,7.2894,
+MoPA,FY2024-25,29.78,2.48,27.29,reported,8.3277,
+NMPA,FY2010-11,14.16,4.8,9.36,reported,33.8983,
+NMPA,FY2011-12,18.96,0.96,18.0,reported,5.0633,
+NMPA,FY2012-13,24.96,1.2,23.76,reported,4.8077,
+NMPA,FY2013-14,19.44,0.24,19.2,reported,1.2346,
+NMPA,FY2014-15,14.4,0.24,13.92,reported,1.6667,
+NMPA,FY2015-16,18.24,0.96,17.28,reported,5.2632,
+NMPA,FY2016-17,14.88,3.36,11.76,reported,22.5806,
+NMPA,FY2017-18,27.84,6.72,20.88,reported,24.1379,
+NMPA,FY2018-19,26.4,9.12,17.28,reported,34.5455,
+NMPA,FY2019-20,30.24,13.44,16.8,reported,44.4444,
+NMPA,FY2020-21,26.25,12.54,13.71,reported,47.7714,
+NMPA,FY2021-22,28.54,12.18,16.36,reported,42.6769,
+NMPA,FY2022-23,31.63,7.99,23.64,reported,25.2608,
+NMPA,FY2023-24,19.8,4.22,15.57,reported,21.3131,
+NMPA,FY2024-25,19.5,3.54,15.95,reported,18.1538,
+CoPA,FY2010-11,24.72,4.8,19.92,reported,19.4175,
+CoPA,FY2011-12,25.2,3.6,21.6,reported,14.2857,
+CoPA,FY2012-13,26.16,1.44,24.72,reported,5.5046,
+CoPA,FY2013-14,23.28,0.96,22.08,reported,4.1237,
+CoPA,FY2014-15,20.16,1.92,18.48,reported,9.5238,
+CoPA,FY2015-16,15.84,1.44,14.4,reported,9.0909,
+CoPA,FY2016-17,11.52,0.0,11.52,reported,0.0,zero (port_ac): plausible: the other account carries all 11.52 h
+CoPA,FY2017-18,10.32,0.0,10.32,reported,0.0,zero (port_ac): plausible: the other account carries all 10.32 h
+CoPA,FY2018-19,12.72,0.0,12.72,reported,0.0,zero (port_ac): plausible: the other account carries all 12.72 h
+CoPA,FY2019-20,11.52,0.48,11.04,reported,4.1667,
+CoPA,FY2020-21,15.28,0.0,15.28,reported,0.0,zero (port_ac): plausible: the other account carries all 15.28 h
+CoPA,FY2021-22,11.23,0.0,11.23,reported,0.0,zero (port_ac): plausible: the other account carries all 11.23 h
+CoPA,FY2022-23,6.04,0.0,6.04,reported,0.0,zero (port_ac): plausible: the other account carries all 6.04 h
+CoPA,FY2023-24,6.73,0.0,6.73,reported,0.0,zero (port_ac): plausible: the other account carries all 6.73 h
+CoPA,FY2024-25,8.85,1.03,7.82,reported,11.6384,
+VOCPA,FY2010-11,30.96,9.12,21.84,reported,29.4574,
+VOCPA,FY2011-12,45.84,19.2,26.64,reported,41.8848,
+VOCPA,FY2012-13,31.44,8.4,23.04,reported,26.7176,
+VOCPA,FY2013-14,28.56,5.04,23.76,reported,17.6471,
+VOCPA,FY2014-15,25.68,3.6,22.08,reported,14.0187,
+VOCPA,FY2015-16,31.92,6.24,25.92,reported,19.5489,
+VOCPA,FY2016-17,43.2,7.92,35.28,reported,18.3333,
+VOCPA,FY2017-18,27.12,8.4,18.72,reported,30.9735,
+VOCPA,FY2018-19,16.32,2.64,13.68,reported,16.1765,
+VOCPA,FY2019-20,15.6,2.88,12.72,reported,18.4615,
+VOCPA,FY2020-21,12.0,3.43,8.57,reported,28.5833,
+VOCPA,FY2021-22,11.63,4.1,7.54,reported,35.2537,
+VOCPA,FY2022-23,1.27,0.42,0.86,reported,33.0709,two BPS tables disagree (total): major (> 3x)
+VOCPA,FY2023-24,41.66,17.21,24.45,reported,41.3106,
+VOCPA,FY2024-25,33.88,16.75,17.13,reported,49.4392,
+ChPA,FY2010-11,38.64,0.96,37.68,reported,2.4845,
+ChPA,FY2011-12,27.84,0.96,26.88,reported,3.4483,
+ChPA,FY2012-13,19.2,0.96,18.24,reported,5.0,
+ChPA,FY2013-14,9.84,0.96,9.12,reported,9.7561,
+ChPA,FY2014-15,9.84,0.72,9.12,reported,7.3171,
+ChPA,FY2015-16,10.56,0.0,10.56,reported,0.0,zero (port_ac): plausible: the other account carries all 10.56 h
+ChPA,FY2016-17,9.12,0.0,9.12,reported,0.0,zero (port_ac): plausible: the other account carries all 9.12 h
+ChPA,FY2017-18,0.96,0.0,0.96,reported,0.0,two BPS tables disagree (total): major (> 3x); zero (port_ac): plausible: the other account carries all 0.96 h
+ChPA,FY2018-19,3.6,0.0,3.6,reported,0.0,zero (port_ac): plausible: the other account carries all 3.60 h
+ChPA,FY2019-20,0.0,0.0,0.0,reported,,zero (total): genuine zero: performance table also ~0; zero (port_ac): zero because total is zero; zero (nonport_ac): zero because total is zero
+ChPA,FY2020-21,0.0,0.0,0.0,reported,,zero (total): genuine zero: performance table also ~0; zero (port_ac): zero because total is zero; zero (nonport_ac): zero because total is zero
+ChPA,FY2021-22,0.0,0.0,0.0,reported,,zero (total): genuine zero: performance table also ~0; zero (port_ac): zero because total is zero; zero (nonport_ac): zero because total is zero
+ChPA,FY2022-23,0.0,0.0,0.0,reported,,zero (total): genuine zero: performance table also ~0; zero (port_ac): zero because total is zero; zero (nonport_ac): zero because total is zero
+ChPA,FY2023-24,0.33,0.33,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 0.33 h
+ChPA,FY2024-25,16.59,0.08,16.51,reported,0.4822,
+KPL,FY2010-11,15.6,0.0,15.6,reported,0.0,zero (port_ac): plausible: the other account carries all 15.60 h
+KPL,FY2011-12,18.24,0.0,18.24,reported,0.0,zero (port_ac): plausible: the other account carries all 18.24 h
+KPL,FY2012-13,31.92,0.0,31.92,reported,0.0,zero (port_ac): plausible: the other account carries all 31.92 h
+KPL,FY2013-14,57.12,0.0,56.88,reported,0.0,zero (port_ac): plausible: the other account carries all 57.12 h
+KPL,FY2014-15,60.24,0.0,60.24,reported,0.0,zero (port_ac): plausible: the other account carries all 60.24 h
+KPL,FY2015-16,113.52,0.0,113.52,reported,0.0,zero (port_ac): plausible: the other account carries all 113.52 h
+KPL,FY2016-17,23.04,0.0,23.04,reported,0.0,zero (port_ac): plausible: the other account carries all 23.04 h
+KPL,FY2017-18,13.68,0.0,13.44,reported,0.0,zero (port_ac): plausible: the other account carries all 13.68 h
+KPL,FY2018-19,4.32,0.0,4.32,reported,0.0,zero (port_ac): plausible: the other account carries all 4.32 h
+KPL,FY2019-20,2.88,0.0,2.88,reported,0.0,zero (port_ac): plausible: the other account carries all 2.88 h
+KPL,FY2020-21,0.85,0.0,0.85,reported,0.0,two BPS tables disagree (total): minor; zero (port_ac): plausible: the other account carries all 0.85 h
+KPL,FY2021-22,0.85,0.0,0.85,reported,0.0,zero (port_ac): plausible: the other account carries all 0.85 h
+KPL,FY2022-23,1.06,0.0,1.06,reported,0.0,zero (port_ac): plausible: the other account carries all 1.06 h
+KPL,FY2023-24,0.59,0.0,0.59,reported,0.0,zero (port_ac): plausible: the other account carries all 0.59 h
+KPL,FY2024-25,1.67,0.01,1.66,reported,0.5988,
+VPA,FY2010-11,67.44,2.16,65.28,reported,3.2028,
+VPA,FY2011-12,68.16,2.16,66.0,reported,3.169,
+VPA,FY2012-13,60.0,1.44,58.56,reported,2.4,
+VPA,FY2013-14,44.16,1.44,42.72,reported,3.2609,
+VPA,FY2014-15,62.16,1.92,60.24,reported,3.0888,
+VPA,FY2015-16,35.28,0.96,34.32,reported,2.7211,
+VPA,FY2016-17,29.28,0.48,28.8,reported,1.6393,
+VPA,FY2017-18,56.88,56.88,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 56.88 h
+VPA,FY2018-19,30.96,30.96,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 30.96 h
+VPA,FY2019-20,1.2,1.2,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 1.20 h
+VPA,FY2020-21,1.15,1.15,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 1.15 h
+VPA,FY2021-22,0.9,0.9,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 0.90 h
+VPA,FY2022-23,1.78,1.78,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 1.78 h
+VPA,FY2023-24,0.63,0.63,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 0.63 h
+VPA,FY2024-25,0.92,0.92,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 0.92 h
+PPA,FY2010-11,120.96,2.64,118.32,reported,2.1825,
+PPA,FY2011-12,88.56,1.2,87.36,reported,1.355,
+PPA,FY2012-13,39.6,1.2,38.4,reported,3.0303,
+PPA,FY2013-14,46.56,1.2,45.36,reported,2.5773,
+PPA,FY2014-15,98.64,0.96,97.92,reported,0.9732,
+PPA,FY2015-16,49.2,4.8,44.4,reported,9.7561,
+PPA,FY2016-17,59.28,13.92,45.36,reported,23.4818,
+PPA,FY2017-18,20.88,20.88,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 20.88 h
+PPA,FY2018-19,7.2,7.2,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 7.20 h
+PPA,FY2019-20,15.36,15.36,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 15.36 h
+PPA,FY2020-21,6.2,6.2,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 6.20 h
+PPA,FY2021-22,26.41,2.41,24.0,reported,9.1253,two BPS tables disagree (total): major (> 3x)
+PPA,FY2022-23,1.68,1.68,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 1.68 h
+PPA,FY2023-24,1.22,1.22,0.0,reported,100.0,zero (nonport_ac): plausible: the other account carries all 1.22 h
+PPA,FY2024-25,39.88,1.42,38.46,reported,3.5607,
+SMP,FY2010-11,67.1532,18.0426,49.1106,calculated: ship-call-weighted KDS+HDC,26.8679,
+SMP,FY2011-12,44.915,8.4275,36.4875,calculated: ship-call-weighted KDS+HDC,18.7632,
+SMP,FY2012-13,39.4395,12.3998,27.0398,calculated: ship-call-weighted KDS+HDC,31.4399,
+SMP,FY2013-14,37.7352,11.485,26.2502,calculated: ship-call-weighted KDS+HDC,30.4358,
+SMP,FY2014-15,27.2707,9.1165,18.1542,calculated: ship-call-weighted KDS+HDC,33.4297,
+SMP,FY2015-16,14.2433,3.0012,11.2421,calculated: ship-call-weighted KDS+HDC,21.0712,
+SMP,FY2016-17,42.0233,13.1202,28.9031,calculated: ship-call-weighted KDS+HDC,31.2212,
+SMP,FY2017-18,53.5775,20.343,33.2346,calculated: ship-call-weighted KDS+HDC,37.9692,
+SMP,FY2018-19,44.9774,10.5116,34.4658,calculated: ship-call-weighted KDS+HDC,23.3708,
+SMP,FY2019-20,51.3094,15.7062,35.4505,calculated: ship-call-weighted KDS+HDC,30.6107,
+SMP,FY2020-21,47.9025,2.2709,45.6248,calculated: ship-call-weighted KDS+HDC,4.7406,
+SMP,FY2021-22,6.7506,0.4555,6.295,calculated: ship-call-weighted KDS+HDC,6.748,
+SMP,FY2022-23,21.6059,1.24,20.3723,calculated: ship-call-weighted KDS+HDC,5.7391,
+SMP,FY2023-24,7.6614,6.4316,1.2262,calculated: ship-call-weighted KDS+HDC,83.9481,
+SMP,FY2024-25,3.4099,1.0202,2.3897,calculated: ship-call-weighted KDS+HDC,29.9194,
+KDS,FY2010-11,29.52,6.0,23.52,reported,20.3252,
+KDS,FY2011-12,18.48,0.96,17.52,reported,5.1948,
+KDS,FY2012-13,14.64,0.0,14.64,reported,0.0,zero (port_ac): plausible: the other account carries all 14.64 h
+KDS,FY2013-14,13.44,0.0,13.44,reported,0.0,zero (port_ac): plausible: the other account carries all 13.44 h
+KDS,FY2014-15,17.04,5.28,11.76,reported,30.9859,
+KDS,FY2015-16,12.0,2.16,9.84,reported,18.0,
+KDS,FY2016-17,13.68,0.72,12.96,reported,5.2632,
+KDS,FY2017-18,14.88,0.0,14.88,reported,0.0,zero (port_ac): plausible: the other account carries all 14.88 h
+KDS,FY2018-19,11.04,0.0,11.04,reported,0.0,zero (port_ac): plausible: the other account carries all 11.04 h
+KDS,FY2019-20,16.8,1.2,15.6,reported,7.1429,
+KDS,FY2020-21,12.18,0.4,11.78,reported,3.2841,
+KDS,FY2021-22,14.75,1.1,13.65,reported,7.4576,
+KDS,FY2022-23,11.05,0.68,10.37,reported,6.1538,
+KDS,FY2023-24,19.21,17.75,1.45,reported,92.3998,
+KDS,FY2024-25,9.71,3.04,6.67,reported,31.3079,
+HDC,FY2010-11,89.52,25.2,64.32,reported,28.1501,
+HDC,FY2011-12,60.96,12.96,48.0,reported,21.2598,
+HDC,FY2012-13,54.96,20.16,34.8,reported,36.6812,
+HDC,FY2013-14,53.04,18.72,34.32,reported,35.2941,
+HDC,FY2014-15,34.32,11.76,22.56,reported,34.2657,
+HDC,FY2015-16,15.84,3.6,12.24,reported,22.7273,
+HDC,FY2016-17,59.76,20.88,38.88,reported,34.9398,
+HDC,FY2017-18,75.6,31.92,43.68,reported,42.2222,
+HDC,FY2018-19,65.28,16.8,48.48,reported,25.7353,
+HDC,FY2019-20,71.04,24.0,46.8,reported,33.7838,
+HDC,FY2020-21,65.07,3.17,61.89,reported,4.8717,
+HDC,FY2021-22,2.71,0.13,2.58,reported,4.797,two BPS tables disagree (total): major (> 3x)
+HDC,FY2022-23,27.45,1.55,25.91,reported,5.6466,
+HDC,FY2023-24,1.15,0.05,1.1,reported,4.3478,
+HDC,FY2024-25,0.29,0.02,0.27,reported,6.8966,
+ALL,FY2010-11,55.68,12.0,43.68,reported,21.5517,
+ALL,FY2011-12,49.2,10.8,38.4,reported,21.9512,
+ALL,FY2012-13,42.96,12.0,30.96,reported,27.933,
+ALL,FY2013-14,35.52,6.48,29.04,reported,18.2432,
+ALL,FY2014-15,38.64,5.04,33.36,reported,13.0435,
+ALL,FY2015-16,31.44,3.84,27.84,reported,12.2137,
+ALL,FY2016-17,30.48,5.28,25.2,reported,17.3228,
+ALL,FY2017-18,31.92,12.72,18.96,reported,39.8496,two BPS tables disagree (total): minor
+ALL,FY2018-19,26.4,8.16,18.24,reported,30.9091,
+ALL,FY2019-20,22.8,6.96,15.84,reported,30.5263,
+ALL,FY2020-21,24.87,5.54,19.33,reported,22.2758,
+ALL,FY2021-22,18.96,6.14,12.81,reported,32.384,
+ALL,FY2022-23,19.6,8.84,10.76,reported,45.102,
+ALL,FY2023-24,14.14,5.75,8.39,reported,40.6648,
+ALL,FY2024-25,23.55,3.67,19.88,reported,15.5839,

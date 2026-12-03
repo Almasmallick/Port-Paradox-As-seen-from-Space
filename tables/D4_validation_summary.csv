@@ -1,0 +1,14 @@
+geography,cargo trend,cargo level,cargo CAGR official %,cargo CAGR PortWatch %,cargo ratio mean,cargo ratio CV,cargo YoY agree (of 4),calls trend,calls level,calls CAGR official %,calls CAGR PortWatch %,calls ratio mean,calls ratio CV,calls YoY agree (of 4),mapping comparability
+DPA,trend partly corroborated,drifting level ratio,7.0341,0.1333,0.315,0.1624,3.0,trend partly corroborated,drifting level ratio,5.3216,-2.8487,0.5904,0.1587,3.0,partial: offshore oil terminals (Vadinar) may lie outside the PortWatch polygon (dimension note)
+MBPA_JNPA,trend corroborated,stable level ratio,10.0459,11.7867,1.146,0.0273,4.0,trend partly corroborated,stable level ratio,9.5136,15.882,1.4389,0.1133,3.0,partial: two authorities in one PortWatch port; nearby terminals/anchorages may be inside
+MoPA,trend not corroborated,drifting level ratio,-9.6233,3.6641,0.7843,0.1972,2.0,trend not corroborated,drifting level ratio,-1.0874,14.1052,0.9056,0.2106,2.0,strong: one PortWatch port = one authority
+NMPA,trend corroborated,drifting level ratio,9.6069,11.3065,0.8783,0.1658,3.0,trend partly corroborated,drifting level ratio,3.5276,6.7523,0.8714,0.1538,3.0,strong: one PortWatch port = one authority
+CoPA,trend partly corroborated,drifting level ratio,5.4248,16.4451,0.4586,0.1532,4.0,trend partly corroborated,stable level ratio,3.7288,13.452,0.9002,0.1427,3.0,strong: one PortWatch port = one authority
+VOCPA,trend corroborated,stable level ratio,8.9078,9.3678,0.7941,0.0892,3.0,trend not corroborated,stable level ratio,1.3043,8.0465,1.0369,0.1066,2.0,strong: one PortWatch port = one authority
+ChPA,trend not corroborated,stable level ratio,6.4922,2.726,0.5188,0.0578,2.0,trend corroborated,stable level ratio,5.9016,4.7524,1.0076,0.0218,4.0,strong: one PortWatch port = one authority
+KPL,trend partly corroborated,drifting level ratio,18.2167,9.354,1.1248,0.1549,4.0,trend partly corroborated,stable level ratio,8.6269,4.9542,0.9054,0.081,3.0,partial: private Kattupalli port is adjacent (dimension note)
+VPA,trend not corroborated,drifting level ratio,4.4994,-4.0622,1.3079,0.2197,2.0,trend not corroborated,drifting level ratio,0.847,-3.4655,0.9481,0.1643,2.0,partial: private Gangavaram port next door may fall inside the polygon (dimension note)
+PPA,trend not corroborated,drifting level ratio,0.8152,6.0447,0.7532,0.2006,2.0,trend partly corroborated,drifting level ratio,6.0987,5.0694,0.5945,0.2039,1.0,strong: one PortWatch port = one authority
+SMP,trend not corroborated,drifting level ratio,1.1943,4.8763,0.4067,0.1689,2.0,,,,,,,,partial: river port; barges/small vessels may lack AIS
+KDS,,,,,,,,trend not corroborated,drifting level ratio,0.2184,-5.3605,0.6362,0.2035,0.0,partial: river port; small vessels may lack AIS
+HDC,,,,,,,,trend corroborated,stable level ratio,-0.5306,-2.1925,0.7218,0.0979,3.0,partial: river port; small vessels may lack AIS

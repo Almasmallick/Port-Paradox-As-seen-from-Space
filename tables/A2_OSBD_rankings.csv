@@ -1,0 +1,14 @@
+entity,mean t (long),mean t (recent),rank (long),rank (recent),trend %/yr (long),rank trend (long),class (long),trend %/yr (recent),rank trend (recent),class (recent)
+DPA,17123.4444,18934.1667,5,9,5.8746,10,improving,6.2596,1,no consistent trend
+MbPA,14134.5556,22805.1667,9,5,22.7928,1,improving,-3.0818,13,no consistent trend
+JNPA,22591.6667,28239.3333,3,3,2.5406,13,improving,-0.2346,9,no consistent trend
+MoPA,16033.5556,21142.0,7,7,20.2767,2,improving,-1.6119,11,no consistent trend
+NMPA,16446.8889,21181.6667,6,6,2.6789,12,improving,5.3655,3,improving
+CoPA,19888.3333,32683.3333,4,2,11.5694,7,improving,2.5682,5,improving
+VOCPA,11511.4444,18606.8333,11,10,14.531,4,improving,-2.7774,12,no consistent trend
+ChPA,15602.6667,20812.6667,8,8,9.8774,8,improving,1.3847,7,no consistent trend
+KPL,25710.0,27392.6667,1,4,3.5777,11,no consistent trend,4.0344,4,no consistent trend
+VPA,13679.8889,17668.5,10,11,8.9459,9,improving,-0.9677,10,no consistent trend
+PPA,23273.1111,35440.8333,2,1,13.3449,5,improving,5.6369,2,improving
+KDS,4174.7778,8162.0,13,13,17.4954,3,improving,1.795,6,no consistent trend
+HDC,9208.7778,14882.3333,12,12,13.0066,6,improving,0.1329,8,no consistent trend

@@ -1,0 +1,25 @@
+entity,port,window,cargo CAGR %,all-major CAGR %,growth class,TRT class,PBDT total class,idle time class,OSBD class,n improving,n deteriorating,operational verdict,classification
+DPA,Deendayal (Kandla),long-run FY2010-11..FY2018-19,4.3827,2.5841,Growth,sustained improvement,improving,no consistent trend,improving,3,0,improving,Growth with improving operational performance
+MbPA,Mumbai,long-run FY2010-11..FY2018-19,1.3204,2.5841,Weak growth,sustained improvement,no consistent trend,deteriorating,improving,2,1,mixed,Mixed or insufficient evidence
+JNPA,Jawaharlal Nehru,long-run FY2010-11..FY2018-19,1.191,2.5841,Weak growth,stable (|trend| < 2%/yr),improving,no consistent trend,improving,2,0,improving,Weak growth with improving operational performance
+MoPA,Mormugao,long-run FY2010-11..FY2018-19,-12.1991,2.5841,Weak growth,sustained improvement,improving,no consistent trend,improving,3,0,improving,Weak growth with improving operational performance
+NMPA,New Mangalore,long-run FY2010-11..FY2018-19,3.7974,2.5841,Growth,sustained improvement,no consistent trend,no consistent trend,improving,2,0,improving,Growth with improving operational performance
+CoPA,Cochin,long-run FY2010-11..FY2018-19,7.5628,2.5841,Growth,stable (|trend| < 2%/yr),improving,deteriorating,improving,2,1,mixed,Mixed or insufficient evidence
+VOCPA,V.O. Chidambaranar (Tuticorin),long-run FY2010-11..FY2018-19,3.674,2.5841,Growth,sustained improvement,no consistent trend,no consistent trend,improving,2,0,improving,Growth with improving operational performance
+ChPA,Chennai,long-run FY2010-11..FY2018-19,-1.8318,2.5841,Weak growth,sustained improvement,improving,no consistent trend,improving,3,0,improving,Weak growth with improving operational performance
+KPL,Kamarajar (Ennore),long-run FY2010-11..FY2018-19,15.3464,2.5841,Growth,stable (|trend| < 2%/yr),no consistent trend,no consistent trend,no consistent trend,0,0,mixed,Mixed or insufficient evidence
+VPA,Visakhapatnam,long-run FY2010-11..FY2018-19,-0.5125,2.5841,Weak growth,sustained improvement,improving,deteriorating,improving,3,1,mixed,Mixed or insufficient evidence
+PPA,Paradip,long-run FY2010-11..FY2018-19,8.7089,2.5841,Growth,sustained improvement,improving,no consistent trend,improving,3,0,improving,Growth with improving operational performance
+SMP,Syama Prasad Mookerjee (Kolkata),long-run FY2010-11..FY2018-19,3.7376,2.5841,Growth,sustained improvement,no consistent trend,no consistent trend,improving,2,0,improving,Growth with improving operational performance
+DPA,Deendayal (Kandla),recent FY2019-20..FY2024-25,4.1371,3.9321,Growth,sustained deterioration,no consistent trend,no consistent trend,no consistent trend,0,1,mixed,Mixed or insufficient evidence
+MbPA,Mumbai,recent FY2019-20..FY2024-25,2.4861,3.9321,Weak growth,stable (|trend| < 2%/yr),no consistent trend,no consistent trend,no consistent trend,0,0,mixed,Mixed or insufficient evidence
+JNPA,Jawaharlal Nehru,recent FY2019-20..FY2024-25,6.1197,3.9321,Growth,sustained improvement,no consistent trend,deteriorating,no consistent trend,1,1,mixed,Mixed or insufficient evidence
+MoPA,Mormugao,recent FY2019-20..FY2024-25,2.5055,3.9321,Weak growth,stable (|trend| < 2%/yr),no consistent trend,no consistent trend,no consistent trend,0,0,mixed,Mixed or insufficient evidence
+NMPA,New Mangalore,recent FY2019-20..FY2024-25,3.2819,3.9321,Weak growth,mixed / not significant,no consistent trend,no consistent trend,improving,1,0,mixed,Mixed or insufficient evidence
+CoPA,Cochin,recent FY2019-20..FY2024-25,2.0905,3.9321,Weak growth,mixed / not significant,no consistent trend,no consistent trend,improving,1,0,mixed,Mixed or insufficient evidence
+VOCPA,V.O. Chidambaranar (Tuticorin),recent FY2019-20..FY2024-25,2.9474,3.9321,Weak growth,sustained deterioration,no consistent trend,no consistent trend,no consistent trend,0,1,mixed,Mixed or insufficient evidence
+ChPA,Chennai,recent FY2019-20..FY2024-25,3.2843,3.9321,Weak growth,stable (|trend| < 2%/yr),deteriorating,no consistent trend,no consistent trend,0,1,mixed,Mixed or insufficient evidence
+KPL,Kamarajar (Ennore),recent FY2019-20..FY2024-25,8.8023,3.9321,Growth,stable (|trend| < 2%/yr),no consistent trend,no consistent trend,no consistent trend,0,0,mixed,Mixed or insufficient evidence
+VPA,Visakhapatnam,recent FY2019-20..FY2024-25,2.5856,3.9321,Weak growth,mixed / not significant,no consistent trend,no consistent trend,no consistent trend,0,0,mixed,Mixed or insufficient evidence
+PPA,Paradip,recent FY2019-20..FY2024-25,5.9445,3.9321,Growth,sustained improvement,no consistent trend,no consistent trend,improving,2,0,improving,Growth with improving operational performance
+SMP,Syama Prasad Mookerjee (Kolkata),recent FY2019-20..FY2024-25,-0.0094,3.9321,Weak growth,sustained improvement,improving,no consistent trend (KDS no consistent trend; HDC improving),no consistent trend,2,0,improving,Weak growth with improving operational performance

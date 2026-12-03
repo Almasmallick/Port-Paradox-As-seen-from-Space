@@ -1,0 +1,16 @@
+lens,indicator,n,Spearman rho,p,LOO min,LOO max,most influential,reading
+across ports (5-yr means),TRT h,12,0.14,0.665,0.055,0.345,JNPA,positive rho = fuller ports/years have longer times / more idle
+within ports (deviation from own mean),TRT h,60,-0.247,0.057,,,,positive rho = fuller ports/years have longer times / more idle
+"within ports, excl. FY2020-21 (COVID)",TRT h,48,-0.409,0.004,,,,positive rho = fuller ports/years have longer times / more idle
+across ports (5-yr means),PBDT total h,12,-0.217,0.499,-0.336,-0.073,MbPA,positive rho = fuller ports/years have longer times / more idle
+within ports (deviation from own mean),PBDT total h,60,0.027,0.838,,,,positive rho = fuller ports/years have longer times / more idle
+"within ports, excl. FY2020-21 (COVID)",PBDT total h,48,0.13,0.379,,,,positive rho = fuller ports/years have longer times / more idle
+across ports (5-yr means),PBDT port a/c h,12,0.014,0.966,-0.127,0.209,VOCPA,positive rho = fuller ports/years have longer times / more idle
+within ports (deviation from own mean),PBDT port a/c h,60,-0.042,0.75,,,,positive rho = fuller ports/years have longer times / more idle
+"within ports, excl. FY2020-21 (COVID)",PBDT port a/c h,48,-0.143,0.332,,,,positive rho = fuller ports/years have longer times / more idle
+across ports (5-yr means),idle %,11,0.2,0.555,-0.067,0.382,MbPA,positive rho = fuller ports/years have longer times / more idle
+within ports (deviation from own mean),idle %,55,-0.386,0.004,,,,positive rho = fuller ports/years have longer times / more idle
+"within ports, excl. FY2020-21 (COVID)",idle %,44,-0.474,0.001,,,,positive rho = fuller ports/years have longer times / more idle
+across ports (5-yr means),OSBD t,11,0.236,0.484,0.115,0.479,VPA,positive rho = fuller ports/years have higher berth output
+within ports (deviation from own mean),OSBD t,55,0.468,0.0,,,,positive rho = fuller ports/years have higher berth output
+"within ports, excl. FY2020-21 (COVID)",OSBD t,44,0.321,0.033,,,,positive rho = fuller ports/years have higher berth output

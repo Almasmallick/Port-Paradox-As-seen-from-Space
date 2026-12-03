@@ -1,0 +1,9 @@
+earlier finding,claim,PortWatch evidence used,evidence,status
+F-A1-01,Major-port cargo rising (recent acceleration),"cargo, all 11 geographies, FY2020-21 -> FY2024-25",official overseas CAGR 5.8% vs PortWatch 5.8%,corroborated
+F-A1-03/04,"Growth led by PPA, DPA, KPL",cargo CAGR by geography,PPA official 0.8% / PW 6.0%; DPA official 7.0% / PW 0.1%; KPL official 18.2% / PW 9.4%; rank correlation of geography CAGRs 0.44 (p = 0.18),partly corroborated
+F-A1-06 / F-C-03,JNPA-led acceleration; Mumbai+JNPA nearing capacity,"cargo and calls, Mumbai + JNPA combined",cargo official 10.0% vs PW 11.8%; calls official 9.5% vs PW 15.9% (JNPA alone not observable),corroborated
+F-A2-03,Deendayal ship traffic grew while TRT doubled,"calls, DPA",official vessels CAGR 5.3% vs PW calls -2.8% (traffic growth only; PortWatch has no time-in-port field here),not corroborated
+F-C-04,Mormugao: low activity vs capacity,"calls and cargo, MoPA",PW zero-call days per FY max 163; cargo official -9.6% vs PW 3.7%,not corroborated
+F-A1-05,Mormugao/Chennai decline since FY2010-11,-,PortWatch starts FY2020-21: earlier decline not observable,not testable
+F-A2-01..16,"TRT, PBDT, idle, OSBD trends",-,"PortWatch daily data used here hold calls and tonnes only, no waiting or berth time",not testable
+F-B-01..10,"Revenue, cost, surplus",-,"accounting results; PortWatch measures activity, not finances",not testable (by design)

@@ -1,0 +1,14 @@
+geography,PortWatch unit(s),PortWatch name(s),official entity (cargo),official entity (calls),matching,cardinality checked,comparability,dimension note
+DPA,port540,Kandla,DPA,DPA,one-to-one,True,partial: offshore oil terminals (Vadinar) may lie outside the PortWatch polygon (dimension note),1:1 - offshore oil terminals (Vadinar) may sit outside the PortWatch polygon
+MBPA_JNPA,port776,Mumbai-Jawaharlal Nehru (Nhava Sheva),"MbPA + JNPA (summed, calculated)","MbPA + JNPA (summed, calculated)",many-to-one: official summed,True,partial: two authorities in one PortWatch port; nearby terminals/anchorages may be inside,compare with official MbPA + JNPA
+MoPA,port709,Mormugao,MoPA,MoPA,one-to-one,True,strong: one PortWatch port = one authority,1:1
+NMPA,port811,New Mangalore,NMPA,NMPA,one-to-one,True,strong: one PortWatch port = one authority,1:1
+CoPA,port583,Cochin (Kochi),CoPA,CoPA,one-to-one,True,strong: one PortWatch port = one authority,1:1 - Vizhinjam (port2150) is a separate non-major port
+VOCPA,port1331,Tuticorin,VOCPA,VOCPA,one-to-one,True,strong: one PortWatch port = one authority,1:1
+ChPA,port235,Chennai (Madras),ChPA,ChPA,one-to-one,True,strong: one PortWatch port = one authority,1:1
+KPL,port534,Kamarajar Port,KPL,KPL,one-to-one,True,partial: private Kattupalli port is adjacent (dimension note),1:1 - Kattupalli (port2038; private) is adjacent and separate
+VPA,port1367,Visakhapatnam,VPA,VPA,one-to-one,True,partial: private Gangavaram port next door may fall inside the polygon (dimension note),1:1 - check whether PortWatch polygon also covers Gangavaram (private) next door
+PPA,port883,Paradip,PPA,PPA,one-to-one,True,strong: one PortWatch port = one authority,1:1
+SMP,port207 + port442,Kolkata (Syama Prasad Mookerje Port) + Haldia,SMP (printed),not compared (official vessels by dock only),one-to-many: PortWatch summed (KDS + HDC),True,partial: river port; barges/small vessels may lack AIS,1:1 - official stats report KDS and HDC as separate rows
+KDS,port207,Kolkata (Syama Prasad Mookerje Port),not compared (no official dock cargo),KDS,one-to-one,True,partial: river port; small vessels may lack AIS,1:1 - official stats report KDS and HDC as separate rows
+HDC,port442,Haldia,not compared (no official dock cargo),HDC,one-to-one,True,partial: river port; small vessels may lack AIS,1:1

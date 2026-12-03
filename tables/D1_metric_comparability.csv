@@ -1,0 +1,4 @@
+metric,PortWatch definition,official definition,unit,aggregation,known differences,verdict
+cargo,"Imports + Exports (t), modelled from AIS draught","Overseas cargo loaded + unloaded (MT), reported",MT (PortWatch / 1e6),FY sum of daily estimates,estimate vs accounts; transhipment; draught accuracy; container ships change draught little; offshore terminals; coastal excluded on both sides,PROXY: compare growth first; levels indicative only
+cargo (rejected pairing),Imports + Exports,Total cargo handled (overseas + coastal),,,PortWatch excludes coastal trade,UNSUITABLE: not used
+vessel calls,"Arrivals at berth, 5 cargo vessel types, AIS-tracked",Vessels sailed after cargo operation (BPS PERF),count,FY sum,arrival vs sailing (year-end timing); non-AIS small craft/barges; stream/anchorage operations counted by some ports (BPS footnotes: Mumbai incl. stream vessels),"PARTIAL: levels as ratios, trends compared; differences not called errors"

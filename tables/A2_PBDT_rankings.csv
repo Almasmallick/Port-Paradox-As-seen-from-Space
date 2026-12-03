@@ -1,0 +1,13 @@
+entity,port,total mean h (long),rank total (long),port a/c mean h (long),rank port a/c (long),class total (long),total mean h (recent),rank total (recent),port a/c mean h (recent),rank port a/c (recent),class total (recent)
+DPA,Deendayal (Kandla),63.4667,12,18.96,12,improving,56.1117,12,18.7567,12,no consistent trend
+MbPA,Mumbai,28.9333,5,4.4,5,no consistent trend,2.2217,3,0.2667,4,no consistent trend
+JNPA,Jawaharlal Nehru,25.36,4,8.9867,9,improving,20.3183,8,6.905,9,no consistent trend
+MoPA,Mormugao,46.16,9,8.88,8,improving,24.4917,10,2.14,6,no consistent trend
+NMPA,New Mangalore,19.92,3,3.0667,4,no consistent trend,25.9933,11,8.985,11,no consistent trend
+CoPA,Cochin,18.88,2,1.5733,3,improving,9.9417,5,0.2517,3,no consistent trend
+VOCPA,V.O. Chidambaranar (Tuticorin),31.2267,6,7.84,7,no consistent trend,19.34,7,7.465,10,no consistent trend
+ChPA,Chennai,14.4,1,0.5067,2,improving,2.82,4,0.0683,2,deteriorating
+KPL,Kamarajar (Ennore),37.52,7,0.0,1,no consistent trend,1.3167,2,0.0017,1,no consistent trend
+VPA,Visakhapatnam,50.48,10,10.9333,10,improving,1.0967,1,1.0967,5,no consistent trend
+PPA,Paradip,58.9867,11,6.0,6,improving,15.125,6,4.715,8,no consistent trend
+SMP,Syama Prasad Mookerjee (Kolkata),41.2595,8,11.8275,11,no consistent trend,23.1066,9,4.5207,7,improving

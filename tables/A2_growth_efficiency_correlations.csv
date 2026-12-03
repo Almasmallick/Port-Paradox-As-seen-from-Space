@@ -1,0 +1,9 @@
+window,indicator,n ports,Spearman rho vs cargo CAGR,p,rho leave-one-out min,rho leave-one-out max,most influential port,good direction
+long-run FY2010-11..FY2018-19,TRT trend %/yr,12,0.5315,0.0754,0.3909,0.6909,JNPA,negative rho = faster-growing ports improved more
+long-run FY2010-11..FY2018-19,PBDT total change h,12,0.1748,0.5868,0.0182,0.4545,PPA,negative rho = faster-growing ports improved more
+long-run FY2010-11..FY2018-19,idle change pp,11,0.3727,0.2589,0.1636,0.5515,MoPA,negative rho = faster-growing ports improved more
+long-run FY2010-11..FY2018-19,OSBD trend %/yr,11,-0.2182,0.5192,-0.4061,-0.0061,MoPA,positive rho = faster-growing ports improved more
+recent FY2019-20..FY2024-25,TRT trend %/yr,12,0.021,0.9484,-0.1909,0.2364,PPA,negative rho = faster-growing ports improved more
+recent FY2019-20..FY2024-25,PBDT total change h,12,0.4126,0.1826,0.2364,0.5182,SMP,negative rho = faster-growing ports improved more
+recent FY2019-20..FY2024-25,idle change pp,11,0.4182,0.2006,0.2242,0.5758,JNPA,negative rho = faster-growing ports improved more
+recent FY2019-20..FY2024-25,OSBD trend %/yr,11,0.5455,0.0827,0.4667,0.697,CoPA,positive rho = faster-growing ports improved more

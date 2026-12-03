@@ -1,0 +1,1248 @@
+entity,commodity,metric_code,fy,value,unit,value_as_printed,unit_as_printed,zero_flag,treatment,value_type,source,edition,pdf_page
+ALL,Coal,OPS_COMM_COAL,FY2010-11,75.146,MT (million tonnes),75146,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,12.367,MT (million tonnes),12367,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,8.431,MT (million tonnes),8431,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,1.915,MT (million tonnes),1915,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,87.686,MT (million tonnes),87686,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,204.659,MT (million tonnes),204659,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2010-11,179.882,MT (million tonnes),179882,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2011-12,78.776,MT (million tonnes),78776,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,12.218,MT (million tonnes),12218,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,8.186,MT (million tonnes),8186,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,3.279,MT (million tonnes),3279,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,60.719,MT (million tonnes),60719,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,223.158,MT (million tonnes),223158,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2011-12,173.851,MT (million tonnes),173851,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2012-13,86.804,MT (million tonnes),86804,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,7.469,MT (million tonnes),7469,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,7.328,MT (million tonnes),7328,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,6.597,MT (million tonnes),6597,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,27.289,MT (million tonnes),27289,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,229.619,MT (million tonnes),229619,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2012-13,180.725,MT (million tonnes),180725,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2013-14,93.112,MT (million tonnes),93112,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,6.148,MT (million tonnes),6148,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,7.635,MT (million tonnes),7635,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,4.794,MT (million tonnes),4794,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,23.037,MT (million tonnes),23037,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,240.256,MT (million tonnes),240256,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2013-14,180.507,MT (million tonnes),180507,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2014-15,118.36,MT (million tonnes),118360,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,7.935,MT (million tonnes),7935,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,8.463,MT (million tonnes),8463,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,3.084,MT (million tonnes),3084,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,16.227,MT (million tonnes),16227,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,260.608,MT (million tonnes),260608,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2014-15,166.657,MT (million tonnes),166657,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2015-16,134.056,MT (million tonnes),134056,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,8.493,MT (million tonnes),8493,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,7.53,MT (million tonnes),7530,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,2.373,MT (million tonnes),2373,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,15.315,MT (million tonnes),15315,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,251.764,MT (million tonnes),251764,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2015-16,186.36,MT (million tonnes),186360,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2016-17,126.177,MT (million tonnes),126177,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,7.043,MT (million tonnes),7043,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,7.014,MT (million tonnes),7014,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,6.504,MT (million tonnes),6504,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,41.765,MT (million tonnes),41765,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,259.745,MT (million tonnes),259745,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2016-17,200.225,MT (million tonnes),200225,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2017-18,126.725,MT (million tonnes),126725,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,7.523,MT (million tonnes),7523,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,7.529,MT (million tonnes),7529,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,2.396,MT (million tonnes),2396,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,41.17,MT (million tonnes),41170,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,280.866,MT (million tonnes),280866,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2017-18,213.261,MT (million tonnes),213261,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2018-19,137.481,MT (million tonnes),137481,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,8.428,MT (million tonnes),8428,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,6.986,MT (million tonnes),6986,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.798,MT (million tonnes),798,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,38.814,MT (million tonnes),38814,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,285.72,MT (million tonnes),285720,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2018-19,220.945,MT (million tonnes),220945,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2019-20,118.879,MT (million tonnes),118879,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,9.533,MT (million tonnes),9533,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,6.599,MT (million tonnes),6599,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.404,MT (million tonnes),404,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,55.458,MT (million tonnes),55458,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,292.416,MT (million tonnes),292416,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2019-20,221.635,MT (million tonnes),221635,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2020-21,102.927,MT (million tonnes),102927,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,10.381,MT (million tonnes),10381,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,7.566,MT (million tonnes),7566,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,1.555,MT (million tonnes),1555,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,64.33,MT (million tonnes),64330,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,294.859,MT (million tonnes),294859,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2020-21,191.063,MT (million tonnes),191063,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2021-22,123.246,MT (million tonnes),123246,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,7.493,MT (million tonnes),7493,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,8.598,MT (million tonnes),8598,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,7.033,MT (million tonnes),7033,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,52.236,MT (million tonnes),52236,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,318.255,MT (million tonnes),318255,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2021-22,203.194,MT (million tonnes),203194,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2022-23,149.95,MT (million tonnes),149950,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,7.888,MT (million tonnes),7888,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,8.278,MT (million tonnes),8278,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,6.955,MT (million tonnes),6955,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,46.42,MT (million tonnes),46420,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,346.898,MT (million tonnes),346898,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2022-23,217.917,MT (million tonnes),217917,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2023-24,141.898,MT (million tonnes),141898,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,8.269,MT (million tonnes),8269,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,9.463,MT (million tonnes),9463,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,1.486,MT (million tonnes),1486,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,60.701,MT (million tonnes),60701,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,371.638,MT (million tonnes),371638,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2023-24,225.839,MT (million tonnes),225839,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Coal,OPS_COMM_COAL,FY2024-25,150.159,MT (million tonnes),150159,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,10.032,MT (million tonnes),10032,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,10.05,MT (million tonnes),10050,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,5.709,MT (million tonnes),5709,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,49.321,MT (million tonnes),49321,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,395.226,MT (million tonnes),395226,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ALL,POL (crude & products),OPS_COMM_POL,FY2024-25,234.362,MT (million tonnes),234362,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+ChPA,Coal,OPS_COMM_COAL,FY2010-11,2.023,MT (million tonnes),2023,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.434,MT (million tonnes),434,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.337,MT (million tonnes),337,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.086,MT (million tonnes),86,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,2.114,MT (million tonnes),2114,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,42.475,MT (million tonnes),42475,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2010-11,13.991,MT (million tonnes),13991,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2011-12,0.961,MT (million tonnes),961,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.394,MT (million tonnes),394,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.249,MT (million tonnes),249,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.19,MT (million tonnes),190,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,0.097,MT (million tonnes),97,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,40.526,MT (million tonnes),40526,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2011-12,13.29,MT (million tonnes),13290,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2012-13,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.19,MT (million tonnes),190,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.231,MT (million tonnes),231,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.314,MT (million tonnes),314,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,0.052,MT (million tonnes),52,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,39.241,MT (million tonnes),39241,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2012-13,13.376,MT (million tonnes),13376,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2013-14,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.16,MT (million tonnes),160,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.255,MT (million tonnes),255,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.306,MT (million tonnes),306,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,37.506,MT (million tonnes),37506,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2013-14,12.878,MT (million tonnes),12878,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2014-15,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.272,MT (million tonnes),272,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.27,MT (million tonnes),270,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.037,MT (million tonnes),37,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,39.303,MT (million tonnes),39303,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2014-15,12.659,MT (million tonnes),12659,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2015-16,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.061,MT (million tonnes),61,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.199,MT (million tonnes),199,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,37.907,MT (million tonnes),37907,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2015-16,11.891,MT (million tonnes),11891,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2016-17,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,0.062,MT (million tonnes),62,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.206,MT (million tonnes),206,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,0.571,MT (million tonnes),571,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,37.159,MT (million tonnes),37159,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2016-17,12.216,MT (million tonnes),12216,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.028,MT (million tonnes),28,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.202,MT (million tonnes),202,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.274,MT (million tonnes),274,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,37.88,MT (million tonnes),37880,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2017-18,13.497,MT (million tonnes),13497,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.026,MT (million tonnes),26,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.225,MT (million tonnes),225,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.057,MT (million tonnes),57,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,39.407,MT (million tonnes),39407,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2018-19,13.297,MT (million tonnes),13297,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.248,MT (million tonnes),248,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.187,MT (million tonnes),187,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,32.903,MT (million tonnes),32903,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2019-20,13.42,MT (million tonnes),13420,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.135,MT (million tonnes),135,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.202,MT (million tonnes),202,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,32.986,MT (million tonnes),32986,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2020-21,10.23,MT (million tonnes),10230,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.268,MT (million tonnes),268,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.084,MT (million tonnes),84,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,36.362,MT (million tonnes),36362,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2021-22,11.85,MT (million tonnes),11850,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.28,MT (million tonnes),280,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.032,MT (million tonnes),32,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,34.489,MT (million tonnes),34489,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2022-23,14.148,MT (million tonnes),14148,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.289,MT (million tonnes),289,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,36.565,MT (million tonnes),36565,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2023-24,14.744,MT (million tonnes),14744,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Coal,OPS_COMM_COAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.222,MT (million tonnes),222,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,40.8,MT (million tonnes),40800,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+ChPA,POL (crude & products),OPS_COMM_POL,FY2024-25,13.94,MT (million tonnes),13940,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+CoPA,Coal,OPS_COMM_COAL,FY2010-11,0.04,MT (million tonnes),40,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.076,MT (million tonnes),76,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.353,MT (million tonnes),353,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,5.283,MT (million tonnes),5283,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2010-11,12.121,MT (million tonnes),12121,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2011-12,0.034,MT (million tonnes),34,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.115,MT (million tonnes),115,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.315,MT (million tonnes),315,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,5.542,MT (million tonnes),5542,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2011-12,14.084,MT (million tonnes),14084,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2012-13,0.028,MT (million tonnes),28,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.022,MT (million tonnes),22,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.331,MT (million tonnes),331,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,5.437,MT (million tonnes),5437,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2012-13,14.027,MT (million tonnes),14027,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2017-18,0.044,MT (million tonnes),44,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.035,MT (million tonnes),35,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.188,MT (million tonnes),188,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,10.212,MT (million tonnes),10212,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2017-18,18.664,MT (million tonnes),18664,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2018-19,0.043,MT (million tonnes),43,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.015,MT (million tonnes),15,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.218,MT (million tonnes),218,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,10.405,MT (million tonnes),10405,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2018-19,21.34,MT (million tonnes),21340,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.022,MT (million tonnes),22,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.184,MT (million tonnes),184,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,11.486,MT (million tonnes),11486,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2019-20,22.346,MT (million tonnes),22346,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.256,MT (million tonnes),256,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,12.695,MT (million tonnes),12695,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2020-21,18.553,MT (million tonnes),18553,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.319,MT (million tonnes),319,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,13.165,MT (million tonnes),13165,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2021-22,21.067,MT (million tonnes),21067,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.171,MT (million tonnes),171,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,13.818,MT (million tonnes),13818,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2022-23,21.267,MT (million tonnes),21267,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.19,MT (million tonnes),190,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,13.207,MT (million tonnes),13207,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2023-24,22.918,MT (million tonnes),22918,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Coal,OPS_COMM_COAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.223,MT (million tonnes),223,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,14.329,MT (million tonnes),14329,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+CoPA,POL (crude & products),OPS_COMM_POL,FY2024-25,23.194,MT (million tonnes),23194,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+DPA,Coal,OPS_COMM_COAL,FY2010-11,3.492,MT (million tonnes),3492,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,5.807,MT (million tonnes),5807,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.583,MT (million tonnes),583,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.674,MT (million tonnes),674,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,0.817,MT (million tonnes),817,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,22.081,MT (million tonnes),22081,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2010-11,48.426,MT (million tonnes),48426,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2011-12,4.225,MT (million tonnes),4225,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,5.297,MT (million tonnes),5297,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.761,MT (million tonnes),761,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,1.291,MT (million tonnes),1291,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,0.991,MT (million tonnes),991,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,22.998,MT (million tonnes),22998,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2011-12,46.938,MT (million tonnes),46938,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2012-13,4.438,MT (million tonnes),4438,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,3.678,MT (million tonnes),3678,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.946,MT (million tonnes),946,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,3.783,MT (million tonnes),3783,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,0.925,MT (million tonnes),925,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,25.305,MT (million tonnes),25305,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2012-13,54.544,MT (million tonnes),54544,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2013-14,6.35,MT (million tonnes),6350,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,2.642,MT (million tonnes),2642,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.991,MT (million tonnes),991,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,2.732,MT (million tonnes),2732,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,0.586,MT (million tonnes),586,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,20.568,MT (million tonnes),20568,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2013-14,53.136,MT (million tonnes),53136,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2014-15,9.967,MT (million tonnes),9967,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,3.847,MT (million tonnes),3847,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.655,MT (million tonnes),655,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,2.223,MT (million tonnes),2223,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,1.16,MT (million tonnes),1160,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,19.056,MT (million tonnes),19056,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2014-15,55.589,MT (million tonnes),55589,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2015-16,15.001,MT (million tonnes),15001,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,4.362,MT (million tonnes),4362,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.17,MT (million tonnes),170,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.812,MT (million tonnes),812,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.952,MT (million tonnes),952,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,23.167,MT (million tonnes),23167,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2015-16,54.994,MT (million tonnes),54994,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2016-17,15.555,MT (million tonnes),15555,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,3.349,MT (million tonnes),3349,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.296,MT (million tonnes),296,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,0.586,MT (million tonnes),586,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,0.735,MT (million tonnes),735,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,25.405,MT (million tonnes),25405,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2016-17,59.516,MT (million tonnes),59516,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2017-18,13.787,MT (million tonnes),13787,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,3.562,MT (million tonnes),3562,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.142,MT (million tonnes),142,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.598,MT (million tonnes),598,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,1.371,MT (million tonnes),1371,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,30.187,MT (million tonnes),30187,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2017-18,60.452,MT (million tonnes),60452,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2018-19,17.177,MT (million tonnes),17177,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,4.215,MT (million tonnes),4215,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.03,MT (million tonnes),30,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.73,MT (million tonnes),730,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,1.479,MT (million tonnes),1479,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,32.841,MT (million tonnes),32841,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2018-19,58.93,MT (million tonnes),58930,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2019-20,17.861,MT (million tonnes),17861,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,4.548,MT (million tonnes),4548,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.066,MT (million tonnes),66,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.328,MT (million tonnes),328,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.751,MT (million tonnes),751,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,37.283,MT (million tonnes),37283,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2019-20,61.77,MT (million tonnes),61770,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2020-21,19.592,MT (million tonnes),19592,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,4.918,MT (million tonnes),4918,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.156,MT (million tonnes),156,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,1.231,MT (million tonnes),1231,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.375,MT (million tonnes),375,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,38.428,MT (million tonnes),38428,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2020-21,52.866,MT (million tonnes),52866,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2021-22,20.463,MT (million tonnes),20463,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,4.34,MT (million tonnes),4340,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.245,MT (million tonnes),245,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,5.45,MT (million tonnes),5450,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.764,MT (million tonnes),764,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,39.537,MT (million tonnes),39537,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2021-22,56.301,MT (million tonnes),56301,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2022-23,21.24,MT (million tonnes),21240,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,3.81,MT (million tonnes),3810,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.144,MT (million tonnes),144,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,5.626,MT (million tonnes),5626,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.877,MT (million tonnes),877,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,45.951,MT (million tonnes),45951,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2022-23,59.912,MT (million tonnes),59912,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2023-24,18.189,MT (million tonnes),18189,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,3.395,MT (million tonnes),3395,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.285,MT (million tonnes),285,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,1.062,MT (million tonnes),1062,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,2.016,MT (million tonnes),2016,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,46.043,MT (million tonnes),46043,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2023-24,61.383,MT (million tonnes),61383,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Coal,OPS_COMM_COAL,FY2024-25,17.706,MT (million tonnes),17706,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,4.015,MT (million tonnes),4015,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.408,MT (million tonnes),408,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,3.779,MT (million tonnes),3779,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,1.407,MT (million tonnes),1407,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,61.229,MT (million tonnes),61229,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+DPA,POL (crude & products),OPS_COMM_POL,FY2024-25,61.613,MT (million tonnes),61613,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,181.0
+JNPA,Coal,OPS_COMM_COAL,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.87,MT (million tonnes),870,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,58.404,MT (million tonnes),58404,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2010-11,5.043,MT (million tonnes),5043,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.004,MT (million tonnes),4,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.019,MT (million tonnes),19,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,60.862,MT (million tonnes),60862,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2011-12,4.845,MT (million tonnes),4845,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,60.362,MT (million tonnes),60362,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2012-13,4.126,MT (million tonnes),4126,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.012,MT (million tonnes),12,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,58.214,MT (million tonnes),58214,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2013-14,4.107,MT (million tonnes),4107,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,60.471,MT (million tonnes),60471,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2014-15,3.33,MT (million tonnes),3330,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,60.608,MT (million tonnes),60608,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2015-16,3.419,MT (million tonnes),3419,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2016-17,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,58.323,MT (million tonnes),58323,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2016-17,3.829,MT (million tonnes),3829,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2017-18,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,61.991,MT (million tonnes),61991,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2017-18,4.013,MT (million tonnes),4013,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,66.707,MT (million tonnes),66707,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2018-19,3.999,MT (million tonnes),3999,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,65.431,MT (million tonnes),65431,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2019-20,3.018,MT (million tonnes),3018,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,62.259,MT (million tonnes),62259,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2020-21,2.55,MT (million tonnes),2550,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,73.86,MT (million tonnes),73860,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2021-22,2.136,MT (million tonnes),2136,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,81.562,MT (million tonnes),81562,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2022-23,2.299,MT (million tonnes),2299,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,83.418,MT (million tonnes),83418,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2023-24,2.4,MT (million tonnes),2400,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Coal,OPS_COMM_COAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,89.624,MT (million tonnes),89624,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+JNPA,POL (crude & products),OPS_COMM_POL,FY2024-25,2.491,MT (million tonnes),2491,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+KPL,Coal,OPS_COMM_COAL,FY2010-11,9.368,MT (million tonnes),9368,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,0.401,MT (million tonnes),401,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,0.731,MT (million tonnes),731,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2010-11,0.509,MT (million tonnes),509,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2011-12,13.111,MT (million tonnes),13111,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,1.343,MT (million tonnes),1343,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2011-12,0.502,MT (million tonnes),502,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2012-13,14.925,MT (million tonnes),14925,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,2.439,MT (million tonnes),2439,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2012-13,0.521,MT (million tonnes),521,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2017-18,23.172,MT (million tonnes),23172,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,4.253,MT (million tonnes),4253,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2017-18,3.021,MT (million tonnes),3021,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2018-19,25.003,MT (million tonnes),25003,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.22,MT (million tonnes),220,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,6.042,MT (million tonnes),6042,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2018-19,3.233,MT (million tonnes),3233,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2019-20,20.266,MT (million tonnes),20266,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.099,MT (million tonnes),99,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,8.387,MT (million tonnes),8387,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2019-20,2.994,MT (million tonnes),2994,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2020-21,15.189,MT (million tonnes),15189,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.02,MT (million tonnes),20,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,8.26,MT (million tonnes),8260,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2020-21,2.42,MT (million tonnes),2420,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2021-22,21.133,MT (million tonnes),21133,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,15.038,MT (million tonnes),15038,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2021-22,2.571,MT (million tonnes),2571,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2022-23,24.184,MT (million tonnes),24184,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,16.819,MT (million tonnes),16819,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2022-23,2.504,MT (million tonnes),2504,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2023-24,24.092,MT (million tonnes),24092,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,18.51,MT (million tonnes),18510,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2023-24,2.675,MT (million tonnes),2675,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Coal,OPS_COMM_COAL,FY2024-25,25.538,MT (million tonnes),25538,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,20.187,MT (million tonnes),20187,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+KPL,POL (crude & products),OPS_COMM_POL,FY2024-25,2.682,MT (million tonnes),2682,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,185.0
+MbPA,Coal,OPS_COMM_COAL,FY2010-11,6.368,MT (million tonnes),6368,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.155,MT (million tonnes),155,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.3,MT (million tonnes),300,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.745,MT (million tonnes),745,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,14.028,MT (million tonnes),14028,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2010-11,32.99,MT (million tonnes),32990,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2011-12,4.622,MT (million tonnes),4622,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.23,MT (million tonnes),230,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.174,MT (million tonnes),174,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.894,MT (million tonnes),894,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,19.655,MT (million tonnes),19655,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2011-12,30.611,MT (million tonnes),30611,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2012-13,4.1,MT (million tonnes),4100,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.156,MT (million tonnes),156,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.356,MT (million tonnes),356,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.88,MT (million tonnes),880,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,17.795,MT (million tonnes),17795,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2012-13,34.751,MT (million tonnes),34751,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2017-18,2.418,MT (million tonnes),2418,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.225,MT (million tonnes),225,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.063,MT (million tonnes),63,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,23.451,MT (million tonnes),23451,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2017-18,36.745,MT (million tonnes),36745,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2018-19,6.405,MT (million tonnes),6405,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.322,MT (million tonnes),322,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.108,MT (million tonnes),108,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,7.266,MT (million tonnes),7266,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,10.098,MT (million tonnes),10098,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2018-19,36.435,MT (million tonnes),36435,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2019-20,6.26,MT (million tonnes),6260,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.323,MT (million tonnes),323,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.091,MT (million tonnes),91,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,7.028,MT (million tonnes),7028,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,9.783,MT (million tonnes),9783,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2019-20,37.212,MT (million tonnes),37212,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2020-21,4.513,MT (million tonnes),4513,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.325,MT (million tonnes),325,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.037,MT (million tonnes),37,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,7.175,MT (million tonnes),7175,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,8.047,MT (million tonnes),8047,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2020-21,33.226,MT (million tonnes),33226,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2021-22,5.378,MT (million tonnes),5378,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.308,MT (million tonnes),308,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.162,MT (million tonnes),162,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.02,MT (million tonnes),20,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,6.739,MT (million tonnes),6739,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,11.704,MT (million tonnes),11704,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2021-22,35.58,MT (million tonnes),35580,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2022-23,6.279,MT (million tonnes),6279,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.304,MT (million tonnes),304,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.107,MT (million tonnes),107,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.019,MT (million tonnes),19,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,6.045,MT (million tonnes),6045,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,14.329,MT (million tonnes),14329,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2022-23,36.525,MT (million tonnes),36525,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2023-24,8.108,MT (million tonnes),8108,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.431,MT (million tonnes),431,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.123,MT (million tonnes),123,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.044,MT (million tonnes),44,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,5.484,MT (million tonnes),5484,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,14.488,MT (million tonnes),14488,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2023-24,38.583,MT (million tonnes),38583,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Coal,OPS_COMM_COAL,FY2024-25,8.179,MT (million tonnes),8179,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.479,MT (million tonnes),479,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.1,MT (million tonnes),100,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.033,MT (million tonnes),33,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,6.489,MT (million tonnes),6489,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,13.927,MT (million tonnes),13927,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MbPA,POL (crude & products),OPS_COMM_POL,FY2024-25,39.418,MT (million tonnes),39418,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,182.0
+MoPA,Coal,OPS_COMM_COAL,FY2010-11,6.566,MT (million tonnes),6566,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.232,MT (million tonnes),232,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,40.625,MT (million tonnes),40625,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,1.698,MT (million tonnes),1698,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2010-11,0.939,MT (million tonnes),939,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2011-12,6.832,MT (million tonnes),6832,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.093,MT (million tonnes),93,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,29.37,MT (million tonnes),29370,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,1.831,MT (million tonnes),1831,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2011-12,0.923,MT (million tonnes),923,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2012-13,7.374,MT (million tonnes),7374,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.078,MT (million tonnes),78,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.06,MT (million tonnes),60,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,7.421,MT (million tonnes),7421,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,1.982,MT (million tonnes),1982,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2012-13,0.823,MT (million tonnes),823,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2013-14,7.518,MT (million tonnes),7518,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.179,MT (million tonnes),179,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.044,MT (million tonnes),44,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,0.044,MT (million tonnes),44,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,3.427,MT (million tonnes),3427,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2013-14,0.527,MT (million tonnes),527,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2014-15,8.568,MT (million tonnes),8568,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.227,MT (million tonnes),227,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,0.858,MT (million tonnes),858,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,4.487,MT (million tonnes),4487,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2014-15,0.571,MT (million tonnes),571,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2015-16,11.535,MT (million tonnes),11535,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.223,MT (million tonnes),223,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,3.965,MT (million tonnes),3965,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,4.494,MT (million tonnes),4494,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2015-16,0.559,MT (million tonnes),559,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2017-18,10.513,MT (million tonnes),10513,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.182,MT (million tonnes),182,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,10.259,MT (million tonnes),10259,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,5.314,MT (million tonnes),5314,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2017-18,0.629,MT (million tonnes),629,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2018-19,10.274,MT (million tonnes),10274,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.268,MT (million tonnes),268,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,1.653,MT (million tonnes),1653,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,4.888,MT (million tonnes),4888,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2018-19,0.6,MT (million tonnes),600,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2019-20,9.448,MT (million tonnes),9448,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.052,MT (million tonnes),52,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,1.723,MT (million tonnes),1723,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,4.136,MT (million tonnes),4136,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2019-20,0.658,MT (million tonnes),658,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2020-21,9.149,MT (million tonnes),9149,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.163,MT (million tonnes),163,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,7.01,MT (million tonnes),7010,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,5.256,MT (million tonnes),5256,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2020-21,0.41,MT (million tonnes),410,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2021-22,9.163,MT (million tonnes),9163,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.063,MT (million tonnes),63,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,3.552,MT (million tonnes),3552,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,5.181,MT (million tonnes),5181,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2021-22,0.497,MT (million tonnes),497,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2022-23,10.216,MT (million tonnes),10216,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.094,MT (million tonnes),94,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,2.284,MT (million tonnes),2284,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,4.131,MT (million tonnes),4131,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2022-23,0.609,MT (million tonnes),609,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2023-24,10.346,MT (million tonnes),10346,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.153,MT (million tonnes),153,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,5.001,MT (million tonnes),5001,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,4.543,MT (million tonnes),4543,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2023-24,0.585,MT (million tonnes),585,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Coal,OPS_COMM_COAL,FY2024-25,9.392,MT (million tonnes),9392,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.239,MT (million tonnes),239,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,3.94,MT (million tonnes),3940,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,3.982,MT (million tonnes),3982,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+MoPA,POL (crude & products),OPS_COMM_POL,FY2024-25,0.573,MT (million tonnes),573,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2010-11,2.856,MT (million tonnes),2856,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.784,MT (million tonnes),784,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.004,MT (million tonnes),4,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.116,MT (million tonnes),116,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,3.744,MT (million tonnes),3744,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,2.495,MT (million tonnes),2495,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2010-11,21.551,MT (million tonnes),21551,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2011-12,4.022,MT (million tonnes),4022,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.804,MT (million tonnes),804,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.021,MT (million tonnes),21,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.058,MT (million tonnes),58,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,3.036,MT (million tonnes),3036,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,2.755,MT (million tonnes),2755,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2011-12,22.245,MT (million tonnes),22245,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2012-13,6.911,MT (million tonnes),6911,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.519,MT (million tonnes),519,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.017,MT (million tonnes),17,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.204,MT (million tonnes),204,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,2.616,MT (million tonnes),2616,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,4.231,MT (million tonnes),4231,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2012-13,22.538,MT (million tonnes),22538,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2013-14,8.348,MT (million tonnes),8348,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.454,MT (million tonnes),454,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.05,MT (million tonnes),50,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.117,MT (million tonnes),117,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,1.465,MT (million tonnes),1465,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,6.139,MT (million tonnes),6139,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2013-14,22.792,MT (million tonnes),22792,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2014-15,8.178,MT (million tonnes),8178,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.658,MT (million tonnes),658,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.083,MT (million tonnes),83,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.007,MT (million tonnes),7,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,1.517,MT (million tonnes),1517,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,4.652,MT (million tonnes),4652,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2014-15,21.471,MT (million tonnes),21471,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2015-16,6.37,MT (million tonnes),6370,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.732,MT (million tonnes),732,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.079,MT (million tonnes),79,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.027,MT (million tonnes),27,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.454,MT (million tonnes),454,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,5.954,MT (million tonnes),5954,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2015-16,21.966,MT (million tonnes),21966,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2016-17,6.92,MT (million tonnes),6920,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,0.408,MT (million tonnes),408,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.08,MT (million tonnes),80,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,0.248,MT (million tonnes),248,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,2.947,MT (million tonnes),2947,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,6.301,MT (million tonnes),6301,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2016-17,23.032,MT (million tonnes),23032,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2017-18,6.697,MT (million tonnes),6697,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.563,MT (million tonnes),563,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.13,MT (million tonnes),130,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.051,MT (million tonnes),51,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,4.903,MT (million tonnes),4903,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,7.206,MT (million tonnes),7206,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2017-18,22.509,MT (million tonnes),22509,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2018-19,5.39,MT (million tonnes),5390,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.365,MT (million tonnes),365,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.16,MT (million tonnes),160,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.001,MT (million tonnes),1,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,4.624,MT (million tonnes),4624,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,8.331,MT (million tonnes),8331,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2018-19,23.637,MT (million tonnes),23637,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2019-20,0.01,MT (million tonnes),10,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.518,MT (million tonnes),518,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.123,MT (million tonnes),123,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.001,MT (million tonnes),1,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,4.988,MT (million tonnes),4988,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,13.401,MT (million tonnes),13401,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2019-20,20.104,MT (million tonnes),20104,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2020-21,0.094,MT (million tonnes),94,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.779,MT (million tonnes),779,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.073,MT (million tonnes),73,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,4.729,MT (million tonnes),4729,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,11.716,MT (million tonnes),11716,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2020-21,19.109,MT (million tonnes),19109,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2021-22,0.201,MT (million tonnes),201,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.408,MT (million tonnes),408,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.141,MT (million tonnes),141,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,5.152,MT (million tonnes),5152,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,12.845,MT (million tonnes),12845,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2021-22,20.549,MT (million tonnes),20549,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2022-23,0.689,MT (million tonnes),689,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.535,MT (million tonnes),535,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.077,MT (million tonnes),77,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.03,MT (million tonnes),30,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,2.832,MT (million tonnes),2832,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,13.214,MT (million tonnes),13214,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2022-23,24.04,MT (million tonnes),24040,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2023-24,0.48,MT (million tonnes),480,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.491,MT (million tonnes),491,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.057,MT (million tonnes),57,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,4.498,MT (million tonnes),4498,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,16.904,MT (million tonnes),16904,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2023-24,23.277,MT (million tonnes),23277,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Coal,OPS_COMM_COAL,FY2024-25,7.107,MT (million tonnes),7107,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.546,MT (million tonnes),546,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.058,MT (million tonnes),58,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,2.086,MT (million tonnes),2086,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,10.54,MT (million tonnes),10540,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+NMPA,POL (crude & products),OPS_COMM_POL,FY2024-25,25.677,MT (million tonnes),25677,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,183.0
+PPA,Coal,OPS_COMM_COAL,FY2010-11,19.34,MT (million tonnes),19340,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.136,MT (million tonnes),136,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,4.226,MT (million tonnes),4226,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,13.795,MT (million tonnes),13795,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,5.696,MT (million tonnes),5696,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2010-11,12.845,MT (million tonnes),12845,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2011-12,21.563,MT (million tonnes),21563,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.236,MT (million tonnes),236,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,4.547,MT (million tonnes),4547,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,6.556,MT (million tonnes),6556,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,6.261,MT (million tonnes),6261,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2011-12,15.091,MT (million tonnes),15091,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2012-13,26.105,MT (million tonnes),26105,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.142,MT (million tonnes),142,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,4.004,MT (million tonnes),4004,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,1.833,MT (million tonnes),1833,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,8.001,MT (million tonnes),8001,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2012-13,16.467,MT (million tonnes),16467,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2013-14,32.084,MT (million tonnes),32084,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.122,MT (million tonnes),122,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,3.932,MT (million tonnes),3932,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.0,MT (million tonnes),-,'000 t,printed '-' (Nil),use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,5.593,MT (million tonnes),5593,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,8.57,MT (million tonnes),8570,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2013-14,17.702,MT (million tonnes),17702,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2017-18,41.908,MT (million tonnes),41908,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,4.449,MT (million tonnes),4449,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,12.189,MT (million tonnes),12189,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,9.706,MT (million tonnes),9706,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2017-18,33.776,MT (million tonnes),33776,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2018-19,44.855,MT (million tonnes),44855,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.191,MT (million tonnes),191,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,4.38,MT (million tonnes),4380,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,12.206,MT (million tonnes),12206,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,9.573,MT (million tonnes),9573,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2018-19,38.098,MT (million tonnes),38098,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2019-20,38.999,MT (million tonnes),38999,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.484,MT (million tonnes),484,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,4.072,MT (million tonnes),4072,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,22.955,MT (million tonnes),22955,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,8.85,MT (million tonnes),8850,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2019-20,37.329,MT (million tonnes),37329,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2020-21,33.354,MT (million tonnes),33354,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.48,MT (million tonnes),480,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,4.922,MT (million tonnes),4922,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,28.451,MT (million tonnes),28451,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,14.224,MT (million tonnes),14224,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2020-21,33.118,MT (million tonnes),33118,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2021-22,44.451,MT (million tonnes),44451,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.389,MT (million tonnes),389,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,4.802,MT (million tonnes),4802,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,20.143,MT (million tonnes),20143,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,11.222,MT (million tonnes),11222,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2021-22,35.126,MT (million tonnes),35126,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2022-23,52.058,MT (million tonnes),52058,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.553,MT (million tonnes),553,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,4.954,MT (million tonnes),4954,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,18.506,MT (million tonnes),18506,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,21.484,MT (million tonnes),21484,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2022-23,37.806,MT (million tonnes),37806,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2023-24,54.558,MT (million tonnes),54558,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.422,MT (million tonnes),422,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,5.49,MT (million tonnes),5490,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,25.824,MT (million tonnes),25824,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,21.123,MT (million tonnes),21123,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2023-24,37.962,MT (million tonnes),37962,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Coal,OPS_COMM_COAL,FY2024-25,56.962,MT (million tonnes),56962,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,2.142,MT (million tonnes),2142,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,6.048,MT (million tonnes),6048,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,23.071,MT (million tonnes),23071,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,25.284,MT (million tonnes),25284,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+PPA,POL (crude & products),OPS_COMM_POL,FY2024-25,36.902,MT (million tonnes),36902,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+SMP,Coal,OPS_COMM_COAL,FY2010-11,8.28,MT (million tonnes),8280,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,0.304,MT (million tonnes),304,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.217,MT (million tonnes),217,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.011,MT (million tonnes),11,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,6.779,MT (million tonnes),6779,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,20.47,MT (million tonnes),20470,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2010-11,11.484,MT (million tonnes),11484,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2011-12,7.293,MT (million tonnes),7293,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,0.196,MT (million tonnes),196,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.392,MT (million tonnes),392,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.003,MT (million tonnes),3,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,4.393,MT (million tonnes),4393,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,23.707,MT (million tonnes),23707,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2011-12,7.264,MT (million tonnes),7264,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2012-13,6.488,MT (million tonnes),6488,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.174,MT (million tonnes),174,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.306,MT (million tonnes),306,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.107,MT (million tonnes),107,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,1.873,MT (million tonnes),1873,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,25.476,MT (million tonnes),25476,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2012-13,5.504,MT (million tonnes),5504,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2013-14,7.421,MT (million tonnes),7421,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.197,MT (million tonnes),197,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.4,MT (million tonnes),400,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.027,MT (million tonnes),27,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,2.317,MT (million tonnes),2317,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,25.735,MT (million tonnes),25735,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2013-14,5.289,MT (million tonnes),5289,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2014-15,8.103,MT (million tonnes),8103,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.364,MT (million tonnes),364,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.58,MT (million tonnes),580,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,2.4,MT (million tonnes),2400,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,30.602,MT (million tonnes),30602,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2014-15,4.244,MT (million tonnes),4244,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2015-16,9.231,MT (million tonnes),9231,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.45,MT (million tonnes),450,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.389,MT (million tonnes),389,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.014,MT (million tonnes),14,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.881,MT (million tonnes),881,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,33.593,MT (million tonnes),33593,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2015-16,5.731,MT (million tonnes),5731,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2016-17,7.361,MT (million tonnes),7361,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,0.223,MT (million tonnes),223,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.33,MT (million tonnes),330,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,2.03,MT (million tonnes),2030,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,1.16,MT (million tonnes),1160,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,34.176,MT (million tonnes),34176,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2016-17,5.671,MT (million tonnes),5671,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2017-18,9.679,MT (million tonnes),9679,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.65,MT (million tonnes),650,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.359,MT (million tonnes),359,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.236,MT (million tonnes),236,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,1.576,MT (million tonnes),1576,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,38.959,MT (million tonnes),38959,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2017-18,6.432,MT (million tonnes),6432,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2018-19,12.158,MT (million tonnes),12158,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.385,MT (million tonnes),385,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.39,MT (million tonnes),390,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.008,MT (million tonnes),8,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.474,MT (million tonnes),474,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,44.291,MT (million tonnes),44291,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2018-19,6.057,MT (million tonnes),6057,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2019-20,10.351,MT (million tonnes),10351,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.884,MT (million tonnes),884,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.378,MT (million tonnes),378,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.005,MT (million tonnes),5,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,3.18,MT (million tonnes),3180,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,42.884,MT (million tonnes),42884,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2019-20,6.301,MT (million tonnes),6301,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2020-21,8.243,MT (million tonnes),8243,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.784,MT (million tonnes),784,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.34,MT (million tonnes),340,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.206,MT (million tonnes),206,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,3.947,MT (million tonnes),3947,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,43.337,MT (million tonnes),43337,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2020-21,4.511,MT (million tonnes),4511,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2021-22,7.947,MT (million tonnes),7947,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.457,MT (million tonnes),457,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.405,MT (million tonnes),405,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.866,MT (million tonnes),866,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.948,MT (million tonnes),948,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,42.627,MT (million tonnes),42627,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2021-22,4.925,MT (million tonnes),4925,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2022-23,13.257,MT (million tonnes),13257,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.492,MT (million tonnes),492,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.401,MT (million tonnes),401,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.419,MT (million tonnes),419,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.927,MT (million tonnes),927,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,45.763,MT (million tonnes),45763,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2022-23,4.4,MT (million tonnes),4400,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2023-24,9.564,MT (million tonnes),9564,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.84,MT (million tonnes),840,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.45,MT (million tonnes),450,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,1.807,MT (million tonnes),1807,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,49.266,MT (million tonnes),49266,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2023-24,4.518,MT (million tonnes),4518,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Coal,OPS_COMM_COAL,FY2024-25,9.221,MT (million tonnes),9221,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.742,MT (million tonnes),742,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.476,MT (million tonnes),476,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.33,MT (million tonnes),330,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.458,MT (million tonnes),458,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,48.082,MT (million tonnes),48082,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+SMP,POL (crude & products),OPS_COMM_POL,FY2024-25,4.642,MT (million tonnes),4642,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,187.0
+VOCPA,Coal,OPS_COMM_COAL,FY2010-11,5.349,MT (million tonnes),5349,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,1.171,MT (million tonnes),1171,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.73,MT (million tonnes),730,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.08,MT (million tonnes),80,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,0.064,MT (million tonnes),64,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,17.592,MT (million tonnes),17592,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2010-11,0.741,MT (million tonnes),741,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2011-12,6.05,MT (million tonnes),6050,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,1.134,MT (million tonnes),1134,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.891,MT (million tonnes),891,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.307,MT (million tonnes),307,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,0.033,MT (million tonnes),33,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,19.06,MT (million tonnes),19060,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2011-12,0.63,MT (million tonnes),630,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2012-13,6.689,MT (million tonnes),6689,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,0.487,MT (million tonnes),487,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.572,MT (million tonnes),572,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,0.128,MT (million tonnes),128,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,19.837,MT (million tonnes),19837,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2012-13,0.547,MT (million tonnes),547,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2013-14,6.689,MT (million tonnes),6689,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,0.388,MT (million tonnes),388,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.79,MT (million tonnes),790,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.036,MT (million tonnes),36,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,20.26,MT (million tonnes),20260,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2013-14,0.479,MT (million tonnes),479,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2014-15,8.305,MT (million tonnes),8305,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,0.438,MT (million tonnes),438,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,1.124,MT (million tonnes),1124,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.059,MT (million tonnes),59,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,0.046,MT (million tonnes),46,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,22.076,MT (million tonnes),22076,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2014-15,0.366,MT (million tonnes),366,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2015-16,14.796,MT (million tonnes),14796,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,0.499,MT (million tonnes),499,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,1.012,MT (million tonnes),1012,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.378,MT (million tonnes),378,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,0.086,MT (million tonnes),86,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,19.603,MT (million tonnes),19603,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2015-16,0.475,MT (million tonnes),475,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2016-17,14.25,MT (million tonnes),14250,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,0.604,MT (million tonnes),604,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,1.037,MT (million tonnes),1037,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,1.906,MT (million tonnes),1906,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,20.227,MT (million tonnes),20227,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2016-17,0.439,MT (million tonnes),439,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2017-18,9.795,MT (million tonnes),9795,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,0.325,MT (million tonnes),325,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,1.076,MT (million tonnes),1076,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,1.161,MT (million tonnes),1161,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,23.76,MT (million tonnes),23760,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2017-18,0.466,MT (million tonnes),466,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2018-19,8.598,MT (million tonnes),8598,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,0.295,MT (million tonnes),295,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.49,MT (million tonnes),490,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,0.215,MT (million tonnes),215,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,24.285,MT (million tonnes),24285,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2018-19,0.459,MT (million tonnes),459,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2019-20,7.312,MT (million tonnes),7312,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,0.296,MT (million tonnes),296,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.599,MT (million tonnes),599,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.07,MT (million tonnes),70,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,27.413,MT (million tonnes),27413,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2019-20,0.386,MT (million tonnes),386,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2020-21,6.675,MT (million tonnes),6675,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,0.84,MT (million tonnes),840,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,0.504,MT (million tonnes),504,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,23.375,MT (million tonnes),23375,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2020-21,0.396,MT (million tonnes),396,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2021-22,7.488,MT (million tonnes),7488,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,0.346,MT (million tonnes),346,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,0.763,MT (million tonnes),763,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,0.025,MT (million tonnes),25,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,25.214,MT (million tonnes),25214,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2021-22,0.283,MT (million tonnes),283,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2022-23,15.553,MT (million tonnes),15553,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,0.666,MT (million tonnes),666,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,0.739,MT (million tonnes),739,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.035,MT (million tonnes),35,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,0.025,MT (million tonnes),25,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,20.818,MT (million tonnes),20818,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2022-23,0.205,MT (million tonnes),205,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2023-24,9.904,MT (million tonnes),9904,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,0.797,MT (million tonnes),797,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,0.797,MT (million tonnes),797,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.053,MT (million tonnes),53,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,29.682,MT (million tonnes),29682,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2023-24,0.169,MT (million tonnes),169,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Coal,OPS_COMM_COAL,FY2024-25,9.938,MT (million tonnes),9938,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,0.587,MT (million tonnes),587,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,0.861,MT (million tonnes),861,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,0.414,MT (million tonnes),414,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,29.85,MT (million tonnes),29850,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VOCPA,POL (crude & products),OPS_COMM_POL,FY2024-25,0.075,MT (million tonnes),75,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,184.0
+VPA,Coal,OPS_COMM_COAL,FY2010-11,11.464,MT (million tonnes),11464,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2010-11,3.268,MT (million tonnes),3268,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2010-11,0.811,MT (million tonnes),811,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2010-11,0.203,MT (million tonnes),203,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2010-11,19.347,MT (million tonnes),19347,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2010-11,13.706,MT (million tonnes),13706,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2010-11,19.242,MT (million tonnes),19242,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2011-12,10.063,MT (million tonnes),10063,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2011-12,3.719,MT (million tonnes),3719,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2011-12,0.832,MT (million tonnes),832,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2011-12,0.517,MT (million tonnes),517,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2011-12,16.243,MT (million tonnes),16243,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2011-12,18.618,MT (million tonnes),18618,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2011-12,17.428,MT (million tonnes),17428,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2012-13,9.746,MT (million tonnes),9746,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2012-13,2.023,MT (million tonnes),2023,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2012-13,0.565,MT (million tonnes),565,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2012-13,1.121,MT (million tonnes),1121,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2012-13,12.569,MT (million tonnes),12569,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2012-13,19.513,MT (million tonnes),19513,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2012-13,13.501,MT (million tonnes),13501,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2013-14,9.672,MT (million tonnes),9672,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2013-14,1.819,MT (million tonnes),1819,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2013-14,0.795,MT (million tonnes),795,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2013-14,0.817,MT (million tonnes),817,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2013-14,13.032,MT (million tonnes),13032,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2013-14,19.409,MT (million tonnes),19409,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2013-14,12.96,MT (million tonnes),12960,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2014-15,8.853,MT (million tonnes),8853,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2014-15,1.838,MT (million tonnes),1838,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2014-15,0.72,MT (million tonnes),720,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2014-15,0.075,MT (million tonnes),75,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2014-15,8.365,MT (million tonnes),8365,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2014-15,25.024,MT (million tonnes),25024,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2014-15,13.129,MT (million tonnes),13129,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2015-16,8.501,MT (million tonnes),8501,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2015-16,1.996,MT (million tonnes),1996,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2015-16,0.799,MT (million tonnes),799,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2015-16,0.086,MT (million tonnes),86,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2015-16,6.088,MT (million tonnes),6088,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2015-16,24.692,MT (million tonnes),24692,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2015-16,14.873,MT (million tonnes),14873,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2016-17,7.76,MT (million tonnes),7760,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2016-17,1.886,MT (million tonnes),1886,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2016-17,0.778,MT (million tonnes),778,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2016-17,0.559,MT (million tonnes),559,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2016-17,11.62,MT (million tonnes),11620,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2016-17,25.366,MT (million tonnes),25366,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2016-17,13.051,MT (million tonnes),13051,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2017-18,8.712,MT (million tonnes),8712,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2017-18,1.953,MT (million tonnes),1953,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2017-18,0.92,MT (million tonnes),920,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2017-18,0.076,MT (million tonnes),76,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2017-18,10.872,MT (million tonnes),10872,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2017-18,27.947,MT (million tonnes),27947,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2017-18,13.057,MT (million tonnes),13057,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2018-19,7.578,MT (million tonnes),7578,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2018-19,2.126,MT (million tonnes),2126,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2018-19,0.985,MT (million tonnes),985,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2018-19,0.002,MT (million tonnes),2,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2018-19,10.897,MT (million tonnes),10897,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2018-19,28.852,MT (million tonnes),28852,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2018-19,14.861,MT (million tonnes),14861,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2019-20,8.373,MT (million tonnes),8373,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2019-20,2.059,MT (million tonnes),2059,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2019-20,0.899,MT (million tonnes),899,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2019-20,0.0,MT (million tonnes),0,'000 t,printed 0,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2019-20,14.834,MT (million tonnes),14834,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2019-20,30.459,MT (million tonnes),30459,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2019-20,16.098,MT (million tonnes),16098,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2020-21,6.118,MT (million tonnes),6118,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2020-21,1.957,MT (million tonnes),1957,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2020-21,1.076,MT (million tonnes),1076,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2020-21,0.098,MT (million tonnes),98,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2020-21,12.643,MT (million tonnes),12643,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2020-21,34.276,MT (million tonnes),34276,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2020-21,13.675,MT (million tonnes),13675,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2021-22,7.022,MT (million tonnes),7022,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2021-22,1.182,MT (million tonnes),1182,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2021-22,1.492,MT (million tonnes),1492,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2021-22,0.613,MT (million tonnes),613,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2021-22,14.913,MT (million tonnes),14913,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2021-22,31.499,MT (million tonnes),31499,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2021-22,12.309,MT (million tonnes),12309,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2022-23,6.474,MT (million tonnes),6474,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2022-23,1.434,MT (million tonnes),1434,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2022-23,1.405,MT (million tonnes),1405,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2022-23,0.793,MT (million tonnes),793,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2022-23,14.924,MT (million tonnes),14924,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2022-23,34.519,MT (million tonnes),34519,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2022-23,14.201,MT (million tonnes),14201,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2023-24,6.657,MT (million tonnes),6657,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2023-24,1.74,MT (million tonnes),1740,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2023-24,1.782,MT (million tonnes),1782,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2023-24,0.327,MT (million tonnes),327,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2023-24,16.071,MT (million tonnes),16071,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2023-24,37.889,MT (million tonnes),37889,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2023-24,16.624,MT (million tonnes),16624,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Coal,OPS_COMM_COAL,FY2024-25,6.116,MT (million tonnes),6116,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser,OPS_COMM_FERTILISER,FY2024-25,1.282,MT (million tonnes),1282,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Fertiliser raw material,OPS_COMM_FERTILISER_RAW_MATERIAL,FY2024-25,1.654,MT (million tonnes),1654,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Foodgrains,OPS_COMM_FOODGRAINS,FY2024-25,1.153,MT (million tonnes),1153,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Iron ore,OPS_COMM_IRON_ORE,FY2024-25,11.87,MT (million tonnes),11870,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,Others (incl. containers),OPS_COMM_OTHERS,FY2024-25,37.393,MT (million tonnes),37393,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0
+VPA,POL (crude & products),OPS_COMM_POL,FY2024-25,23.155,MT (million tonnes),23155,'000 t,nonzero,use,reported (unit converted),3.2.3,2024-25,186.0

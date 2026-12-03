@@ -1,0 +1,25 @@
+entity,POL (crude & products),Coal,Iron ore,Fertiliser,Fertiliser raw material,Foodgrains,Others (incl. containers),window,total_Δ,main_driver,main_driver_Δ,table
+DPA,13.187,14.214,0.59,-1.792,-0.175,3.105,39.148,FY2010-11→FY2024-25,68.277,Others (incl. containers),39.148,longest complete window
+MbPA,2.673,5.761,6.489,0.254,0.037,0.033,-9.524,FY2017-18→FY2024-25,5.723,Iron ore,6.489,longest complete window
+JNPA,-2.552,0.0,0.0,0.0,-0.87,0.0,31.22,FY2010-11→FY2024-25,27.798,Others (incl. containers),31.22,longest complete window
+MoPA,-0.366,2.826,-36.685,0.007,0.0,0.0,2.284,FY2010-11→FY2024-25,-31.934,Coal,2.826,longest complete window
+NMPA,4.126,4.251,-1.658,-0.238,0.054,-0.116,8.045,FY2010-11→FY2024-25,14.464,Others (incl. containers),8.045,longest complete window
+CoPA,4.53,-0.044,0.0,-0.035,0.035,0.0,4.117,FY2017-18→FY2024-25,8.603,POL (crude & products),4.53,longest complete window
+VOCPA,-0.666,4.589,-0.064,-0.584,0.131,0.334,12.258,FY2010-11→FY2024-25,15.998,Others (incl. containers),12.258,longest complete window
+ChPA,-0.051,-2.023,-2.114,-0.434,-0.115,-0.086,-1.675,FY2010-11→FY2024-25,-6.498,POL (crude & products),-0.051,longest complete window
+KPL,2.173,16.17,-0.401,0.0,0.0,0.0,19.456,FY2010-11→FY2024-25,37.398,Others (incl. containers),19.456,longest complete window
+VPA,3.913,-5.348,-7.477,-1.986,0.843,0.95,23.687,FY2010-11→FY2024-25,14.582,Others (incl. containers),23.687,longest complete window
+PPA,24.057,37.622,9.276,2.006,1.822,0.0,19.588,FY2010-11→FY2024-25,94.371,Coal,37.622,longest complete window
+SMP,-6.842,0.941,-6.321,0.438,0.259,0.319,27.612,FY2010-11→FY2024-25,16.406,Others (incl. containers),27.612,longest complete window
+DPA,1.161,3.919,0.036,0.453,0.266,3.181,31.042,FY2017-18→FY2024-25,40.058,Others (incl. containers),31.042,common FY2017-18 window
+MbPA,2.673,5.761,6.489,0.254,0.037,0.033,-9.524,FY2017-18→FY2024-25,5.723,Iron ore,6.489,common FY2017-18 window
+JNPA,-1.522,0.0,0.0,0.0,0.0,0.0,27.633,FY2017-18→FY2024-25,26.111,Others (incl. containers),27.633,common FY2017-18 window
+MoPA,-0.056,-1.121,-6.319,0.057,0.0,0.0,-1.332,FY2017-18→FY2024-25,-8.771,Fertiliser,0.057,common FY2017-18 window
+NMPA,3.168,0.41,-2.817,-0.017,-0.072,-0.051,3.334,FY2017-18→FY2024-25,3.955,Others (incl. containers),3.334,common FY2017-18 window
+CoPA,4.53,-0.044,0.0,-0.035,0.035,0.0,4.117,FY2017-18→FY2024-25,8.603,POL (crude & products),4.53,common FY2017-18 window
+VOCPA,-0.391,0.143,0.0,0.262,-0.215,-0.747,6.09,FY2017-18→FY2024-25,5.142,Others (incl. containers),6.09,common FY2017-18 window
+ChPA,0.443,0.0,0.0,-0.028,0.02,-0.274,2.92,FY2017-18→FY2024-25,3.081,Others (incl. containers),2.92,common FY2017-18 window
+KPL,-0.339,2.366,0.0,0.0,0.0,0.0,15.934,FY2017-18→FY2024-25,17.961,Others (incl. containers),15.934,common FY2017-18 window
+VPA,10.098,-2.596,0.998,-0.671,0.734,1.077,9.446,FY2017-18→FY2024-25,19.086,POL (crude & products),10.098,common FY2017-18 window
+PPA,3.126,15.054,10.882,2.142,1.599,0.0,15.578,FY2017-18→FY2024-25,48.381,Others (incl. containers),15.578,common FY2017-18 window
+SMP,-1.79,-0.458,-1.118,0.092,0.117,0.094,9.123,FY2017-18→FY2024-25,6.06,Others (incl. containers),9.123,common FY2017-18 window

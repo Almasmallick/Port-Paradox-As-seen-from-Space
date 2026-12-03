@@ -1,0 +1,123 @@
+check,entity,fy,reported,calculated,difference,note
+reported vs calculated operating ratio (> 1 pp),ALL,FY2010-11,65.75,64.72394824227514,1.0260517577248578,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ALL,FY2014-15,65.59,64.32897629141152,1.261023708588482,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ALL,FY2015-16,60.73,63.73595322033116,-3.0059532203311647,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ALL,FY2016-17,59.46,56.87825912300194,2.5817408769980617,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ALL,FY2017-18,54.04,55.24779228229493,-1.2077922822949319,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ALL,FY2021-22,52.87,51.43817599969613,1.4318240003038696,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),ChPA,FY2015-16,74.1,103.74990772864842,-29.64990772864843,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),DPA,FY2015-16,63.29,68.4130006493721,-5.123000649372095,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),HDC,FY2010-11,59.93,64.25480537042404,-4.324805370424038,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),HDC,FY2012-13,97.57,90.23491824844955,7.335081751550447,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),JNPA,FY2014-15,45.82,44.52747864834757,1.2925213516524323,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),KDS,FY2015-16,77.47,86.27128542447902,-8.801285424479019,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),KDS,FY2017-18,48.82,71.30750018186669,-22.487500181866686,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),KDS,FY2018-19,70.52,66.29586937788869,4.2241306221113035,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),KDS,FY2022-23,86.69,92.66483045821748,-5.9748304582174825,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),NMPA,FY2012-13,58.93,60.68973761281453,-1.7597376128145328,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),NMPA,FY2014-15,64.22,63.1890463852055,1.0309536147944982,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),VOCPA,FY2011-12,46.48,63.27883771573439,-16.798837715734393,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),VOCPA,FY2015-16,43.47,59.80426424327158,-16.334264243271583,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),VPA,FY2013-14,74.87,72.11982717714342,2.750172822856584,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),VPA,FY2014-15,71.35,60.97919367784157,10.370806322158423,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+reported vs calculated operating ratio (> 1 pp),VPA,FY2017-18,52.11,50.920747125896554,1.1892528741034454,"not explained by total expenditure / total revenue either; reported kept, calculated used for analysis"
+operating surplus vs income − expenditure (> Rs 1 cr),CoPA,FY2010-11,-0.87,1.589999999999975,-2.459999999999975,reported surplus kept
+operating surplus vs income − expenditure (> Rs 1 cr),CoPA,FY2011-12,-88.0,24.960000000000036,-112.96000000000004,reported surplus kept
+operating surplus vs income − expenditure (> Rs 1 cr),JNPA,FY2018-19,763.71,1225.28,-461.56999999999994,reported surplus kept
+operating surplus vs income − expenditure (> Rs 1 cr),SUM12,FY2010-11,2670.35,2672.8099999999995,-2.4599999999995816,reported surplus kept
+operating surplus vs income − expenditure (> Rs 1 cr),SUM12,FY2011-12,2505.4399999999996,2618.3999999999996,-112.96000000000004,reported surplus kept
+operating surplus vs income − expenditure (> Rs 1 cr),SUM12,FY2018-19,5955.860000000001,6417.439999999999,-461.5799999999981,reported surplus kept
+printed ALL vs SUM12: operating_income,ALL,FY2010-11,7576.84,7576.84,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2011-12,7950.36,7950.359999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_income,ALL,FY2012-13,7897.48,7897.48,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2013-14,9121.81,9121.81,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2014-15,10190.4,10190.4,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2015-16,10404.52,10404.52,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2016-17,11799.57,11799.57,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2017-18,13108.56,13108.56,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2018-19,13891.03,13891.029999999999,-1.8189894035458565e-12,match
+printed ALL vs SUM12: operating_income,ALL,FY2019-20,14265.2,14265.2,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2020-21,14498.81,14498.81,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2021-22,15796.05,15796.050000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: operating_income,ALL,FY2022-23,18399.69,18399.69,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2023-24,20388.25,20388.25,0.0,match
+printed ALL vs SUM12: operating_income,ALL,FY2024-25,21243.33,21243.329999999998,-3.637978807091713e-12,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2010-11,4904.03,4904.030000000001,9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2011-12,5331.96,5331.959999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2012-13,5833.88,5833.879999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2013-14,6344.42,6344.419999999998,-1.8189894035458565e-12,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2014-15,6555.38,6555.379999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2015-16,6631.42,6631.42,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2016-17,6711.39,6711.39,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2017-18,7242.19,7242.1900000000005,9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2018-19,7473.59,7473.59,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2019-20,7619.93,7619.93,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2020-21,7720.57,7720.57,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2021-22,8125.2,8125.200000000001,9.094947017729282e-13,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2022-23,8870.43,8870.43,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2023-24,8738.08,8738.08,0.0,match
+printed ALL vs SUM12: operating_expenditure,ALL,FY2024-25,9009.2,9009.2,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2010-11,2672.81,2670.35,-2.4600000000000364,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2011-12,2618.4,2505.4399999999996,-112.96000000000049,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: operating_surplus,ALL,FY2012-13,2063.6,2063.6,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2013-14,2777.39,2777.3900000000003,4.547473508864641e-13,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2014-15,3635.02,3635.0200000000004,4.547473508864641e-13,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2015-16,3773.1,3773.1,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2016-17,5088.18,5088.179999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2017-18,5866.37,5866.37,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2018-19,6417.43,5955.860000000001,-461.5699999999997,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: operating_surplus,ALL,FY2019-20,6645.27,6645.27,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2020-21,6778.24,6778.24,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2021-22,7670.85,7670.849999999999,-9.094947017729282e-13,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2022-23,9529.26,9529.26,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2023-24,11650.17,11650.17,0.0,match
+printed ALL vs SUM12: operating_surplus,ALL,FY2024-25,12234.13,12234.130000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2010-11,2177.12,2186.24,9.11999999999989,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2011-12,1974.0,1965.9799999999996,-8.020000000000437,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2012-13,1941.75,1428.9999999999998,-512.7500000000002,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2013-14,1960.49,1579.0799999999997,-381.4100000000003,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2014-15,2526.99,2247.2099999999996,-279.7800000000002,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2015-16,2376.07,1907.24,-468.83000000000015,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2016-17,3174.68,2851.1,-323.5799999999999,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2017-18,3457.27,3044.9099999999994,-412.3600000000006,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2018-19,2934.54,2333.5700000000006,-600.9699999999993,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2019-20,4319.91,4511.3099999999995,191.39999999999964,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2020-21,4028.08,4124.13,96.05000000000018,MISMATCH: SUM12 used in analysis
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2021-22,4013.8,4013.8,0.0,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2022-23,7521.74,7521.74,0.0,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2023-24,9243.28,9243.28,0.0,match
+printed ALL vs SUM12: net_surplus_before_tax,ALL,FY2024-25,8732.69,8732.690000000002,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2010-11,8008.44,8008.440000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2011-12,9267.19,9267.189999999999,-1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2012-13,9956.0,9956.000000000002,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2013-14,10085.38,10085.380000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2014-15,10346.37,10346.369999999999,-1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2015-16,12681.13,12681.130000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2016-17,13551.96,13551.960000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2017-18,14924.23,14924.229999999998,-1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2018-19,15391.76,15391.760000000002,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_revenue,ALL,FY2019-20,16249.19,16249.19,0.0,match
+printed ALL vs SUM12: total_revenue,ALL,FY2020-21,16851.38,16851.38,0.0,match
+printed ALL vs SUM12: total_revenue,ALL,FY2021-22,17671.49,17671.49,0.0,match
+printed ALL vs SUM12: total_revenue,ALL,FY2022-23,20818.38,20818.38,0.0,match
+printed ALL vs SUM12: total_revenue,ALL,FY2023-24,23359.06,23359.06,0.0,match
+printed ALL vs SUM12: total_revenue,ALL,FY2024-25,24848.03,24848.04,0.010000000002037268,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2010-11,7043.12,7043.120000000001,9.094947017729282e-13,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2011-12,8329.93,8329.93,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2012-13,9444.63,9444.629999999997,-1.8189894035458565e-12,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2013-14,9856.55,9856.550000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2014-15,9346.23,9346.23,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2015-16,10662.85,10662.85,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2016-17,10638.61,10638.61,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2017-18,12235.02,12235.029999999999,0.00999999999839929,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2018-19,13037.53,13037.539999999999,0.00999999999839929,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2019-20,11837.73,11837.730000000001,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2020-21,12298.58,12298.580000000002,1.8189894035458565e-12,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2021-22,13721.75,13721.75,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2022-23,13668.5,13668.5,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2023-24,14480.59,14480.59,0.0,match
+printed ALL vs SUM12: total_expenditure,ALL,FY2024-25,16413.64,16413.640000000003,3.637978807091713e-12,match
+Kolkata double counting,SMP,,,,,no printed SMP finance row: True; SMP = KDS + HDC; SUM12 adds SMP once and never KDS/HDC
+denominator match,all,,,,,per-tonne = same entity-year operating income or opex / cargo_handled; SMP uses printed SMP cargo; SUM12 cargo = sum of the same 12 (= printed ALL within 0.05 MT)
+nominal vs real,all,,,,,"columns suffixed _nom / _real; real = nominal x D(FY2024-25)/D(t), WDI NY.GDP.DEFL.ZS (FY basis, base FY2022-23); ratios unit-free"
+operating vs 3.2.9 presentation,all,,,,,"3.2.9 heads sum to totals in 210/210 port-years; operating income/expenditure (3.2.10) differ from total less finance & misc in ~75 port-years, so composition is of total expenditure"

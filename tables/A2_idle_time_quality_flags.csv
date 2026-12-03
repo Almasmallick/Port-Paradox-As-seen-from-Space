@@ -1,0 +1,5 @@
+entity,fy,value_pct,printings,previous yr %,next yr %,port median % (other yrs),same-year TRT h,same-year OSBD t,assessment,treatment
+DPA,FY2016-17,0.0,2016-17 ed.: 0.0; 2017-18 ed.: 0.0,24.3,21.2,19.1,108.24,18235.0,"implausible zero: a whole year with no idle time at any working berth, between 24.3% and 21.2%; other indicators that year are normal",kept in data; excluded from idle statistics (missingness supported); sensitivity shown
+KPL,FY2019-20,0.0,2019-20 ed.: 0.0; 2020-21 ed.: 0.0,31.8,11.5,13.45,41.52,26851.0,"implausible zero: a whole year with no idle time at any working berth, between 31.8% and 11.5%; other indicators that year are normal",kept in data; excluded from idle statistics (missingness supported); sensitivity shown
+ALL,FY2012-13,21.0,2012-13 ed.: 21.1; 2013-14 ed.: 21.0,,,,,,revision between editions (later printing used in CLEAN v4),use
+KPL,FY2012-13,11.7,2012-13 ed.: 13.2; 2013-14 ed.: 11.7,,,,,,revision between editions (later printing used in CLEAN v4),use

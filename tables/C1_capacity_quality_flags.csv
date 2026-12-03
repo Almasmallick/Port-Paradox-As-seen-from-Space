@@ -1,0 +1,36 @@
+entity,fy,check,value,compare_to,difference,note
+DPA,FY2022-23,official vs calculated utilisation,51.5,51.11854329245633,0.3814567075436699,official table capacity 267.1 vs Table 1.6 269.1
+MbPA,FY2020-21,official vs calculated utilisation,67.5,63.476190476190474,4.0238095238095255,official table capacity 79.0 vs Table 1.6 84.0
+JNPA,FY2020-21,official vs calculated utilisation,46.67,45.844238523024686,0.8257614769753161,official table capacity 138.87 vs Table 1.6 141.37
+NMPA,FY2022-23,official vs calculated utilisation,38.01,36.029923451635355,1.980076548364643,official table capacity 108.96 vs Table 1.6 114.96
+CoPA,FY2022-23,official vs calculated utilisation,44.85,44.13016270337922,0.7198372966207813,official table capacity 78.6 vs Table 1.6 79.9
+ChPA,FY2022-23,official vs calculated utilisation,36.26,35.99264705882353,0.267352941176469,official table capacity 135.0 vs Table 1.6 136.0
+VPA,FY2022-23,official vs calculated utilisation,54.96,51.3293429844098,3.6306570155902023,official table capacity 134.18 vs Table 1.6 143.68
+PPA,FY2020-21,official vs calculated utilisation,46.0,44.22779922779923,1.7722007722007689,official table capacity 249.0 vs Table 1.6 259.0
+SUM12,FY2020-21,official vs calculated utilisation,43.83,43.1036581849405,0.7263418150594987,official table capacity 1534.91 vs Table 1.6 1560.6100000000001
+SUM12,FY2022-23,official vs calculated utilisation,49.09,48.4923240529495,0.5976759470505044,official table capacity 1597.59 vs Table 1.6 1617.39
+DPA,FY2024-25,capacity step,295.77,269.32,26.44999999999999,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+MbPA,FY2020-21,capacity step,84.0,79.0,5.0,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+NMPA,FY2022-23,capacity step,114.96,108.96,6.0,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+PPA,FY2021-22,capacity step,289.75,259.0,30.75,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+SMP,FY2020-21,capacity step,90.77,82.57,8.200000000000003,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+VOCPA,FY2024-25,capacity step,123.46,111.46,12.0,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+VPA,FY2022-23,capacity step,143.68,134.18,9.5,"capacity step > 5% in one year: stated capacity, not verified as new physical infrastructure"
+MoPA,FY2020-21,low utilisation (< 35%),34.68454258675079,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+MoPA,FY2021-22,low utilisation (< 35%),29.11671924290221,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+MoPA,FY2022-23,low utilisation (< 35%),27.33438485804416,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+MoPA,FY2023-24,low utilisation (< 35%),32.53943217665615,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+MoPA,FY2024-25,low utilisation (< 35%),28.59621451104101,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+NMPA,FY2020-21,low utilisation (< 35%),34.8515229638117,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+VOCPA,FY2020-21,low utilisation (< 35%),28.52144267001615,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+VOCPA,FY2021-22,low utilisation (< 35%),30.611878700879238,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+VOCPA,FY2022-23,low utilisation (< 35%),34.12883545666607,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+VOCPA,FY2024-25,low utilisation (< 35%),33.79232139964361,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+ChPA,FY2020-21,low utilisation (< 35%),32.25925925925926,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+KPL,FY2020-21,low utilisation (< 35%),28.45054945054945,,,investigated: see C1 growth table (cargo trend vs stated capacity)
+all,,missingness,0.0,,,no blank capacity cells; nothing treated as zero
+all,,utilisation > 100%,0.0,,,none
+all,,CLEAN v4 vs RAW v4 Table 1.6,0.0,,,identical in all 60 overlapping cells
+SUM12,,sum of 12 vs printed Table 1.6 total,0.0,,,equal (< 0.02 MT) FY2019-20..FY2024-25
+SMP,,Kolkata scope,,,,"capacity printed for SMP incl. Haldia; cargo = printed SMP; no dock-level capacity, so KDS/HDC never added"
+all,,definition,,,,BPS does not state rated/installed/design basis or PPP treatment; capacity is end-of-year

@@ -1,0 +1,9 @@
+variable,definition,unit,source,period,type
+capacity_mt,Cargo-handling capacity available at end of FY (BPS Table 1.6),MT/yr,CLEAN v4 03_CAPACITY,FY2020-21..FY2024-25,reported
+capacity_open_mt,"Same series, end of FY2019-20 (opening capacity of FY2020-21)",MT/yr,RAW v4 CAP_SERIES (Table 1.6),FY2019-20,reported
+cargo_mt,"Cargo handled, overseas + coastal (BPS 3.2.2)",MT/yr,CLEAN v4 01_OPERATIONS,FY2010-11..FY2024-25,reported
+utilisation_pct,"cargo_mt / capacity_mt x 100 (end-of-year capacity, as BPS)",%,calculated,FY2020-21..FY2024-25,calculated
+utilisation_avgcap_pct,"cargo_mt / mean(opening, closing capacity) x 100",%,calculated (sensitivity),FY2020-21..FY2024-25,calculated
+utilisation_official_pct,BPS printed capacity utilisation (Table 9/10),%,RAW v4 CAP_T9_UTILISATION_PCT,FY2020-21..FY2024-25,reported
+headroom_mt,capacity_mt - cargo_mt,MT,calculated,FY2020-21..FY2024-25,calculated
+SUM12,sum of the 12 authorities (= printed Table 1.6 total),,calculated,,calculated

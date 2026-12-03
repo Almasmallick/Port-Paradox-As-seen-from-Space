@@ -1,0 +1,68 @@
+entity,fy,component,value_h,printed_as,issue,evidence,assessment,treatment
+ALL,FY2017-18,total,31.92,1.33,two BPS tables disagree,PBDT table 31.92 h vs performance table 33.36 h,minor,use
+ChPA,FY2017-18,total,0.96,0.04,two BPS tables disagree,PBDT table 0.96 h vs performance table 20.64 h,major (> 3x),use PBDT table (dedicated source); excluded in sensitivity
+HDC,FY2021-22,total,2.71,2.71,two BPS tables disagree,PBDT table 2.71 h vs performance table 31.10 h,major (> 3x),use PBDT table (dedicated source); excluded in sensitivity
+KPL,FY2020-21,total,0.85,0.85,two BPS tables disagree,PBDT table 0.85 h vs performance table 1.93 h,minor,use
+PPA,FY2021-22,total,26.41,26.41,two BPS tables disagree,PBDT table 26.41 h vs performance table 2.44 h,major (> 3x),use PBDT table (dedicated source); excluded in sensitivity
+VOCPA,FY2022-23,total,1.27,1.27,two BPS tables disagree,PBDT table 1.27 h vs performance table 30.52 h,major (> 3x),use PBDT table (dedicated source); excluded in sensitivity
+ChPA,FY2015-16,port_ac,0.0,0.00,zero,total 10.56 h; performance table 10.56 h,plausible: the other account carries all 10.56 h,use
+ChPA,FY2016-17,port_ac,0.0,0.00,zero,total 9.12 h; performance table 9.12 h,plausible: the other account carries all 9.12 h,use
+ChPA,FY2017-18,port_ac,0.0,0.00,zero,total 0.96 h; performance table 20.64 h,plausible: the other account carries all 0.96 h,use
+ChPA,FY2018-19,port_ac,0.0,0.00,zero,total 3.60 h; performance table 3.60 h,plausible: the other account carries all 3.60 h,use
+ChPA,FY2019-20,total,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,genuine zero: performance table also ~0,use
+ChPA,FY2019-20,port_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2019-20,nonport_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2020-21,total,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,genuine zero: performance table also ~0,use
+ChPA,FY2020-21,port_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2020-21,nonport_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2021-22,total,0.0,0.00,zero,total 0.00 h; performance table 0.07 h,genuine zero: performance table also ~0,use
+ChPA,FY2021-22,port_ac,0.0,0.00,zero,total 0.00 h; performance table 0.07 h,zero because total is zero,use
+ChPA,FY2021-22,nonport_ac,0.0,0.00,zero,total 0.00 h; performance table 0.07 h,zero because total is zero,use
+ChPA,FY2022-23,total,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,genuine zero: performance table also ~0,use
+ChPA,FY2022-23,port_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2022-23,nonport_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+ChPA,FY2023-24,nonport_ac,0.0,0.00,zero,total 0.33 h; performance table 0.33 h,plausible: the other account carries all 0.33 h,use
+CoPA,FY2016-17,port_ac,0.0,0.00,zero,total 11.52 h; performance table 11.52 h,plausible: the other account carries all 11.52 h,use
+CoPA,FY2017-18,port_ac,0.0,0.00,zero,total 10.32 h; performance table 10.32 h,plausible: the other account carries all 10.32 h,use
+CoPA,FY2018-19,port_ac,0.0,0.00,zero,total 12.72 h; performance table 12.72 h,plausible: the other account carries all 12.72 h,use
+CoPA,FY2020-21,port_ac,0.0,0.00,zero,total 15.28 h; performance table 15.36 h,plausible: the other account carries all 15.28 h,use
+CoPA,FY2021-22,port_ac,0.0,0.00,zero,total 11.23 h; performance table 11.23 h,plausible: the other account carries all 11.23 h,use
+CoPA,FY2022-23,port_ac,0.0,0.00,zero,total 6.04 h; performance table 6.04 h,plausible: the other account carries all 6.04 h,use
+CoPA,FY2023-24,port_ac,0.0,0.00,zero,total 6.73 h; performance table 6.73 h,plausible: the other account carries all 6.73 h,use
+KDS,FY2012-13,port_ac,0.0,0.00,zero,total 14.64 h; performance table 14.64 h,plausible: the other account carries all 14.64 h,use
+KDS,FY2013-14,port_ac,0.0,0.00,zero,total 13.44 h; performance table 13.44 h,plausible: the other account carries all 13.44 h,use
+KDS,FY2017-18,port_ac,0.0,0.00,zero,total 14.88 h; performance table 14.88 h,plausible: the other account carries all 14.88 h,use
+KDS,FY2018-19,port_ac,0.0,0.00,zero,total 11.04 h; performance table 11.04 h,plausible: the other account carries all 11.04 h,use
+KPL,FY2010-11,port_ac,0.0,0.00,zero,total 15.60 h; performance table 15.60 h,plausible: the other account carries all 15.60 h,use
+KPL,FY2011-12,port_ac,0.0,0.00,zero,total 18.24 h; performance table 18.24 h,plausible: the other account carries all 18.24 h,use
+KPL,FY2012-13,port_ac,0.0,0.00,zero,total 31.92 h; performance table 31.92 h,plausible: the other account carries all 31.92 h,use
+KPL,FY2013-14,port_ac,0.0,0.00,zero,total 57.12 h; performance table 57.12 h,plausible: the other account carries all 57.12 h,use
+KPL,FY2014-15,port_ac,0.0,0.00,zero,total 60.24 h; performance table 60.24 h,plausible: the other account carries all 60.24 h,use
+KPL,FY2015-16,port_ac,0.0,0.00,zero,total 113.52 h; performance table 113.52 h,plausible: the other account carries all 113.52 h,use
+KPL,FY2016-17,port_ac,0.0,0.00,zero,total 23.04 h; performance table 23.04 h,plausible: the other account carries all 23.04 h,use
+KPL,FY2017-18,port_ac,0.0,0.00,zero,total 13.68 h; performance table 13.68 h,plausible: the other account carries all 13.68 h,use
+KPL,FY2018-19,port_ac,0.0,0.00,zero,total 4.32 h; performance table 4.32 h,plausible: the other account carries all 4.32 h,use
+KPL,FY2019-20,port_ac,0.0,0.00,zero,total 2.88 h; performance table 2.88 h,plausible: the other account carries all 2.88 h,use
+KPL,FY2020-21,port_ac,0.0,0.00,zero,total 0.85 h; performance table 1.93 h,plausible: the other account carries all 0.85 h,use
+KPL,FY2021-22,port_ac,0.0,0.00,zero,total 0.85 h; performance table 0.85 h,plausible: the other account carries all 0.85 h,use
+KPL,FY2022-23,port_ac,0.0,0.00,zero,total 1.06 h; performance table 1.06 h,plausible: the other account carries all 1.06 h,use
+KPL,FY2023-24,port_ac,0.0,0.00,zero,total 0.59 h; performance table 0.59 h,plausible: the other account carries all 0.59 h,use
+MbPA,FY2018-19,port_ac,0.0,0.00,zero,total 25.68 h; performance table 25.68 h,plausible: the other account carries all 25.68 h,use
+MbPA,FY2022-23,port_ac,0.0,0.00,zero,total 0.50 h; performance table 0.50 h,plausible: the other account carries all 0.50 h,use
+MbPA,FY2023-24,total,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,genuine zero: performance table also ~0,use
+MbPA,FY2023-24,port_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+MbPA,FY2023-24,nonport_ac,0.0,0.00,zero,total 0.00 h; performance table 0.00 h,zero because total is zero,use
+PPA,FY2017-18,nonport_ac,0.0,0.00,zero,total 20.88 h; performance table 20.88 h,plausible: the other account carries all 20.88 h,use
+PPA,FY2018-19,nonport_ac,0.0,0.00,zero,total 7.20 h; performance table 7.20 h,plausible: the other account carries all 7.20 h,use
+PPA,FY2019-20,nonport_ac,0.0,0.00,zero,total 15.36 h; performance table 15.36 h,plausible: the other account carries all 15.36 h,use
+PPA,FY2020-21,nonport_ac,0.0,0.00,zero,total 6.20 h; performance table 6.24 h,plausible: the other account carries all 6.20 h,use
+PPA,FY2022-23,nonport_ac,0.0,0.00,zero,total 1.68 h; performance table 1.68 h,plausible: the other account carries all 1.68 h,use
+PPA,FY2023-24,nonport_ac,0.0,0.00,zero,total 1.22 h; performance table 1.22 h,plausible: the other account carries all 1.22 h,use
+VPA,FY2017-18,nonport_ac,0.0,0.00,zero,total 56.88 h; performance table 56.88 h,plausible: the other account carries all 56.88 h,use
+VPA,FY2018-19,nonport_ac,0.0,0.00,zero,total 30.96 h; performance table 30.96 h,plausible: the other account carries all 30.96 h,use
+VPA,FY2019-20,nonport_ac,0.0,0.00,zero,total 1.20 h; performance table 1.20 h,plausible: the other account carries all 1.20 h,use
+VPA,FY2020-21,nonport_ac,0.0,0.00,zero,total 1.15 h; performance table 1.20 h,plausible: the other account carries all 1.15 h,use
+VPA,FY2021-22,nonport_ac,0.0,0.00,zero,total 0.90 h; performance table 0.90 h,plausible: the other account carries all 0.90 h,use
+VPA,FY2022-23,nonport_ac,0.0,0.00,zero,total 1.78 h; performance table 1.78 h,plausible: the other account carries all 1.78 h,use
+VPA,FY2023-24,nonport_ac,0.0,0.00,zero,total 0.63 h; performance table 0.63 h,plausible: the other account carries all 0.63 h,use
+VPA,FY2024-25,nonport_ac,0.0,0.00,zero,total 0.92 h; performance table 0.92 h,plausible: the other account carries all 0.92 h,use

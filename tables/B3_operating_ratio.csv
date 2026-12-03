@@ -1,0 +1,241 @@
+fy,entity,operating_income_nom,operating_expenditure_nom,operating_ratio_calculated,operating_surplus_reported_nom,operating_ratio_reported,ratio diff pp (reported − calculated),surplus identity gap Rs cr,operating_surplus_margin_pct,material ratio discrepancy (> 1 pp),value_type
+FY2010-11,ALL,7576.84,4904.03,64.7239,2672.81,65.75,1.0261,-0.0,35.2761,True,reported + calculated
+FY2011-12,ALL,7950.36,5331.96,67.0656,2618.4,66.4,-0.6656,0.0,32.9344,False,reported + calculated
+FY2012-13,ALL,7897.48,5833.88,73.8701,2063.6,74.36,0.4899,0.0,26.1299,False,reported + calculated
+FY2013-14,ALL,9121.81,6344.42,69.5522,2777.39,69.79,0.2378,0.0,30.4478,False,reported + calculated
+FY2014-15,ALL,10190.4,6555.38,64.329,3635.02,65.59,1.261,0.0,35.671,True,reported + calculated
+FY2015-16,ALL,10404.52,6631.42,63.736,3773.1,60.73,-3.006,-0.0,36.264,True,reported + calculated
+FY2016-17,ALL,11799.57,6711.39,56.8783,5088.18,59.46,2.5817,0.0,43.1217,True,reported + calculated
+FY2017-18,ALL,13108.56,7242.19,55.2478,5866.37,54.04,-1.2078,0.0,44.7522,True,reported + calculated
+FY2018-19,ALL,13891.03,7473.59,53.8016,6417.43,53.75,-0.0516,-0.01,46.1984,False,reported + calculated
+FY2019-20,ALL,14265.2,7619.93,53.4162,6645.27,53.34,-0.0762,0.0,46.5838,False,reported + calculated
+FY2020-21,ALL,14498.81,7720.57,53.2497,6778.24,53.25,0.0003,0.0,46.7503,False,reported + calculated
+FY2021-22,ALL,15796.05,8125.2,51.4382,7670.85,52.87,1.4318,0.0,48.5618,True,reported + calculated
+FY2022-23,ALL,18399.69,8870.43,48.2097,9529.26,47.98,-0.2297,0.0,51.7903,False,reported + calculated
+FY2023-24,ALL,20388.25,8738.08,42.8584,11650.17,42.87,0.0116,0.0,57.1416,False,reported + calculated
+FY2024-25,ALL,21243.33,9009.2,42.4095,12234.13,42.41,0.0005,-0.0,57.5905,False,reported + calculated
+FY2010-11,ChPA,683.91,579.73,84.767,104.18,84.77,0.003,0.0,15.233,False,reported + calculated
+FY2011-12,ChPA,627.11,564.8,90.0639,62.31,90.06,-0.0039,-0.0,9.9361,False,reported + calculated
+FY2012-13,ChPA,630.84,586.75,93.0109,44.09,93.01,-0.0009,-0.0,6.9891,False,reported + calculated
+FY2013-14,ChPA,600.33,594.17,98.9739,6.16,98.97,-0.0039,-0.0,1.0261,False,reported + calculated
+FY2014-15,ChPA,698.75,564.81,80.8315,133.94,80.83,-0.0015,-0.0,19.1685,False,reported + calculated
+FY2015-16,ChPA,541.88,562.2,103.7499,-20.32,74.1,-29.6499,0.0,-3.7499,True,reported + calculated
+FY2016-17,ChPA,775.43,558.23,71.9897,217.2,71.99,0.0003,0.0,28.0103,False,reported + calculated
+FY2017-18,ChPA,764.37,534.45,69.9203,229.92,69.92,-0.0003,0.0,30.0797,False,reported + calculated
+FY2018-19,ChPA,809.08,563.33,69.626,245.75,69.63,0.004,0.0,30.374,False,reported + calculated
+FY2019-20,ChPA,787.55,578.21,73.4188,209.34,73.42,0.0012,0.0,26.5812,False,reported + calculated
+FY2020-21,ChPA,794.33,557.33,70.1635,237.0,70.16,-0.0035,0.0,29.8365,False,reported + calculated
+FY2021-22,ChPA,833.76,571.72,68.5713,262.04,68.57,-0.0013,0.0,31.4287,False,reported + calculated
+FY2022-23,ChPA,968.77,642.59,66.3305,326.18,66.33,-0.0005,0.0,33.6695,False,reported + calculated
+FY2023-24,ChPA,1051.67,659.38,62.6984,392.29,62.7,0.0016,-0.0,37.3016,False,reported + calculated
+FY2024-25,ChPA,1094.34,674.34,61.6207,420.0,61.62,-0.0007,0.0,38.3793,False,reported + calculated
+FY2010-11,CoPA,276.08,274.49,99.4241,-0.87,99.42,-0.0041,-2.46,-0.3151,False,reported + calculated
+FY2011-12,CoPA,307.1,282.14,91.8724,-88.0,91.87,-0.0024,-112.96,-28.6552,False,reported + calculated
+FY2012-13,CoPA,311.61,367.39,117.9006,-55.78,117.9,-0.0006,-0.0,-17.9006,False,reported + calculated
+FY2013-14,CoPA,362.54,382.78,105.5828,-20.24,105.58,-0.0028,-0.0,-5.5828,False,reported + calculated
+FY2014-15,CoPA,385.82,366.27,94.9329,19.55,94.93,-0.0029,-0.0,5.0671,False,reported + calculated
+FY2015-16,CoPA,437.25,366.36,83.7873,70.89,83.79,0.0027,0.0,16.2127,False,reported + calculated
+FY2016-17,CoPA,496.23,368.51,74.2619,127.72,74.26,-0.0019,-0.0,25.7381,False,reported + calculated
+FY2017-18,CoPA,526.79,367.22,69.709,159.57,69.71,0.001,0.0,30.291,False,reported + calculated
+FY2018-19,CoPA,585.51,374.67,63.9904,210.84,63.93,-0.0604,0.0,36.0096,False,reported + calculated
+FY2019-20,CoPA,649.03,355.67,54.8002,293.36,54.83,0.0298,0.0,45.1998,False,reported + calculated
+FY2020-21,CoPA,683.32,343.43,50.259,339.89,50.26,0.001,-0.0,49.741,False,reported + calculated
+FY2021-22,CoPA,715.8,367.3,51.3132,348.5,51.31,-0.0032,0.0,48.6868,False,reported + calculated
+FY2022-23,CoPA,763.57,425.44,55.7172,338.13,55.72,0.0028,-0.0,44.2828,False,reported + calculated
+FY2023-24,CoPA,916.63,415.82,45.364,500.81,45.36,-0.004,0.0,54.636,False,reported + calculated
+FY2024-25,CoPA,946.88,422.12,44.5801,524.76,44.58,-0.0001,0.0,55.4199,False,reported + calculated
+FY2010-11,DPA,491.91,382.16,77.689,109.75,77.69,0.001,0.0,22.311,False,reported + calculated
+FY2011-12,DPA,623.71,505.98,81.1242,117.73,81.12,-0.0042,-0.0,18.8758,False,reported + calculated
+FY2012-13,DPA,780.41,514.97,65.9871,265.44,65.99,0.0029,0.0,34.0129,False,reported + calculated
+FY2013-14,DPA,744.12,600.22,80.6617,143.9,80.66,-0.0017,0.0,19.3383,False,reported + calculated
+FY2014-15,DPA,884.69,620.59,70.1477,264.1,70.15,0.0023,0.0,29.8523,False,reported + calculated
+FY2015-16,DPA,908.57,621.58,68.413,286.99,63.29,-5.123,0.0,31.587,True,reported + calculated
+FY2016-17,DPA,1383.15,658.79,47.6297,724.36,47.63,0.0003,-0.0,52.3703,False,reported + calculated
+FY2017-18,DPA,1475.35,677.99,45.9545,797.36,45.95,-0.0045,0.0,54.0455,False,reported + calculated
+FY2018-19,DPA,1657.47,705.4,42.5588,952.06,42.02,-0.5388,-0.01,57.4406,False,reported + calculated
+FY2019-20,DPA,1728.16,714.04,41.3179,1014.12,41.32,0.0021,-0.0,58.6821,False,reported + calculated
+FY2020-21,DPA,1717.95,776.49,45.1986,941.46,45.2,0.0014,0.0,54.8014,False,reported + calculated
+FY2021-22,DPA,1971.93,816.27,41.3945,1155.66,41.39,-0.0045,0.0,58.6055,False,reported + calculated
+FY2022-23,DPA,2611.48,949.02,36.3403,1662.46,36.34,-0.0003,0.0,63.6597,False,reported + calculated
+FY2023-24,DPA,2493.14,989.27,39.6797,1503.87,39.68,0.0003,0.0,60.3203,False,reported + calculated
+FY2024-25,DPA,2820.02,1007.38,35.7224,1812.64,35.72,-0.0024,0.0,64.2776,False,reported + calculated
+FY2010-11,HDC,1035.3,665.23,64.2548,370.07,59.93,-4.3248,0.0,35.7452,True,reported + calculated
+FY2011-12,HDC,982.59,688.28,70.0475,294.31,70.06,0.0125,-0.0,29.9525,False,reported + calculated
+FY2012-13,HDC,798.15,720.21,90.2349,77.94,97.57,7.3351,0.0,9.7651,True,reported + calculated
+FY2013-14,HDC,1043.25,782.83,75.0376,260.42,75.04,0.0024,0.0,24.9624,False,reported + calculated
+FY2014-15,HDC,1176.62,854.76,72.6454,321.86,72.65,0.0046,0.0,27.3546,False,reported + calculated
+FY2015-16,HDC,1088.61,799.97,73.4855,288.64,73.49,0.0045,0.0,26.5145,False,reported + calculated
+FY2016-17,HDC,1217.37,819.44,67.3123,397.93,67.31,-0.0023,0.0,32.6877,False,reported + calculated
+FY2017-18,HDC,1498.95,944.19,62.9901,554.76,62.99,-0.0001,0.0,37.0099,False,reported + calculated
+FY2018-19,HDC,1616.08,1014.8,62.7939,601.28,62.79,-0.0039,0.0,37.2061,False,reported + calculated
+FY2019-20,HDC,1622.71,976.48,60.1759,646.23,60.18,0.0041,0.0,39.8241,False,reported + calculated
+FY2020-21,HDC,1807.4,985.36,54.5181,822.04,54.52,0.0019,-0.0,45.4819,False,reported + calculated
+FY2021-22,HDC,1691.46,993.95,58.7628,697.51,58.76,-0.0028,0.0,41.2372,False,reported + calculated
+FY2022-23,HDC,1898.56,1188.73,62.6122,709.83,62.61,-0.0022,0.0,37.3878,False,reported + calculated
+FY2023-24,HDC,2117.56,1201.6,56.7446,915.96,56.74,-0.0046,0.0,43.2554,False,reported + calculated
+FY2024-25,HDC,1794.81,1160.72,64.6709,634.09,64.67,-0.0009,0.0,35.3291,False,reported + calculated
+FY2010-11,JNPA,1122.63,444.45,39.5901,678.18,39.59,-0.0001,-0.0,60.4099,False,reported + calculated
+FY2011-12,JNPA,1167.15,499.63,42.8077,667.52,42.81,0.0023,-0.0,57.1923,False,reported + calculated
+FY2012-13,JNPA,1085.11,598.34,55.141,486.77,55.44,0.299,0.0,44.859,False,reported + calculated
+FY2013-14,JNPA,1345.29,611.03,45.4199,734.26,45.42,0.0001,0.0,54.5801,False,reported + calculated
+FY2014-15,JNPA,1508.08,671.51,44.5275,836.57,45.82,1.2925,0.0,55.4725,True,reported + calculated
+FY2015-16,JNPA,1665.1,693.12,41.6263,971.98,41.63,0.0037,0.0,58.3737,False,reported + calculated
+FY2016-17,JNPA,1700.97,804.97,47.3242,896.0,47.32,-0.0042,0.0,52.6758,False,reported + calculated
+FY2017-18,JNPA,1890.88,751.24,39.7296,1139.64,39.73,0.0004,0.0,60.2704,False,reported + calculated
+FY2018-19,JNPA,1988.99,763.71,38.3969,763.71,38.4,0.0031,-461.57,38.3969,False,reported + calculated
+FY2019-20,JNPA,1899.61,869.13,45.7531,1030.48,45.75,-0.0031,0.0,54.2469,False,reported + calculated
+FY2020-21,JNPA,1921.19,1019.53,53.0676,901.66,53.07,0.0024,-0.0,46.9324,False,reported + calculated
+FY2021-22,JNPA,2186.61,1211.59,55.4095,975.02,55.41,0.0005,-0.0,44.5905,False,reported + calculated
+FY2022-23,JNPA,2546.23,1209.68,47.5087,1336.55,47.51,0.0013,0.0,52.4913,False,reported + calculated
+FY2023-24,JNPA,2722.28,958.33,35.2032,1763.95,35.2,-0.0032,-0.0,64.7968,False,reported + calculated
+FY2024-25,JNPA,3261.69,1122.97,34.4291,2138.72,34.43,0.0009,-0.0,65.5709,False,reported + calculated
+FY2010-11,KDS,459.85,402.48,87.5242,57.37,87.52,-0.0042,-0.0,12.4758,False,reported + calculated
+FY2011-12,KDS,566.06,421.25,74.4179,144.81,74.4,-0.0179,0.0,25.5821,False,reported + calculated
+FY2012-13,KDS,504.09,451.78,89.6229,52.31,89.62,-0.0029,0.0,10.3771,False,reported + calculated
+FY2013-14,KDS,531.65,515.02,96.872,16.63,96.87,-0.002,0.0,3.128,False,reported + calculated
+FY2014-15,KDS,596.97,534.14,89.4752,62.83,89.48,0.0048,-0.0,10.5248,False,reported + calculated
+FY2015-16,KDS,650.68,561.35,86.2713,89.33,77.47,-8.8013,0.0,13.7287,True,reported + calculated
+FY2016-17,KDS,595.33,326.06,54.7696,269.27,54.77,0.0004,-0.0,45.2304,False,reported + calculated
+FY2017-18,KDS,824.78,588.13,71.3075,236.65,48.82,-22.4875,0.0,28.6925,True,reported + calculated
+FY2018-19,KDS,893.57,592.4,66.2959,301.17,70.52,4.2241,-0.0,33.7041,True,reported + calculated
+FY2019-20,KDS,658.97,628.04,95.3063,30.93,95.31,0.0037,-0.0,4.6937,False,reported + calculated
+FY2020-21,KDS,618.66,617.7,99.8448,0.96,99.84,-0.0048,0.0,0.1552,False,reported + calculated
+FY2021-22,KDS,733.93,615.87,83.914,118.06,83.91,-0.004,0.0,16.086,False,reported + calculated
+FY2022-23,KDS,758.81,703.15,92.6648,55.66,86.69,-5.9748,0.0,7.3352,True,reported + calculated
+FY2023-24,KDS,839.85,663.45,78.9962,176.4,79.0,0.0038,0.0,21.0038,False,reported + calculated
+FY2024-25,KDS,678.31,704.38,103.8434,-26.07,103.84,-0.0034,0.0,-3.8434,False,reported + calculated
+FY2010-11,KPL,167.31,32.63,19.5027,134.68,19.5,-0.0027,0.0,80.4973,False,reported + calculated
+FY2011-12,KPL,248.65,44.23,17.7881,204.42,17.67,-0.1181,-0.0,82.2119,False,reported + calculated
+FY2012-13,KPL,325.71,44.96,13.8037,280.75,13.8,-0.0037,0.0,86.1963,False,reported + calculated
+FY2013-14,KPL,520.66,57.1,10.9668,463.56,10.97,0.0032,0.0,89.0332,False,reported + calculated
+FY2014-15,KPL,566.44,58.78,10.3771,507.66,10.38,0.0029,-0.0,89.6229,False,reported + calculated
+FY2015-16,KPL,594.98,97.36,16.3636,497.62,16.69,0.3264,0.0,83.6364,False,reported + calculated
+FY2016-17,KPL,592.48,123.13,20.7821,469.35,20.78,-0.0021,0.0,79.2179,False,reported + calculated
+FY2017-18,KPL,630.98,155.57,24.6553,475.41,24.64,-0.0153,0.0,75.3447,False,reported + calculated
+FY2018-19,KPL,707.98,181.77,25.6745,526.21,25.67,-0.0045,0.0,74.3255,False,reported + calculated
+FY2019-20,KPL,703.18,189.93,27.0102,513.25,27.0,-0.0102,0.0,72.9898,False,reported + calculated
+FY2020-21,KPL,581.09,226.57,38.9905,354.52,38.99,-0.0005,-0.0,61.0095,False,reported + calculated
+FY2021-22,KPL,832.62,249.91,30.0149,582.71,30.01,-0.0049,0.0,69.9851,False,reported + calculated
+FY2022-23,KPL,982.72,226.26,23.0239,756.46,23.02,-0.0039,0.0,76.9761,False,reported + calculated
+FY2023-24,KPL,1062.22,252.22,23.7446,810.0,23.74,-0.0046,0.0,76.2554,False,reported + calculated
+FY2024-25,KPL,1138.42,279.04,24.5112,859.38,24.51,-0.0012,-0.0,75.4888,False,reported + calculated
+FY2010-11,MbPA,955.0,775.0,81.1518,180.0,81.21,0.0582,0.0,18.8482,False,reported + calculated
+FY2011-12,MbPA,1023.05,821.47,80.2962,201.58,80.3,0.0038,0.0,19.7038,False,reported + calculated
+FY2012-13,MbPA,1154.44,945.09,81.8657,209.35,81.87,0.0043,-0.0,18.1343,False,reported + calculated
+FY2013-14,MbPA,1304.88,965.82,74.016,339.06,74.02,0.004,-0.0,25.984,False,reported + calculated
+FY2014-15,MbPA,1399.78,1068.1,76.3048,331.68,76.3,-0.0048,-0.0,23.6952,False,reported + calculated
+FY2015-16,MbPA,1477.92,1075.69,72.784,402.23,72.77,-0.014,0.0,27.216,False,reported + calculated
+FY2016-17,MbPA,1477.8,1111.67,75.2247,366.13,75.22,-0.0047,0.0,24.7753,False,reported + calculated
+FY2017-18,MbPA,1560.46,1225.92,78.5614,334.54,78.56,-0.0014,0.0,21.4386,False,reported + calculated
+FY2018-19,MbPA,1498.02,1221.26,81.5249,276.76,81.52,-0.0049,0.0,18.4751,False,reported + calculated
+FY2019-20,MbPA,1662.34,1205.7,72.5303,456.64,72.53,-0.0003,0.0,27.4697,False,reported + calculated
+FY2020-21,MbPA,1705.61,1122.09,65.7882,583.52,65.79,0.0018,0.0,34.2118,False,reported + calculated
+FY2021-22,MbPA,1896.66,1110.57,58.554,786.09,58.55,-0.004,-0.0,41.446,False,reported + calculated
+FY2022-23,MbPA,2121.16,1087.8,51.2833,1033.36,51.28,-0.0033,0.0,48.7167,False,reported + calculated
+FY2023-24,MbPA,2284.34,1035.52,45.3313,1248.82,45.33,-0.0013,-0.0,54.6687,False,reported + calculated
+FY2024-25,MbPA,2460.76,1101.27,44.7532,1359.49,44.75,-0.0032,-0.0,55.2468,False,reported + calculated
+FY2010-11,MoPA,371.86,241.72,65.003,130.14,65.0,-0.003,-0.0,34.997,False,reported + calculated
+FY2011-12,MoPA,359.2,258.89,72.0741,100.31,72.07,-0.0041,0.0,27.9259,False,reported + calculated
+FY2012-13,MoPA,221.87,259.76,117.0776,-37.89,117.08,0.0024,-0.0,-17.0776,False,reported + calculated
+FY2013-14,MoPA,211.47,241.08,114.002,-29.61,114.0,-0.002,0.0,-14.002,False,reported + calculated
+FY2014-15,MoPA,286.75,246.95,86.1203,39.8,86.12,-0.0003,-0.0,13.8797,False,reported + calculated
+FY2015-16,MoPA,342.85,239.23,69.7769,103.62,69.78,0.0031,-0.0,30.2231,False,reported + calculated
+FY2016-17,MoPA,443.6,267.99,60.4125,175.61,60.41,-0.0025,0.0,39.5875,False,reported + calculated
+FY2017-18,MoPA,425.69,273.83,64.3262,151.86,64.33,0.0038,0.0,35.6738,False,reported + calculated
+FY2018-19,MoPA,382.68,259.73,67.8713,122.95,67.87,-0.0013,0.0,32.1287,False,reported + calculated
+FY2019-20,MoPA,431.17,246.32,57.1283,184.85,57.13,0.0017,-0.0,42.8717,False,reported + calculated
+FY2020-21,MoPA,446.67,251.31,56.263,195.36,56.26,-0.003,0.0,43.737,False,reported + calculated
+FY2021-22,MoPA,433.39,258.83,59.7222,174.56,59.72,-0.0022,0.0,40.2778,False,reported + calculated
+FY2022-23,MoPA,467.83,283.65,60.631,184.18,60.63,-0.001,0.0,39.369,False,reported + calculated
+FY2023-24,MoPA,566.52,300.62,53.0643,265.9,53.06,-0.0043,0.0,46.9357,False,reported + calculated
+FY2024-25,MoPA,542.97,302.2,55.6569,240.77,55.66,0.0031,-0.0,44.3431,False,reported + calculated
+FY2010-11,NMPA,307.91,187.59,60.9236,120.32,60.92,-0.0036,-0.0,39.0764,False,reported + calculated
+FY2011-12,NMPA,372.26,196.58,52.8072,175.68,52.81,0.0028,0.0,47.1928,False,reported + calculated
+FY2012-13,NMPA,334.62,203.08,60.6897,131.54,58.93,-1.7597,0.0,39.3103,True,reported + calculated
+FY2013-14,NMPA,365.12,235.76,64.5706,129.36,64.57,-0.0006,0.0,35.4294,False,reported + calculated
+FY2014-15,NMPA,393.66,248.75,63.189,144.91,64.22,1.031,-0.0,36.811,True,reported + calculated
+FY2015-16,NMPA,364.71,247.91,67.9746,116.8,67.97,-0.0046,0.0,32.0254,False,reported + calculated
+FY2016-17,NMPA,454.51,282.85,62.2319,171.66,62.23,-0.0019,0.0,37.7681,False,reported + calculated
+FY2017-18,NMPA,504.76,291.2,57.6908,213.56,57.69,-0.0008,0.0,42.3092,False,reported + calculated
+FY2018-19,NMPA,600.5,278.14,46.3181,322.36,46.32,0.0019,0.0,53.6819,False,reported + calculated
+FY2019-20,NMPA,572.14,272.84,47.6876,299.3,48.0,0.3124,0.0,52.3124,False,reported + calculated
+FY2020-21,NMPA,595.64,261.59,43.9175,334.05,43.92,0.0025,0.0,56.0825,False,reported + calculated
+FY2021-22,NMPA,644.86,260.24,40.356,384.62,40.36,0.004,0.0,59.644,False,reported + calculated
+FY2022-23,NMPA,743.13,277.13,37.2923,466.0,37.29,-0.0023,0.0,62.7077,False,reported + calculated
+FY2023-24,NMPA,862.66,292.76,33.9369,569.9,33.94,0.0031,0.0,66.0631,False,reported + calculated
+FY2024-25,NMPA,921.36,310.36,33.685,611.0,33.68,-0.005,0.0,66.315,False,reported + calculated
+FY2010-11,PPA,705.38,391.15,55.4524,314.23,55.45,-0.0024,0.0,44.5476,False,reported + calculated
+FY2011-12,PPA,639.39,417.66,65.3216,221.73,65.32,-0.0016,0.0,34.6784,False,reported + calculated
+FY2012-13,PPA,683.73,441.11,64.5152,242.62,64.62,0.1048,0.0,35.4848,False,reported + calculated
+FY2013-14,PPA,914.6,549.65,60.0973,364.95,60.1,0.0027,-0.0,39.9027,False,reported + calculated
+FY2014-15,PPA,1016.15,597.75,58.825,418.4,59.68,0.855,0.0,41.175,False,reported + calculated
+FY2015-16,PPA,1023.9,575.42,56.1988,448.48,56.2,0.0012,0.0,43.8012,False,reported + calculated
+FY2016-17,PPA,1147.19,610.2,53.1908,536.99,53.19,-0.0008,0.0,46.8092,False,reported + calculated
+FY2017-18,PPA,1326.9,649.22,48.9276,677.68,48.93,0.0024,-0.0,51.0724,False,reported + calculated
+FY2018-19,PPA,1430.26,660.21,46.1601,770.05,46.16,-0.0001,0.0,53.8399,False,reported + calculated
+FY2019-20,PPA,1563.26,666.92,42.6621,896.34,42.66,-0.0021,0.0,57.3379,False,reported + calculated
+FY2020-21,PPA,1631.74,677.12,41.4968,954.62,41.5,0.0032,0.0,58.5032,False,reported + calculated
+FY2021-22,PPA,1732.32,682.41,39.3928,1049.91,39.39,-0.0028,0.0,60.6072,False,reported + calculated
+FY2022-23,PPA,2073.65,774.32,37.3409,1299.33,37.34,-0.0009,0.0,62.6591,False,reported + calculated
+FY2023-24,PPA,2411.86,858.71,35.6036,1553.15,35.6,-0.0036,0.0,64.3964,False,reported + calculated
+FY2024-25,PPA,2452.4,848.97,34.6179,1603.43,34.62,0.0021,0.0,65.3821,False,reported + calculated
+FY2010-11,SMP,1495.15,1067.71,71.4116,427.44,,,-0.0,28.5884,False,calculated aggregate; no reported ratio
+FY2011-12,SMP,1548.65,1109.53,71.645,439.12,,,-0.0,28.355,False,calculated aggregate; no reported ratio
+FY2012-13,SMP,1302.24,1171.99,89.998,130.25,,,0.0,10.002,False,calculated aggregate; no reported ratio
+FY2013-14,SMP,1574.9,1297.85,82.4084,277.05,,,-0.0,17.5916,False,calculated aggregate; no reported ratio
+FY2014-15,SMP,1773.59,1388.9,78.3101,384.69,,,0.0,21.6899,False,calculated aggregate; no reported ratio
+FY2015-16,SMP,1739.29,1361.32,78.2687,377.97,,,0.0,21.7313,False,calculated aggregate; no reported ratio
+FY2016-17,SMP,1812.7,1145.5,63.193,667.2,,,0.0,36.807,False,calculated aggregate; no reported ratio
+FY2017-18,SMP,2323.73,1532.32,65.9423,791.41,,,0.0,34.0577,False,calculated aggregate; no reported ratio
+FY2018-19,SMP,2509.65,1607.2,64.0408,902.45,,,-0.0,35.9592,False,calculated aggregate; no reported ratio
+FY2019-20,SMP,2281.68,1604.52,70.3219,677.16,,,-0.0,29.6781,False,calculated aggregate; no reported ratio
+FY2020-21,SMP,2426.06,1603.06,66.0767,823.0,,,0.0,33.9233,False,calculated aggregate; no reported ratio
+FY2021-22,SMP,2425.39,1609.82,66.3737,815.57,,,0.0,33.6263,False,calculated aggregate; no reported ratio
+FY2022-23,SMP,2657.37,1891.88,71.1937,765.49,,,0.0,28.8063,False,calculated aggregate; no reported ratio
+FY2023-24,SMP,2957.41,1865.05,63.0636,1092.36,,,0.0,36.9364,False,calculated aggregate; no reported ratio
+FY2024-25,SMP,2473.12,1865.1,75.4149,608.02,,,0.0,24.5851,False,calculated aggregate; no reported ratio
+FY2010-11,SUM12,7576.84,4904.03,64.7239,2670.35,,,-2.46,35.2436,False,calculated aggregate; no reported ratio
+FY2011-12,SUM12,7950.36,5331.96,67.0656,2505.44,,,-112.96,31.5135,False,calculated aggregate; no reported ratio
+FY2012-13,SUM12,7897.48,5833.88,73.8701,2063.6,,,-0.0,26.1299,False,calculated aggregate; no reported ratio
+FY2013-14,SUM12,9121.81,6344.42,69.5522,2777.39,,,-0.0,30.4478,False,calculated aggregate; no reported ratio
+FY2014-15,SUM12,10190.4,6555.38,64.329,3635.02,,,0.0,35.671,False,calculated aggregate; no reported ratio
+FY2015-16,SUM12,10404.52,6631.42,63.736,3773.1,,,-0.0,36.264,False,calculated aggregate; no reported ratio
+FY2016-17,SUM12,11799.57,6711.39,56.8783,5088.18,,,0.0,43.1217,False,calculated aggregate; no reported ratio
+FY2017-18,SUM12,13108.56,7242.19,55.2478,5866.37,,,0.0,44.7522,False,calculated aggregate; no reported ratio
+FY2018-19,SUM12,13891.03,7473.59,53.8016,5955.86,,,-461.58,42.8756,False,calculated aggregate; no reported ratio
+FY2019-20,SUM12,14265.2,7619.93,53.4162,6645.27,,,0.0,46.5838,False,calculated aggregate; no reported ratio
+FY2020-21,SUM12,14498.81,7720.57,53.2497,6778.24,,,0.0,46.7503,False,calculated aggregate; no reported ratio
+FY2021-22,SUM12,15796.05,8125.2,51.4382,7670.85,,,-0.0,48.5618,False,calculated aggregate; no reported ratio
+FY2022-23,SUM12,18399.69,8870.43,48.2097,9529.26,,,0.0,51.7903,False,calculated aggregate; no reported ratio
+FY2023-24,SUM12,20388.25,8738.08,42.8584,11650.17,,,0.0,57.1416,False,calculated aggregate; no reported ratio
+FY2024-25,SUM12,21243.33,9009.2,42.4095,12234.13,,,0.0,57.5905,False,calculated aggregate; no reported ratio
+FY2010-11,VOCPA,261.06,119.69,45.8477,141.37,45.85,0.0023,0.0,54.1523,False,reported + calculated
+FY2011-12,VOCPA,307.67,194.69,63.2788,112.98,46.48,-16.7988,-0.0,36.7212,True,reported + calculated
+FY2012-13,VOCPA,364.02,211.02,57.9693,153.0,57.97,0.0007,0.0,42.0307,False,reported + calculated
+FY2013-14,VOCPA,377.08,231.41,61.3689,145.67,61.37,0.0011,0.0,38.6311,False,reported + calculated
+FY2014-15,VOCPA,466.84,229.13,49.0811,237.71,49.08,-0.0011,0.0,50.9189,False,reported + calculated
+FY2015-16,VOCPA,400.54,239.54,59.8043,161.0,43.47,-16.3343,-0.0,40.1957,True,reported + calculated
+FY2016-17,VOCPA,597.93,247.91,41.4614,350.02,41.46,-0.0014,0.0,58.5386,False,reported + calculated
+FY2017-18,VOCPA,614.84,241.53,39.2834,373.31,38.94,-0.3434,-0.0,60.7166,False,reported + calculated
+FY2018-19,VOCPA,519.5,267.16,51.4264,252.34,51.84,0.4136,0.0,48.5736,False,reported + calculated
+FY2019-20,VOCPA,582.9,254.1,43.5924,328.8,43.59,-0.0024,0.0,56.4076,False,reported + calculated
+FY2020-21,VOCPA,549.52,227.9,41.4726,321.62,41.47,-0.0026,0.0,58.5274,False,reported + calculated
+FY2021-22,VOCPA,596.81,246.38,41.2828,350.43,41.28,-0.0028,0.0,58.7172,False,reported + calculated
+FY2022-23,VOCPA,736.92,304.63,41.3383,432.29,41.34,0.0017,0.0,58.6617,False,reported + calculated
+FY2023-24,VOCPA,984.77,289.98,29.4465,694.79,29.45,0.0035,0.0,70.5535,False,reported + calculated
+FY2024-25,VOCPA,1013.56,286.48,28.2647,727.08,28.26,-0.0047,0.0,71.7353,False,reported + calculated
+FY2010-11,VPA,738.64,407.71,55.1974,330.93,55.2,0.0026,0.0,44.8026,False,reported + calculated
+FY2011-12,VPA,726.42,436.36,60.0699,290.06,60.07,0.0001,0.0,39.9301,False,reported + calculated
+FY2012-13,VPA,702.88,489.42,69.6307,213.46,69.63,-0.0007,0.0,30.3693,False,reported + calculated
+FY2013-14,VPA,800.82,577.55,72.1198,223.27,74.87,2.7502,-0.0,27.8802,True,reported + calculated
+FY2014-15,VPA,809.85,493.84,60.9792,316.01,71.35,10.3708,-0.0,39.0208,True,reported + calculated
+FY2015-16,VPA,907.53,551.69,60.7903,355.84,60.79,-0.0003,0.0,39.2097,False,reported + calculated
+FY2016-17,VPA,917.58,531.64,57.9394,385.94,57.94,0.0006,-0.0,42.0606,False,reported + calculated
+FY2017-18,VPA,1063.81,541.7,50.9207,522.11,52.11,1.1893,0.0,49.0793,True,reported + calculated
+FY2018-19,VPA,1201.39,591.01,49.1939,610.38,49.19,-0.0039,-0.0,50.8061,False,reported + calculated
+FY2019-20,VPA,1404.18,662.55,47.1841,741.63,47.18,-0.0041,-0.0,52.8159,False,reported + calculated
+FY2020-21,VPA,1445.69,654.15,45.2483,791.54,45.25,0.0017,-0.0,54.7517,False,reported + calculated
+FY2021-22,VPA,1525.9,740.16,48.5065,785.74,48.51,0.0035,-0.0,51.4935,False,reported + calculated
+FY2022-23,VPA,1726.86,798.03,46.2128,928.83,46.21,-0.0028,0.0,53.7872,False,reported + calculated
+FY2023-24,VPA,2074.75,820.42,39.5431,1254.33,39.66,0.1169,0.0,60.4569,False,reported + calculated
+FY2024-25,VPA,2117.81,788.97,37.2541,1328.84,37.25,-0.0041,0.0,62.7459,False,reported + calculated

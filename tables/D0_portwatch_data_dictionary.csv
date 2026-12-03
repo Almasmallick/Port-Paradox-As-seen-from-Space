@@ -1,0 +1,10 @@
+variable,definition,unit,type,aggregation
+Port calls,"Arrivals of AIS-tracked vessels at berth (excl. bunkering-only stops), PortWatch definition",calls/day,satellite-derived (AIS) count,sum of days within FY
+Container/Dry bulk/General cargo/Ro-Ro/Tanker calls,Port calls by vessel type; sum to Port calls every day,calls/day,satellite-derived,sum
+Imports (tonnes),"Modelled import volume (draught change x vessel capacity), proxy for maritime merchandise trade",t/day,satellite-derived estimate,sum; / 1e6 = MT
+Exports (tonnes),"Modelled export volume, as above",t/day,satellite-derived estimate,sum; / 1e6 = MT
+trade_t (calculated),Imports + Exports,t,calculated from estimates,sum
+FY,"Indian financial year April-March, checked against the date on every row",,derived,
+Date range,"2020-04-01 .. 2025-03-31, 12 geographies, 1,826 days each, no gaps",,,
+Official: Overseas cargo (MT),"BPS overseas loaded + unloaded (3.2.2/3.2.4), reported by ports",MT/FY,"official, reported",FY
+Official: Ship calls: vessels sailed (no.),BPS vessels that left after cargo operation (incl. coastal),no./FY,"official, reported",FY

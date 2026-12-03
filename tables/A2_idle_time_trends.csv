@@ -1,0 +1,211 @@
+fy,entity,idle_pct,used_in_statistics,value_type,flag,class full FY2010-11..FY2024-25,class long-run FY2010-11..FY2018-19,class recent FY2019-20..FY2024-25
+FY2010-11,DPA,16.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2011-12,DPA,15.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2012-13,DPA,15.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2013-14,DPA,15.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2014-15,DPA,17.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2015-16,DPA,24.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2016-17,DPA,0.0,False,reported,excluded zero,no consistent trend,no consistent trend,no consistent trend
+FY2017-18,DPA,21.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2018-19,DPA,21.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2019-20,DPA,20.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2020-21,DPA,18.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2021-22,DPA,21.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2022-23,DPA,20.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2023-24,DPA,20.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2024-25,DPA,17.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2010-11,MbPA,16.8,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2011-12,MbPA,16.9,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2012-13,MbPA,15.9,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2013-14,MbPA,17.1,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2014-15,MbPA,37.0,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2015-16,MbPA,58.6,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2016-17,MbPA,57.7,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2017-18,MbPA,62.4,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2018-19,MbPA,57.7,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2019-20,MbPA,54.1,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2020-21,MbPA,44.0,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2021-22,MbPA,48.4,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2022-23,MbPA,58.0,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2023-24,MbPA,41.2,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2024-25,MbPA,26.2,True,reported,,no consistent trend,deteriorating,no consistent trend
+FY2010-11,JNPA,12.6,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2011-12,JNPA,23.7,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2012-13,JNPA,11.8,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2013-14,JNPA,10.6,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2014-15,JNPA,9.4,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2015-16,JNPA,12.5,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2016-17,JNPA,12.9,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2017-18,JNPA,12.7,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2018-19,JNPA,11.3,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2019-20,JNPA,12.7,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2020-21,JNPA,12.8,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2021-22,JNPA,13.5,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2022-23,JNPA,14.0,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2023-24,JNPA,14.3,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2024-25,JNPA,13.9,True,reported,,deteriorating,no consistent trend,deteriorating
+FY2010-11,MoPA,18.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2011-12,MoPA,20.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2012-13,MoPA,18.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2013-14,MoPA,16.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2014-15,MoPA,16.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2015-16,MoPA,23.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2016-17,MoPA,19.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2017-18,MoPA,3.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2018-19,MoPA,19.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2019-20,MoPA,22.1,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2020-21,MoPA,18.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2021-22,MoPA,18.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2022-23,MoPA,25.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2023-24,MoPA,18.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2024-25,MoPA,20.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2010-11,NMPA,19.1,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2011-12,NMPA,15.8,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2012-13,NMPA,15.9,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2013-14,NMPA,16.2,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2014-15,NMPA,14.4,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2015-16,NMPA,18.3,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2016-17,NMPA,15.9,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2017-18,NMPA,17.3,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2018-19,NMPA,17.2,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2019-20,NMPA,22.4,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2020-21,NMPA,23.1,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2021-22,NMPA,25.0,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2022-23,NMPA,25.0,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2023-24,NMPA,20.2,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2024-25,NMPA,19.9,True,reported,,deteriorating,no consistent trend,no consistent trend
+FY2010-11,CoPA,23.8,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2011-12,CoPA,22.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2012-13,CoPA,25.9,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2013-14,CoPA,30.7,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2014-15,CoPA,28.9,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2015-16,CoPA,33.3,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2016-17,CoPA,33.9,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2017-18,CoPA,34.3,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2018-19,CoPA,33.3,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2019-20,CoPA,31.4,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2020-21,CoPA,35.9,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2021-22,CoPA,28.4,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2022-23,CoPA,30.6,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2023-24,CoPA,34.3,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2024-25,CoPA,31.3,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2010-11,VOCPA,25.8,True,reported,,improving,no consistent trend,no consistent trend
+FY2011-12,VOCPA,26.4,True,reported,,improving,no consistent trend,no consistent trend
+FY2012-13,VOCPA,25.7,True,reported,,improving,no consistent trend,no consistent trend
+FY2013-14,VOCPA,22.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2014-15,VOCPA,21.2,True,reported,,improving,no consistent trend,no consistent trend
+FY2015-16,VOCPA,26.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2016-17,VOCPA,26.3,True,reported,,improving,no consistent trend,no consistent trend
+FY2017-18,VOCPA,32.4,True,reported,,improving,no consistent trend,no consistent trend
+FY2018-19,VOCPA,24.6,True,reported,,improving,no consistent trend,no consistent trend
+FY2019-20,VOCPA,25.5,True,reported,,improving,no consistent trend,no consistent trend
+FY2020-21,VOCPA,20.5,True,reported,,improving,no consistent trend,no consistent trend
+FY2021-22,VOCPA,18.9,True,reported,,improving,no consistent trend,no consistent trend
+FY2022-23,VOCPA,15.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2023-24,VOCPA,17.3,True,reported,,improving,no consistent trend,no consistent trend
+FY2024-25,VOCPA,18.7,True,reported,,improving,no consistent trend,no consistent trend
+FY2010-11,ChPA,24.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2011-12,ChPA,22.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2012-13,ChPA,21.1,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2013-14,ChPA,21.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2014-15,ChPA,18.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2015-16,ChPA,29.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2016-17,ChPA,27.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2017-18,ChPA,24.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2018-19,ChPA,21.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2019-20,ChPA,24.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2020-21,ChPA,28.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2021-22,ChPA,29.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2022-23,ChPA,30.1,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2023-24,ChPA,25.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2024-25,ChPA,22.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2010-11,KPL,21.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2011-12,KPL,7.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2012-13,KPL,11.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2013-14,KPL,14.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2014-15,KPL,24.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2015-16,KPL,33.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2016-17,KPL,14.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2017-18,KPL,14.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2018-19,KPL,31.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2019-20,KPL,0.0,False,reported,excluded zero,no consistent trend,no consistent trend,no consistent trend
+FY2020-21,KPL,11.5,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2021-22,KPL,4.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2022-23,KPL,12.6,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2023-24,KPL,11.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2024-25,KPL,11.7,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2010-11,VPA,27.8,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2011-12,VPA,24.2,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2012-13,VPA,24.7,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2013-14,VPA,27.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2014-15,VPA,29.4,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2015-16,VPA,34.2,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2016-17,VPA,28.7,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2017-18,VPA,30.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2018-19,VPA,32.6,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2019-20,VPA,34.4,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2020-21,VPA,34.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2021-22,VPA,34.8,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2022-23,VPA,34.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2023-24,VPA,30.0,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2024-25,VPA,30.1,True,reported,,deteriorating,deteriorating,no consistent trend
+FY2010-11,PPA,28.4,True,reported,,improving,no consistent trend,no consistent trend
+FY2011-12,PPA,24.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2012-13,PPA,19.4,True,reported,,improving,no consistent trend,no consistent trend
+FY2013-14,PPA,21.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2014-15,PPA,24.8,True,reported,,improving,no consistent trend,no consistent trend
+FY2015-16,PPA,27.6,True,reported,,improving,no consistent trend,no consistent trend
+FY2016-17,PPA,27.5,True,reported,,improving,no consistent trend,no consistent trend
+FY2017-18,PPA,19.2,True,reported,,improving,no consistent trend,no consistent trend
+FY2018-19,PPA,22.8,True,reported,,improving,no consistent trend,no consistent trend
+FY2019-20,PPA,13.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2020-21,PPA,14.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2021-22,PPA,10.9,True,reported,,improving,no consistent trend,no consistent trend
+FY2022-23,PPA,9.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2023-24,PPA,7.1,True,reported,,improving,no consistent trend,no consistent trend
+FY2024-25,PPA,9.2,True,reported,,improving,no consistent trend,no consistent trend
+FY2010-11,KDS,38.4,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2011-12,KDS,35.0,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2012-13,KDS,32.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2013-14,KDS,37.1,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2014-15,KDS,35.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2015-16,KDS,34.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2016-17,KDS,44.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2017-18,KDS,43.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2018-19,KDS,38.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2019-20,KDS,41.2,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2020-21,KDS,57.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2021-22,KDS,43.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2022-23,KDS,49.8,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2023-24,KDS,20.3,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2024-25,KDS,19.9,True,reported,,no consistent trend,no consistent trend,no consistent trend
+FY2010-11,HDC,36.4,True,reported,,no consistent trend,no consistent trend,improving
+FY2011-12,HDC,37.0,True,reported,,no consistent trend,no consistent trend,improving
+FY2012-13,HDC,28.7,True,reported,,no consistent trend,no consistent trend,improving
+FY2013-14,HDC,27.9,True,reported,,no consistent trend,no consistent trend,improving
+FY2014-15,HDC,29.4,True,reported,,no consistent trend,no consistent trend,improving
+FY2015-16,HDC,16.9,True,reported,,no consistent trend,no consistent trend,improving
+FY2016-17,HDC,67.2,True,reported,,no consistent trend,no consistent trend,improving
+FY2017-18,HDC,65.8,True,reported,,no consistent trend,no consistent trend,improving
+FY2018-19,HDC,56.9,True,reported,,no consistent trend,no consistent trend,improving
+FY2019-20,HDC,50.1,True,reported,,no consistent trend,no consistent trend,improving
+FY2020-21,HDC,55.6,True,reported,,no consistent trend,no consistent trend,improving
+FY2021-22,HDC,39.9,True,reported,,no consistent trend,no consistent trend,improving
+FY2022-23,HDC,37.9,True,reported,,no consistent trend,no consistent trend,improving
+FY2023-24,HDC,37.1,True,reported,,no consistent trend,no consistent trend,improving
+FY2024-25,HDC,35.2,True,reported,,no consistent trend,no consistent trend,improving
+FY2010-11,ALL,23.7,True,reported,,no consistent trend,deteriorating,improving
+FY2011-12,ALL,23.3,True,reported,,no consistent trend,deteriorating,improving
+FY2012-13,ALL,21.0,True,reported,,no consistent trend,deteriorating,improving
+FY2013-14,ALL,21.6,True,reported,,no consistent trend,deteriorating,improving
+FY2014-15,ALL,23.9,True,reported,,no consistent trend,deteriorating,improving
+FY2015-16,ALL,25.3,True,reported,,no consistent trend,deteriorating,improving
+FY2016-17,ALL,26.3,True,reported,,no consistent trend,deteriorating,improving
+FY2017-18,ALL,29.1,True,reported,,no consistent trend,deteriorating,improving
+FY2018-19,ALL,28.9,True,reported,,no consistent trend,deteriorating,improving
+FY2019-20,ALL,27.0,True,reported,,no consistent trend,deteriorating,improving
+FY2020-21,ALL,29.7,True,reported,,no consistent trend,deteriorating,improving
+FY2021-22,ALL,26.4,True,reported,,no consistent trend,deteriorating,improving
+FY2022-23,ALL,26.9,True,reported,,no consistent trend,deteriorating,improving
+FY2023-24,ALL,22.7,True,reported,,no consistent trend,deteriorating,improving
+FY2024-25,ALL,20.7,True,reported,,no consistent trend,deteriorating,improving

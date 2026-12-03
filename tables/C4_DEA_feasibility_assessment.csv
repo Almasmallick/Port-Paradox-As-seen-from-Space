@@ -1,0 +1,11 @@
+criterion,evidence,assessment,decision
+1 DMUs,12 port authorities per year (Kolkata as one SMP); 60 port-years over FY2020-21..FY2024-25,n = 12 cross-section,
+2 Sample size vs model,1 input + 1 output needs n >= 6; 2 inputs + 1 output needs 9; 2 + 2 needs 12; 3 + 2 needs 15,only parsimonious models (<= 3 variables) discriminate with 12 DMUs,
+3 Capacity as input,"available for all 12 x 5 yrs, but BPS does not state the basis (rated/design) or PPP treatment; it is a Ministry norm, not measured equipment",usable with caution,
+4 Real opex as input,"available 15 yrs, real; but covers only the port authority. Under the landlord model, cargo at PPP/captive terminals is in cargo handled while the operator costs are not in authority opex (not separable in BPS)",inconsistent input/output scope,
+5 Labour as input,"employees only FY2020-21+; cargo per employee FY2024-25 ranges 19,104 t (MoPA) to 504,271 t (KPL, 92-99 staff), a 26x spread","reflects outsourcing/PPP share, not efficiency: not usable",
+6 Output comparability,"cargo tonnes mix liquid bulk (pipelines), dry bulk, containers; OSBD/TRT scope footnotes differ by port; no tonnes split by handler (authority vs PPP)",heterogeneous output; DEA rewards cargo mix,
+7 Kolkata grouping,capacity and cargo exist for SMP; idle/OSBD/employees only by dock; finance SMP = KDS + HDC,SMP usable as one DMU; docks cannot be DMUs,
+8 Years,"capacity 5 yrs only; Malmquist over 4 transitions with capacity steps that are stated, not verified",thin panel; window analysis would pool years assuming no technology change,
+9 Single-ratio equivalence,"with capacity -> cargo only (1 x 1), CRS-DEA efficiency = utilisation / max utilisation: no information beyond C1",DEA adds nothing over utilisation for the only clean pair,
+DECISION,A defensible DEA needs >= 2 inputs with consistent scope. Capacity is the only input whose scope matches cargo; opex and labour exclude PPP terminals that handle part of the cargo.,NOT FEASIBLE as a headline ranking,"Use partial productivity indicators (utilisation, OSBD, real opex/t, real income and surplus per t of capacity). Optional exploratory appendix only, see note."

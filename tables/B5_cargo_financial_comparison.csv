@@ -1,0 +1,27 @@
+entity,window,cargo CAGR %,real income CAGR %,real opex CAGR %,real rev/t CAGR %,cost-growth gap pp,op ratio 2-yr start %,op ratio 2-yr end %,op ratio change pp,op ratio class,real op surplus change %,op surplus class,revenue > cargo,opex > revenue,strong cargo,financial weakening,financial improvement,strong cargo but weakening finance,financial improvement without strong cargo
+DPA,full FY2010-11..FY2024-25,4.427,8.3583,2.5088,3.7647,-6.1155,79.4066,37.7011,-41.7056,improving,725.494,improving,True,False,True,False,True,False,False
+MbPA,full FY2010-11..FY2024-25,1.6483,2.3423,-1.9172,0.6827,-4.4532,80.724,45.0423,-35.6818,improving,287.6223,improving,True,False,False,False,True,False,True
+JNPA,full FY2010-11..FY2024-25,2.5991,3.2237,2.199,0.6088,-1.0713,41.1989,34.8161,-6.3827,no consistent trend,63.9049,improving,True,False,False,False,True,False,True
+MoPA,full FY2010-11..FY2024-25,-6.9978,-1.7266,-2.8102,5.6678,-1.1329,68.5385,54.3606,-14.1779,improving,23.85,improving,True,False,False,False,True,False,True
+NMPA,full FY2010-11..FY2024-25,2.7315,3.4412,-0.8457,0.6908,-4.4818,56.8654,33.8109,-23.0545,improving,127.4992,improving,True,False,False,False,True,False,True
+CoPA,full FY2010-11..FY2024-25,5.4871,4.4542,-1.3621,-0.9791,-6.0807,95.6482,44.972,-50.6762,improving,,improving,False,False,True,False,True,False,False
+VOCPA,full FY2010-11..FY2024-25,3.5126,5.3835,1.8046,1.8074,-3.7416,54.5633,28.8556,-25.7077,improving,214.8584,improving,True,False,True,False,True,False,False
+ChPA,full FY2010-11..FY2024-25,-0.7953,-1.0819,-3.3097,-0.289,-2.3291,87.4155,62.1595,-25.2559,improving,173.1664,improving,False,False,False,False,True,False,True
+KPL,full FY2010-11..FY2024-25,11.1576,9.6927,11.4983,-1.3179,1.8877,18.6454,24.1279,5.4825,deteriorating,180.9668,improving,False,True,True,True,False,True,False
+VPA,full FY2010-11..FY2024-25,1.3965,3.1261,0.2703,1.7058,-2.9856,57.6337,38.3986,-19.2351,improving,134.7212,improving,True,False,False,False,True,False,True
+PPA,full FY2010-11..FY2024-25,7.3068,4.5558,1.0956,-2.5636,-3.6174,60.387,35.1108,-25.2762,improving,230.9071,improving,False,False,True,False,True,False,False
+SMP,full FY2010-11..FY2024-25,2.1407,-0.8473,-0.4602,-2.9253,0.4047,71.5283,69.2392,-2.289,no consistent trend,11.5136,no consistent trend,False,True,False,False,False,False,False
+SUM12,full FY2010-11..FY2024-25,2.9362,2.9614,-0.1013,0.0244,-3.2019,65.8948,42.634,-23.2608,improving,160.7707,improving,True,False,True,False,True,False,False
+DPA,recent FY2019-20..FY2024-25,4.1371,5.6626,2.6318,1.4649,-3.1635,43.2583,37.7011,-5.5572,no consistent trend,41.5427,improving,True,False,True,False,True,False,False
+MbPA,recent FY2019-20..FY2024-25,2.4861,3.6233,-5.9154,1.1096,-9.9564,69.1592,45.0423,-24.117,improving,110.2014,improving,True,False,False,False,True,False,True
+JNPA,recent FY2019-20..FY2024-25,6.1197,6.744,0.8427,0.5883,-6.1597,49.4104,34.8161,-14.5942,no consistent trend,68.4568,no consistent trend,True,False,True,False,False,False,False
+MoPA,recent FY2019-20..FY2024-25,2.5055,0.3259,-0.1963,-2.1263,-0.5451,56.6956,54.3606,-2.3351,no consistent trend,11.5836,no consistent trend,False,False,False,False,False,False,False
+NMPA,recent FY2019-20..FY2024-25,3.2819,5.3836,-1.6942,2.035,-7.3877,45.8025,33.8109,-11.9916,improving,56.0629,improving,True,False,False,False,True,False,True
+CoPA,recent FY2019-20..FY2024-25,2.0905,3.3222,-0.8562,1.2065,-4.3614,52.5296,44.972,-7.5576,no consistent trend,35.6348,no consistent trend,True,False,False,False,False,False,False
+VOCPA,recent FY2019-20..FY2024-25,2.9474,7.0136,-1.8691,3.9497,-9.2716,42.5325,28.8556,-13.6769,improving,82.7204,improving,True,False,False,False,True,False,True
+ChPA,recent FY2019-20..FY2024-25,3.2843,2.3205,-1.2024,-0.9332,-3.6771,71.7912,62.1595,-9.6316,improving,52.3533,improving,False,False,False,False,True,False,True
+KPL,recent FY2019-20..FY2024-25,8.8023,5.4957,3.4671,-3.0391,-2.1175,33.0003,24.1279,-8.8724,no consistent trend,60.1343,improving,False,False,True,False,True,False,False
+VPA,recent FY2019-20..FY2024-25,2.5856,4.0113,-0.7899,1.3898,-5.0114,46.2162,38.3986,-7.8176,no consistent trend,40.9602,improving,True,False,False,False,True,False,True
+PPA,recent FY2019-20..FY2024-25,5.9445,4.8334,0.5429,-1.0487,-4.4784,42.0795,35.1108,-6.9687,improving,42.6957,improving,False,False,True,False,True,False,False
+SMP,recent FY2019-20..FY2024-25,-0.0094,-2.6388,-1.2677,-2.6297,1.4311,68.1993,69.2392,1.04,no consistent trend,-4.6632,no consistent trend,False,True,False,False,False,False,False
+SUM12,recent FY2019-20..FY2024-25,3.9318,3.7473,-0.9317,-0.1775,-4.8838,53.3329,42.634,-10.699,improving,48.7894,improving,False,False,True,False,True,False,False

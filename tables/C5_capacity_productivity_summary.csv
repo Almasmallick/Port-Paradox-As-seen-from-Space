@@ -1,0 +1,13 @@
+entity,port,cargo CAGR FY2019-20->FY2024-25 %,high growth,capacity CAGR FY2019-20->FY2024-25 %,utilisation 2-yr avg end %,utilisation change FY2020-21->FY2024-25 pp,headroom FY2024-25 MT,A2 recent verdict,OSBD recent class,operating ratio recent class (B),real surplus per t capacity Rs (2-yr),capacity pressure flag (>= 60%),category
+DPA,Deendayal (Kandla),4.1371,True,2.0601,49.9594,6.752,145.61,mixed,no consistent trend,no consistent trend,59.2512,False,"High growth, adequate capacity"
+MbPA,Mumbai,2.4861,False,1.8305,79.7062,15.8648,17.87,mixed,no consistent trend,improving,154.7515,True,Mixed or insufficient evidence
+JNPA,Jawaharlal Nehru,6.1197,True,0.9884,60.9927,17.3079,53.75,mixed,no consistent trend,no consistent trend,135.2637,True,"High growth, capacity pressure"
+MoPA,Mormugao,2.5055,False,0.0,30.5678,-6.0883,45.27,mixed,no consistent trend,no consistent trend,40.4755,False,Weak productivity despite available capacity
+NMPA,New Mangalore,3.2819,False,1.8815,39.8921,5.1711,68.95,mixed,improving,improving,51.9728,False,"Low growth, underutilised capacity"
+CoPA,Cochin,2.0905,False,0.4789,46.1756,6.8181,42.75,mixed,improving,no consistent trend,64.7067,False,Mixed or insufficient evidence
+VOCPA,V.O. Chidambaranar (Tuticorin),2.9474,False,2.0661,35.4678,5.2709,81.74,mixed,no consistent trend,improving,61.3825,False,Weak productivity despite available capacity
+ChPA,Chennai,3.2843,False,0.1477,39.1765,8.1525,81.04,mixed,no consistent trend,improving,30.2194,False,Weak productivity despite available capacity
+KPL,Kamarajar (Ennore),8.8023,True,1.2852,49.0387,21.4567,48.59,mixed,no consistent trend,no consistent trend,88.4459,False,"High growth, adequate capacity"
+VPA,Visakhapatnam,2.5856,False,2.8883,54.0636,1.3537,72.09,mixed,no consistent trend,no consistent trend,86.3148,False,Mixed or insufficient evidence
+PPA,Paradip,5.9445,True,3.0777,51.0423,7.6825,139.34,improving,improving,improving,55.1319,False,"High growth, adequate capacity"
+SMP,Syama Prasad Mookerjee (Kolkata),-0.0094,False,2.412,70.0925,1.1382,29.07,improving,both docks no consistent trend,no consistent trend,92.8471,True,"Strong productivity, limited capacity"

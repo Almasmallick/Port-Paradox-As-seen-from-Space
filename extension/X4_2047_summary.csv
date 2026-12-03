@@ -1,0 +1,4 @@
+scenario,fy2029_30,fy2046_47,range80,util_static_cap_pct,util_makv_cap_pct,basis
+S1 Trend (central model: Damped trend (ETS)),980.8,1373.1,1082-1743,79,22,model
+S2 Energy transition + green ammonia,980.8,1158.4,,67,19,model + assumptions
+"S3 Policy target path (MIV 2030 share, then trend growth)",1177.4,1648.4,,95,27,target + model
