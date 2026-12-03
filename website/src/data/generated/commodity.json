@@ -1,0 +1,8731 @@
+[
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 75.146,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 12.367,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 8.431,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 1.915,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 87.686,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 204.659,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 179.882,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 78.776,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 12.218,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 8.186,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 3.279,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 60.719,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 223.158,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 173.851,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 86.804,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 7.469,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 7.328,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 6.597,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 27.289,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 229.619,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 180.725,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 93.112,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 6.148,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 7.635,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 4.794,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 23.037,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 240.256,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 180.507,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 118.36,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 7.935,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 8.463,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 3.084,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 16.227,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 260.608,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 166.657,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 134.056,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 8.493,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 7.53,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 2.373,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 15.315,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 251.764,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 186.36,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 126.177,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 7.043,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 7.014,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 6.504,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 41.765,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 259.745,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 200.225,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 126.725,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 7.523,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 7.529,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 2.396,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 41.17,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 280.866,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 213.261,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 137.481,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 8.428,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 6.986,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.798,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 38.814,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 285.72,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 220.945,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 118.879,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 9.533,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 6.599,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.404,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 55.458,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 292.416,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 221.635,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 102.927,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 10.381,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 7.566,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 1.555,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 64.33,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 294.859,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 191.063,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 123.246,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 7.493,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 8.598,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 7.033,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 52.236,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 318.255,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 203.194,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 149.95,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 7.888,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 8.278,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 6.955,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 46.42,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 346.898,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 217.917,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 141.898,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 8.269,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 9.463,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 1.486,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 60.701,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 371.638,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 225.839,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 150.159,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 10.032,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 10.05,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 5.709,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 49.321,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 395.226,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ALL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 234.362,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 2.023,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.434,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.337,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.086,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 2.114,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 42.475,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 13.991,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 0.961,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.394,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.249,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.19,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 0.097,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 40.526,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 13.29,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.19,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.231,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.314,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 0.052,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 39.241,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 13.376,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.16,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.255,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.306,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 37.506,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 12.878,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.272,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.27,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.037,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 39.303,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 12.659,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.061,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.199,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 37.907,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 11.891,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 0.062,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.206,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 0.571,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 37.159,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 12.216,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.028,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.202,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.274,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 37.88,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 13.497,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.026,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.225,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.057,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 39.407,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 13.297,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.248,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.187,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 32.903,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 13.42,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.135,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.202,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 32.986,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 10.23,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.268,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.084,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 36.362,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 11.85,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.28,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.032,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 34.489,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 14.148,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.289,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 36.565,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 14.744,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.222,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 40.8,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "ChPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 13.94,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 0.04,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.076,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.353,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 5.283,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 12.121,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 0.034,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.115,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.315,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 5.542,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 14.084,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 0.028,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.022,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.331,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 5.437,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 14.027,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 0.044,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.035,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.188,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 10.212,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 18.664,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 0.043,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.015,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.218,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 10.405,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 21.34,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.022,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.184,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 11.486,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 22.346,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.256,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 12.695,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 18.553,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.319,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 13.165,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 21.067,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.171,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 13.818,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 21.267,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.19,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 13.207,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 22.918,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.223,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 14.329,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "CoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 23.194,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 3.492,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 5.807,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.583,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.674,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 0.817,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 22.081,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 48.426,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 4.225,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 5.297,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.761,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 1.291,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 0.991,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 22.998,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 46.938,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 4.438,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 3.678,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.946,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 3.783,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 0.925,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 25.305,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 54.544,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 6.35,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 2.642,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.991,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 2.732,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 0.586,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 20.568,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 53.136,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 9.967,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 3.847,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.655,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 2.223,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 1.16,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 19.056,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 55.589,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 15.001,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 4.362,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.17,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.812,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.952,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 23.167,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 54.994,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 15.555,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 3.349,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.296,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 0.586,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 0.735,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 25.405,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 59.516,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 13.787,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 3.562,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.142,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.598,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 1.371,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 30.187,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 60.452,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 17.177,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 4.215,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.03,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.73,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 1.479,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 32.841,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 58.93,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 17.861,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 4.548,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.066,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.328,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.751,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 37.283,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 61.77,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 19.592,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 4.918,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.156,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 1.231,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.375,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 38.428,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 52.866,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 20.463,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 4.34,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.245,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 5.45,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.764,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 39.537,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 56.301,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 21.24,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 3.81,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.144,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 5.626,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.877,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 45.951,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 59.912,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 18.189,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 3.395,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.285,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 1.062,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 2.016,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 46.043,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 61.383,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 17.706,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 4.015,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.408,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 3.779,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 1.407,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 61.229,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "DPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 61.613,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.87,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 58.404,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 5.043,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.004,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.019,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 60.862,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 4.845,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 60.362,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 4.126,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.012,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 58.214,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 4.107,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 60.471,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 3.33,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 60.608,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 3.419,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 58.323,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 3.829,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 61.991,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 4.013,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 66.707,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 3.999,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 65.431,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 3.018,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 62.259,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 2.55,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 73.86,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 2.136,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 81.562,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 2.299,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 83.418,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 2.4,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 89.624,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "JNPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 2.491,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 9.368,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 0.401,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 0.731,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 0.509,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 13.111,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 1.343,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 0.502,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 14.925,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 2.439,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 0.521,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 23.172,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 4.253,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 3.021,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 25.003,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.22,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 6.042,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 3.233,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 20.266,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.099,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 8.387,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 2.994,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 15.189,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.02,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 8.26,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 2.42,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 21.133,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 15.038,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 2.571,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 24.184,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 16.819,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 2.504,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 24.092,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 18.51,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 2.675,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 25.538,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 20.187,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "KPL",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 2.682,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 6.368,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.155,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.3,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.745,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 14.028,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 32.99,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 4.622,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.23,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.174,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.894,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 19.655,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 30.611,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 4.1,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.156,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.356,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.88,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 17.795,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 34.751,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 2.418,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.225,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.063,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 23.451,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 36.745,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 6.405,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.322,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.108,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 7.266,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 10.098,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 36.435,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 6.26,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.323,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.091,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 7.028,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 9.783,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 37.212,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 4.513,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.325,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.037,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 7.175,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 8.047,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 33.226,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 5.378,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.308,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.162,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.02,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 6.739,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 11.704,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 35.58,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 6.279,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.304,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.107,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.019,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 6.045,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 14.329,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 36.525,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 8.108,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.431,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.123,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.044,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 5.484,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 14.488,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 38.583,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 8.179,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.479,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.1,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.033,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 6.489,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 13.927,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MbPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 39.418,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 6.566,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.232,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 40.625,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 1.698,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 0.939,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 6.832,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.093,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 29.37,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 1.831,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 0.923,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 7.374,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.078,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.06,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 7.421,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 1.982,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 0.823,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 7.518,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.179,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.044,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 0.044,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 3.427,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 0.527,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 8.568,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.227,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 0.858,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 4.487,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 0.571,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 11.535,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.223,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 3.965,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 4.494,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 0.559,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 10.513,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.182,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 10.259,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 5.314,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 0.629,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 10.274,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.268,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 1.653,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 4.888,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 0.6,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 9.448,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.052,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 1.723,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 4.136,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 0.658,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 9.149,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.163,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 7.01,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 5.256,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 0.41,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 9.163,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.063,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 3.552,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 5.181,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 0.497,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 10.216,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.094,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 2.284,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 4.131,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 0.609,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 10.346,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.153,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 5.001,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 4.543,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 0.585,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 9.392,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.239,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 3.94,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 3.982,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "MoPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 0.573,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 2.856,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.784,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.004,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.116,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 3.744,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 2.495,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 21.551,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 4.022,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.804,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.021,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.058,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 3.036,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 2.755,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 22.245,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 6.911,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.519,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.017,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.204,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 2.616,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 4.231,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 22.538,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 8.348,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.454,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.05,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.117,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 1.465,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 6.139,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 22.792,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 8.178,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.658,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.083,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.007,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 1.517,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 4.652,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 21.471,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 6.37,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.732,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.079,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.027,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.454,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 5.954,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 21.966,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 6.92,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 0.408,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.08,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 0.248,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 2.947,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 6.301,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 23.032,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 6.697,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.563,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.13,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.051,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 4.903,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 7.206,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 22.509,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 5.39,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.365,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.16,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.001,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 4.624,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 8.331,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 23.637,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 0.01,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.518,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.123,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.001,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 4.988,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 13.401,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 20.104,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 0.094,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.779,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.073,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 4.729,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 11.716,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 19.109,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 0.201,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.408,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.141,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 5.152,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 12.845,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 20.549,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 0.689,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.535,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.077,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.03,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 2.832,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 13.214,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 24.04,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 0.48,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.491,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.057,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 4.498,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 16.904,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 23.277,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 7.107,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.546,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.058,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 2.086,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 10.54,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "NMPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 25.677,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 19.34,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.136,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 4.226,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 13.795,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 5.696,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 12.845,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 21.563,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.236,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 4.547,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 6.556,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 6.261,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 15.091,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 26.105,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.142,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 4.004,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 1.833,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 8.001,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 16.467,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 32.084,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.122,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 3.932,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 5.593,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 8.57,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 17.702,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 41.908,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 4.449,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 12.189,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 9.706,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 33.776,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 44.855,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.191,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 4.38,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 12.206,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 9.573,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 38.098,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 38.999,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.484,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 4.072,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 22.955,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 8.85,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 37.329,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 33.354,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.48,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 4.922,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 28.451,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 14.224,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 33.118,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 44.451,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.389,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 4.802,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 20.143,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 11.222,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 35.126,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 52.058,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.553,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 4.954,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 18.506,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 21.484,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 37.806,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 54.558,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.422,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 5.49,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 25.824,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 21.123,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 37.962,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 56.962,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 2.142,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 6.048,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 23.071,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 25.284,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "PPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 36.902,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 8.28,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 0.304,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.217,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.011,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 6.779,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 20.47,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 11.484,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 7.293,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 0.196,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.392,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.003,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 4.393,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 23.707,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 7.264,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 6.488,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.174,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.306,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.107,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 1.873,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 25.476,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 5.504,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 7.421,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.197,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.4,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.027,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 2.317,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 25.735,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 5.289,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 8.103,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.364,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.58,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 2.4,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 30.602,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 4.244,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 9.231,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.45,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.389,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.014,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.881,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 33.593,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 5.731,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 7.361,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 0.223,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.33,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 2.03,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 1.16,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 34.176,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 5.671,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 9.679,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.65,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.359,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.236,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 1.576,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 38.959,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 6.432,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 12.158,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.385,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.39,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.008,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.474,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 44.291,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 6.057,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 10.351,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.884,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.378,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.005,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 3.18,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 42.884,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 6.301,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 8.243,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.784,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.34,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.206,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 3.947,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 43.337,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 4.511,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 7.947,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.457,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.405,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.866,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.948,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 42.627,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 4.925,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 13.257,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.492,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.401,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.419,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.927,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 45.763,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 4.4,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 9.564,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.84,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.45,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 1.807,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 49.266,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 4.518,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 9.221,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.742,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.476,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.33,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.458,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 48.082,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "SMP",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 4.642,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 5.349,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 1.171,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.73,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.08,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 0.064,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 17.592,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 0.741,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 6.05,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 1.134,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.891,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.307,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 0.033,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 19.06,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 0.63,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 6.689,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 0.487,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.572,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 0.128,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 19.837,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 0.547,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 6.689,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 0.388,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.79,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.036,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 20.26,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 0.479,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 8.305,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 0.438,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 1.124,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.059,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 0.046,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 22.076,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 0.366,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 14.796,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 0.499,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 1.012,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.378,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 0.086,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 19.603,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 0.475,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 14.25,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 0.604,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 1.037,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 1.906,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 20.227,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 0.439,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 9.795,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 0.325,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 1.076,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 1.161,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 23.76,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 0.466,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 8.598,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 0.295,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.49,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 0.215,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 24.285,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 0.459,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 7.312,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 0.296,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.599,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.07,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 27.413,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 0.386,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 6.675,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 0.84,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 0.504,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 23.375,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 0.396,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 7.488,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 0.346,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 0.763,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 0.025,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 25.214,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 0.283,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 15.553,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 0.666,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 0.739,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.035,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 0.025,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 20.818,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 0.205,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 9.904,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 0.797,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 0.797,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.053,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 29.682,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 0.169,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 9.938,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 0.587,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 0.861,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 0.414,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 29.85,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VOCPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 0.075,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2010-11",
+  "mt": 11.464,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2010-11",
+  "mt": 3.268,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2010-11",
+  "mt": 0.811,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2010-11",
+  "mt": 0.203,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2010-11",
+  "mt": 19.347,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2010-11",
+  "mt": 13.706,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2010-11",
+  "mt": 19.242,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2011-12",
+  "mt": 10.063,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2011-12",
+  "mt": 3.719,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2011-12",
+  "mt": 0.832,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2011-12",
+  "mt": 0.517,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2011-12",
+  "mt": 16.243,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2011-12",
+  "mt": 18.618,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2011-12",
+  "mt": 17.428,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2012-13",
+  "mt": 9.746,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2012-13",
+  "mt": 2.023,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2012-13",
+  "mt": 0.565,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2012-13",
+  "mt": 1.121,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2012-13",
+  "mt": 12.569,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2012-13",
+  "mt": 19.513,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2012-13",
+  "mt": 13.501,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2013-14",
+  "mt": 9.672,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2013-14",
+  "mt": 1.819,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2013-14",
+  "mt": 0.795,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2013-14",
+  "mt": 0.817,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2013-14",
+  "mt": 13.032,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2013-14",
+  "mt": 19.409,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2013-14",
+  "mt": 12.96,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2014-15",
+  "mt": 8.853,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2014-15",
+  "mt": 1.838,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2014-15",
+  "mt": 0.72,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2014-15",
+  "mt": 0.075,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2014-15",
+  "mt": 8.365,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2014-15",
+  "mt": 25.024,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2014-15",
+  "mt": 13.129,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2015-16",
+  "mt": 8.501,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2015-16",
+  "mt": 1.996,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2015-16",
+  "mt": 0.799,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2015-16",
+  "mt": 0.086,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2015-16",
+  "mt": 6.088,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2015-16",
+  "mt": 24.692,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2015-16",
+  "mt": 14.873,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2016-17",
+  "mt": 7.76,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2016-17",
+  "mt": 1.886,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2016-17",
+  "mt": 0.778,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2016-17",
+  "mt": 0.559,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2016-17",
+  "mt": 11.62,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2016-17",
+  "mt": 25.366,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2016-17",
+  "mt": 13.051,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2017-18",
+  "mt": 8.712,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2017-18",
+  "mt": 1.953,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2017-18",
+  "mt": 0.92,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2017-18",
+  "mt": 0.076,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2017-18",
+  "mt": 10.872,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2017-18",
+  "mt": 27.947,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2017-18",
+  "mt": 13.057,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2018-19",
+  "mt": 7.578,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2018-19",
+  "mt": 2.126,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2018-19",
+  "mt": 0.985,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2018-19",
+  "mt": 0.002,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2018-19",
+  "mt": 10.897,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2018-19",
+  "mt": 28.852,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2018-19",
+  "mt": 14.861,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2019-20",
+  "mt": 8.373,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2019-20",
+  "mt": 2.059,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2019-20",
+  "mt": 0.899,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2019-20",
+  "mt": 0.0,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2019-20",
+  "mt": 14.834,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2019-20",
+  "mt": 30.459,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2019-20",
+  "mt": 16.098,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2020-21",
+  "mt": 6.118,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2020-21",
+  "mt": 1.957,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2020-21",
+  "mt": 1.076,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2020-21",
+  "mt": 0.098,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2020-21",
+  "mt": 12.643,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2020-21",
+  "mt": 34.276,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2020-21",
+  "mt": 13.675,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2021-22",
+  "mt": 7.022,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2021-22",
+  "mt": 1.182,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2021-22",
+  "mt": 1.492,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2021-22",
+  "mt": 0.613,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2021-22",
+  "mt": 14.913,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2021-22",
+  "mt": 31.499,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2021-22",
+  "mt": 12.309,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2022-23",
+  "mt": 6.474,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2022-23",
+  "mt": 1.434,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2022-23",
+  "mt": 1.405,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2022-23",
+  "mt": 0.793,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2022-23",
+  "mt": 14.924,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2022-23",
+  "mt": 34.519,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2022-23",
+  "mt": 14.201,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2023-24",
+  "mt": 6.657,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2023-24",
+  "mt": 1.74,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2023-24",
+  "mt": 1.782,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2023-24",
+  "mt": 0.327,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2023-24",
+  "mt": 16.071,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2023-24",
+  "mt": 37.889,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2023-24",
+  "mt": 16.624,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Coal",
+  "fy": "FY2024-25",
+  "mt": 6.116,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser",
+  "fy": "FY2024-25",
+  "mt": 1.282,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Fertiliser raw material",
+  "fy": "FY2024-25",
+  "mt": 1.654,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Foodgrains",
+  "fy": "FY2024-25",
+  "mt": 1.153,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Iron ore",
+  "fy": "FY2024-25",
+  "mt": 11.87,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "Others (incl. containers)",
+  "fy": "FY2024-25",
+  "mt": 37.393,
+  "value_type": "reported (unit converted)"
+ },
+ {
+  "entity": "VPA",
+  "commodity": "POL (crude & products)",
+  "fy": "FY2024-25",
+  "mt": 23.155,
+  "value_type": "reported (unit converted)"
+ }
+]

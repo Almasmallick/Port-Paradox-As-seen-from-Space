@@ -1,0 +1,44 @@
+check_type,port,fy,metric,expected,expected_source,parsed,parsed_from,result
+page vs parse,DPA,1991-92,Cargo traffic (MT),21.00,BPS FY2024-25 p180 (read by eye),21.00,3.2.2,PASS
+page vs parse,ALL,2024-25,Cargo traffic all ports (MT),854.86,BPS FY2024-25 p180,854.86,3.2.2,PASS
+page vs parse,DPA,2001-02,Operating ratio (%),58.41,BPS FY2024-25 p210,58.41,3.2.11,PASS
+page vs parse,KDS,2001-02,Operating ratio (%),96.11,BPS FY2024-25 p210,96.11,3.2.11,PASS
+page vs parse,VPA,2024-25,Employment,2272,BPS FY2024-25 p211,2272,3.2.12,PASS (after fixing year-column order)
+page vs parse,HDC,2024-25,Employment,544,BPS FY2024-25 p211,544,3.2.12,PASS (after fix)
+page vs parse,KDS,2024-25,Berth occupancy (%),55.0,BPS FY2024-25 p144,55.0,2.1.26,PASS (after fix)
+page vs parse,HDC,2024-25,Berth occupancy (%),52.5,BPS FY2024-25 p144,52.5,2.1.26,PASS (after fix)
+page vs parse,DPA,2024-25,Overseas cargo ('000 t),134410,BPS FY2024-25 p188,134410,3.2.4,PASS
+page vs parse,MoPA,2012-13,Overseas loaded ('000 t),8537,BPS FY2024-25 p189,8537,3.2.4,PASS
+page vs parse,JNPA,2000-01,Total revenue (Rs cr),443.17,BPS FY2024-25 p202,443.17,3.2.9,PASS
+page vs parse,DPA,2001-02,Operating income (Rs cr),179.65,BPS FY2024-25 p208,179.65,3.2.10,PASS
+page vs parse,JNPA,2005-06,Container loaded ('000 t),17317,BPS FY2024-25 p194,17317,3.2.6,PASS
+page vs parse,MbPA,2024-25,Ships handled total,1978,BPS FY2024-25 p198,1978,3.2.8,PASS (after footnote-token fix)
+page vs parse,DPA,1991-92,Commodity total ('000 t),21002,BPS FY2024-25 p181,21002,3.2.3,PASS (after blank-marker fix)
+page vs parse,DPA,2024-25,Turnaround time (h),125.84,BPS FY2024-25 p130,125.84,PERF,PASS
+page vs parse,KDS,2023-24,Pre-berthing waiting (h),19.21,BPS FY2024-25 p130,19.21,PERF,PASS
+page vs parse,VPA,2023-24,Output per ship berth-day (t),17795,BPS FY2024-25 p130,17795,PERF,PASS (after heading fix)
+page vs parse,PPA,2024-25,PBDT total / port a/c (h),39.88 / 1.42,BPS FY2024-25 p140,39.88 / 1.42,PBDT,PASS
+cross-table,VPA,2024-25,Cargo: traffic table vs commodity total,82.62 MT,3.2.2,82623 '000 t,3.2.3,PASS (consistent)
+cross-document,ChPA,2023-24,Operating income (Rs cr),1051.67,Chennai annual report 2024-25 p13 (OCR),1051.67,BPS 3.2.10,PASS
+cross-document,ChPA,2024-25,Operating income (Rs cr),1094.34,Chennai annual report 2024-25 p13/p32 (OCR),1094.34,BPS 3.2.10,PASS
+cross-document,ChPA,2024-25,Operating expenditure (Rs cr),674.34,Chennai annual report p13 (OCR),674.34,BPS 3.2.10,PASS
+cross-document,ChPA,2023-24,Operating expenditure (Rs cr),659.38,Chennai annual report p13 (OCR),659.38,BPS 3.2.10,PASS
+cross-document,ChPA,2024-25,Operating surplus (Rs cr),420.00,Chennai annual report p13 (OCR),420.00,BPS 3.2.10,PASS
+cross-document,ChPA,2023-24,Operating surplus (Rs cr),392.29,Chennai annual report p13 (OCR),392.29,BPS 3.2.10,PASS
+cross-document,ChPA,2024-25,Net surplus before tax (Rs cr),164.33,Chennai annual report p32 (OCR),164.33,BPS 3.2.10,PASS
+cross-document,MoPA,2024-25,Operating expenditure per tonne (Rs),166.72,Mormugao accounts p36 (font-decoded),166.72,BPS 2.1.36,PASS
+cross-document,VPA,2021-22,Cargo traffic (MT),69.30,RIS DP-300 Table 1 (secondary),69.03,BPS 3.2.2,MISMATCH: likely digit swap in RIS; BPS kept
+bug caught,SMP,all,Combined Kolkata+Haldia rows,should be SMP,label 'SMPA (Kolkata DS/Haldia DC)',was KDS / HDC,3.2.3 and 3.2.4,FIXED in parser (would have broken Q9 Kolkata comparison)
+bug caught,ALL,all,OCR of 2005-09 scanned editions,usable digits,BPS scans,garbled digits,OCR,EXCLUDED from data; raw text kept in OCR_Pages
+cross-source,VPA,2019-01-01..2026-11-20,Daily port calls by type + import/export totals,PortWatch API,data/raw/portwatch/daily_port1367.csv,identical (100% of 2881 days),PortWatch website export (Research/port vessel data/vizag),PASS
+cross-source,DPA,2019-01-01..2026-11-20,Daily port calls by type + import/export totals,PortWatch API,daily_port540.csv,identical (100%),website export (Kandla),PASS
+cross-source,MbPA+JNPA,2019-01-01..2026-11-20,Daily port calls by type + import/export totals,PortWatch API,daily_port776.csv,identical (100%),website export (Mumbai-JN),PASS
+cross-source,HDC,2019-01-01..2026-11-20,Daily port calls by type + import/export totals,PortWatch API,daily_port442.csv,identical (100%),website export (Haldia),PASS
+page vs parse,SMP,2018-19,Capacity series (MT),82.57,BPS FY2024-25 p68 Table 1.6,82.57,CAPSERIES,PASS (v3: wrapped 7th-year cell joined; 12 ports x 7 yrs now parsed)
+page vs parse,VPA,2024-25,Capacity (MT) Table 10,154.71,BPS FY2024-25 p30,154.71,CAPUTIL,PASS (v3: label printed below numbers + 'Vishakhapatnam' spelling)
+page vs parse,DPA,2024-25,Employment total (2.1.31),1615,BPS FY2024-25 p152,1615,EMP,PASS (v3: DLB table 2.1.32 on same page no longer parsed; 1 row per port)
+cross-table,ALL,2005-06..2024-25,Container LOADED + UNLOADED = TOTAL,0 differences,3.2.6 p194-195,0 of 270 cells differ,3.2.6,PASS (v3: 'TOTAL' heading recognised)
+cross-table,ALL,2009-10..2024-25 editions,Capacity: sum of ports = ALL PORTS,equal,BPS Table 9/10 each edition,equal in 13 of 14 editions,CAPUTIL,"PASS except 2009-10 edition: ports sum 613.24 vs printed 628.03 (source inconsistency, kept as printed)"
+cross-table,ALL,2018-19..2024-25,Capacity: Table 9/10 vs Table 1.6 series,equal,BPS editions vs FY2024-25 p68,54 of 64 port-years equal,CAPUTIL vs CAPSERIES,"SOURCE INCONSISTENCY: FY2020-21 and FY2022-23 editions print the previous year's capacity in Table 9; pick one source per period in cleaning"
+cross-table,ALL,2009-10,Operating surplus = income - expenditure,DPA 88.71,BPS FY2024-25 p208-209,PDF prints two 2009-10 rows (82.30 / 48.28),3.2.10,"SOURCE ERROR: flagged in source_note, kept in Master_Long, left out of wide sheets"
+page vs parse,ChPA,2004-05,Commodity rows,one 2004-05 row,BPS FY2024-25 p185,PDF prints 2004-05 twice and no 2005-06,3.2.3,"SOURCE ERROR: second row flagged in source_note (probably 2005-06; not relabelled)"

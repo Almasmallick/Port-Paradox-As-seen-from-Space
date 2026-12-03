@@ -1,0 +1,48 @@
+theme,port,fy,finding,value,type,source,why_it_matters
+Growth,Mormugao,2005-06 to 2024-25,Cargo CAGR 31.7 -> 18.1 MT,-2.9% a year,calculated,BPS FY2024-25 Table 3.2.2,"Q1: who drove growth, who stalled"
+Growth,Chennai,2005-06 to 2024-25,Cargo CAGR 47.2 -> 55.0 MT,0.8% a year,calculated,BPS FY2024-25 Table 3.2.2,"Q1: who drove growth, who stalled"
+Growth,Paradip,2005-06 to 2024-25,Cargo CAGR 33.1 -> 150.4 MT,8.3% a year,calculated,BPS FY2024-25 Table 3.2.2,"Q1: who drove growth, who stalled"
+Growth,Kamarajar,2005-06 to 2024-25,Cargo CAGR 9.2 -> 48.4 MT,9.2% a year,calculated,BPS FY2024-25 Table 3.2.2,"Q1: who drove growth, who stalled"
+Finance,Kamarajar,2024-25,Operating ratio (opex / operating income),24.51%,reported,BPS FY2024-25 Table 3.2.11 p210,Q6: >100% means operating costs exceed operating income
+Finance,VOC Tuticorin,2024-25,Operating ratio (opex / operating income),28.26%,reported,BPS FY2024-25 Table 3.2.11 p210,Q6: >100% means operating costs exceed operating income
+Finance,Haldia,2024-25,Operating ratio (opex / operating income),64.67%,reported,BPS FY2024-25 Table 3.2.11 p210,Q6: >100% means operating costs exceed operating income
+Finance,Kolkata Dock,2024-25,Operating ratio (opex / operating income),103.84%,reported,BPS FY2024-25 Table 3.2.11 p210,Q6: >100% means operating costs exceed operating income
+Finance,Cochin,2012-13,Highest operating ratio anywhere in 2001-02..2024-25,117.90%,reported,BPS FY2024-25 Table 3.2.11,a port spending far more than it earns from operations
+People,Haldia,2016-17 to 2024-25,Employees 2011 -> 544,-73%,calculated,BPS FY2024-25 Table 3.2.12,"Q7 DEA input: falling labour with rising cargo = productivity story, or outsourcing?"
+People,Mumbai,2016-17 to 2024-25,Employees 9445 -> 3130,-67%,calculated,BPS FY2024-25 Table 3.2.12,"Q7 DEA input: falling labour with rising cargo = productivity story, or outsourcing?"
+People,New Mangalore,2016-17 to 2024-25,Employees 947 -> 316,-67%,calculated,BPS FY2024-25 Table 3.2.12,"Q7 DEA input: falling labour with rising cargo = productivity story, or outsourcing?"
+People,Mormugao,2024-25,Cargo per employee,"19,104 tonnes",calculated,BPS FY2024-25 Tables 3.2.2 / 3.2.12,"landlord ports (few staff, private terminals) vs service ports"
+People,Kamarajar,2024-25,Cargo per employee,"504,271 tonnes",calculated,BPS FY2024-25 Tables 3.2.2 / 3.2.12,"landlord ports (few staff, private terminals) vs service ports"
+Finance,Mumbai,edition 2022-23 (prev_year),Negative capital employed,Rs -11.30 cr,reported,BPS FY2022-23 p148,liabilities (pension funds?) exceed assets employed: check the annual accounts
+Finance,Mumbai,edition 2022-23 (cur_year),Negative capital employed,Rs -86.22 cr,reported,BPS FY2022-23 p148,liabilities (pension funds?) exceed assets employed: check the annual accounts
+Finance,Chennai,edition 2022-23 (prev_year),Negative capital employed,Rs -306.09 cr,reported,BPS FY2022-23 p148,liabilities (pension funds?) exceed assets employed: check the annual accounts
+Finance,Chennai,edition 2023-24 (cur_year),Negative capital employed,Rs -297.60 cr,reported,BPS FY2023-24 p152,liabilities (pension funds?) exceed assets employed: check the annual accounts
+Finance,Cochin,edition 2024-25 (cur_year),Negative capital employed,Rs -44.96 cr,reported,BPS FY2024-25 p154,liabilities (pension funds?) exceed assets employed: check the annual accounts
+Operations,Deendayal,2024-25,Ship waiting time NOT on port account (total minus port a/c),60.5 h of 68.8 h,calculated,BPS FY2024-25 Table 2.1.24,decision for DEA: total PBDT blames the port for shipper/cargo delays
+Operations,Paradip,2024-25,Ship waiting time NOT on port account (total minus port a/c),38.5 h of 39.9 h,calculated,BPS FY2024-25 Table 2.1.24,decision for DEA: total PBDT blames the port for shipper/cargo delays
+Operations,Mormugao,2024-25,Ship waiting time NOT on port account (total minus port a/c),27.3 h of 29.8 h,calculated,BPS FY2024-25 Table 2.1.24,decision for DEA: total PBDT blames the port for shipper/cargo delays
+Operations,Deendayal,2024-25,Longest average turnaround time,125.84 h,reported,BPS FY2024-25 Table 2.1.14 p130,Q3: the biggest port also waits the longest?
+Space,Paradip,2024-25,Coastal share of cargo,42%,calculated,BPS FY2024-25 Table 3.2.4,"Q9: PortWatch volume excludes coastal, so high-coastal ports will look 'under-reported'"
+Space,JNPA,2024-25,Coastal share of cargo,7%,calculated,BPS FY2024-25 Table 3.2.4,"Q9: PortWatch volume excludes coastal, so high-coastal ports will look 'under-reported'"
+Space,Chennai,2023-24,PortWatch est. trade tonnes / official overseas tonnes,"0.53 (24,186 vs 46,036 '000 t)",calculated,IMF PortWatch daily (summed Apr-Mar) vs BPS Table 3.2.4,Q9: where satellite and official disagree most
+Space,Deendayal,2023-24,PortWatch est. trade tonnes / official overseas tonnes,"0.27 (31,537 vs 114,737 '000 t)",calculated,IMF PortWatch daily (summed Apr-Mar) vs BPS Table 3.2.4,Q9: where satellite and official disagree most
+Space,Cochin,2023-24,PortWatch est. trade tonnes / official overseas tonnes,"0.51 (12,147 vs 23,724 '000 t)",calculated,IMF PortWatch daily (summed Apr-Mar) vs BPS Table 3.2.4,Q9: where satellite and official disagree most
+Space,JNPA+MbPA,2023-24,PortWatch est. trade tonnes / official overseas tonnes,"1.17 (145,633 vs 124,392 '000 t)",calculated,IMF PortWatch daily (summed Apr-Mar) vs BPS Table 3.2.4,Q9: where satellite and official disagree most
+Space,SMP Kolkata,2023-24,PortWatch est. trade tonnes / official overseas tonnes,"0.36 (22,417 vs 62,402 '000 t)",calculated,IMF PortWatch daily (summed Apr-Mar) vs BPS Table 3.2.4,Q9: where satellite and official disagree most
+Competition,Mundra,2024-25,PortWatch port calls / est. trade tonnes / share of India's PortWatch trade tonnes,"3,875 calls / 68.2 MT / 9.0%",calculated,"PortWatch website export (Research/port vessel data), summed Apr-Mar","Q2: private Mundra vs major-port Deendayal, 60 km apart in the same gulf"
+Competition,Deendayal,2024-25,PortWatch port calls / est. trade tonnes / share of India's PortWatch trade tonnes,"2,040 calls / 41.5 MT / 5.5%",calculated,"PortWatch website export (Research/port vessel data), summed Apr-Mar","Q2: private Mundra vs major-port Deendayal, 60 km apart in the same gulf"
+Data quality,Visakhapatnam,2021-22,Same figure printed differently in two sources,69.03 MT (BPS) vs 69.30 MT (RIS DP-300 Table 1),data_quality,BPS FY2024-25 Table 3.2.2 p180; Research/DP-300 p6,likely digit swap in the secondary source: always cite the primary
+Data quality,Visakhapatnam,2024-25,Employment printed differently in the same edition,2272 (Table 3.2.12) vs 1841 (Table 2.1.31),data_quality,BPS FY2024-25 p211 vs p152,which headcount does DEA use? document the choice
+Data quality,Kolkata Dock,2024-25,Employment printed differently in the same edition,1320 (Table 3.2.12) vs 1268 (Table 2.1.31),data_quality,BPS FY2024-25 p211 vs p152,same issue: definitions (casual/DLB?) differ between tables
+Data quality,All ports,2022-23..2024-25,Per-tonne table labelled '(Rs. In crores)' but values are rupees per tonne,e.g. Deendayal 187.80,data_quality,BPS FY2024-25 Table 2.1.36 p156,unit labels in official tables can be wrong: sanity-check magnitudes
+Data quality,All ports,older editions,"Turnaround and pre-berthing times reported in DAYS in older editions, HOURS in newer; TRT definition revised to 'pilot boarding to de-boarding'",unit + definition break,data_quality,"PERF tables, BPS FY2010-11 vs FY2024-25",never join the series without converting units and flagging the definition change
+Data quality,Mumbai,Apr-Sep 2025-26,"Output per ship berth-day 152,877 t vs ~20,000 in prior years",152877,data_quality,MoPSW Update on Indian Ports Sector Apr-Sep 2025 Table 25,almost certainly an entry/unit error
+Data quality,Deendayal,2024-25,"dataful.in preview lists 'Port and Dock Charges, Revenue' twice (1467.93 and 370.79)",duplicate label,data_quality,dataful.in dataset 20784 preview,secondary copies introduce their own errors
+Operations,Paradip,2024-25,"Pre-berthing detention jumped 1.22 h -> 39.88 h, but port-account part only 1.42 h",39.88 h total / 1.42 h port a/c,reported,BPS FY2024-25 Table 2.1.24 p140,the delay is almost all non-port (cargo/shipper side)
+Finance,Chennai,2023-24,Chennai: per-tonne surplus negative,-36.81 Rs/t,reported,BPS FY2024-25 Table 2.1.36 p156,operating cost per tonne above income per tonne
+Finance,Kolkata Dock,2024-25,Kolkata Dock System: per-tonne surplus negative,-15.67 Rs/t,reported,BPS FY2024-25 Table 2.1.36 p156,a riverine port with costly dredging?
+Capacity,All ports,2024-25,"Capacity 1,680.74 MT vs traffic 854.86 MT",50.86% utilisation,reported,BPS FY2024-25 Table 2.1.30 p151 / Table 3.2.2,Q4: half the built capacity sits idle
+Capacity,Mumbai,2024-25,Mumbai: highest capacity utilisation (79.34%) but berth occupancy only ~35%,79.34% vs 35.1%,reported,BPS FY2024-25 Tables 2.1.30 / 2.1.26,two 'utilisation' measures telling opposite stories: definitions matter
+Finance,Mumbai,2024-25,Auditor: estate rentals recovered but unreconciled since 2017 (two CA firms failed to reconcile),"Rs 1,191.26 cr",reported,Mumbai Port annual accounts & audit report 2024-25 p89,accuracy of 'Advances' could not be ascertained by audit: a governance red flag
+Literature,Haldia,2005-14 vs 2015-19,DEA efficiency jumped +133% after 2014,0.168 -> 0.392,reported,Research/143141.pdf p6,what changed at Haldia?
+Literature,JNPA,2005-14 vs 2015-19,Only port whose DEA efficiency fell after 2014,0.540 -> 0.520,reported,Research/143141.pdf p6,the biggest container port didn't improve relative to peers?

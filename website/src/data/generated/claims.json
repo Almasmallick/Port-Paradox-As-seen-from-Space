@@ -1,0 +1,476 @@
+{
+ "A1-1": {
+  "claim": "Major-port cargo FY2010-11 (MT)",
+  "value": 570.1,
+  "period": "FY2010-11",
+  "source": "port_year_panel ALL"
+ },
+ "A1-2": {
+  "claim": "Major-port cargo FY2024-25 (MT)",
+  "value": 854.9,
+  "period": "FY2024-25",
+  "source": "port_year_panel ALL"
+ },
+ "A1-3": {
+  "claim": "CAGR 14y (%)",
+  "value": 2.94,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel ALL"
+ },
+ "A1-4": {
+  "claim": "CAGR pre-COVID 9y (%)",
+  "value": 2.39,
+  "period": "FY2010-11..FY2019-20",
+  "source": "port_year_panel ALL"
+ },
+ "A1-5": {
+  "claim": "CAGR recent 5y (%)",
+  "value": 3.93,
+  "period": "FY2019-20..FY2024-25",
+  "source": "port_year_panel ALL"
+ },
+ "A1-6": {
+  "claim": "Major share of all-India cargo FY2010-11 (%)",
+  "value": 64.4,
+  "period": "FY2010-11",
+  "source": "port_year_panel ALL/INDIA"
+ },
+ "A1-7": {
+  "claim": "Major share of all-India cargo FY2024-25 (%)",
+  "value": 53.5,
+  "period": "FY2024-25",
+  "source": "port_year_panel ALL/INDIA"
+ },
+ "A1-8": {
+  "claim": "Non-major CAGR (%)",
+  "value": 6.31,
+  "period": "FY2010-11..FY2024-25",
+  "source": "INDIA - ALL"
+ },
+ "A1-9": {
+  "claim": "Major share of all-India increase (%)",
+  "value": 40.0,
+  "period": "FY2010-11..FY2024-25",
+  "source": "INDIA, ALL"
+ },
+ "A1-10": {
+  "claim": "12-port cargo increase (MT)",
+  "value": 284.8,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel ports"
+ },
+ "A1-11": {
+  "claim": "Paradip + Deendayal share of increase (%)",
+  "value": 57.1,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel"
+ },
+ "A1-KPL": {
+  "claim": "KPL cargo CAGR 14y (%)",
+  "value": 11.16,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel"
+ },
+ "A1-PPA": {
+  "claim": "PPA cargo CAGR 14y (%)",
+  "value": 7.31,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel"
+ },
+ "A1-MoPA": {
+  "claim": "MoPA cargo CAGR 14y (%)",
+  "value": -7.0,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel"
+ },
+ "A1-ChPA": {
+  "claim": "ChPA cargo CAGR 14y (%)",
+  "value": -0.8,
+  "period": "FY2010-11..FY2024-25",
+  "source": "port_year_panel"
+ },
+ "A1-12": {
+  "claim": "Container cargo all major FY2024-25 (MT)",
+  "value": 193.52,
+  "period": "FY2024-25",
+  "source": "port_year_panel ALL"
+ },
+ "A2-1": {
+  "claim": "ALL TRT old def. start (h)",
+  "value": 127.0,
+  "period": "FY2010-11",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-2": {
+  "claim": "ALL TRT old def. end (h)",
+  "value": 65.5,
+  "period": "FY2018-19",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-3": {
+  "claim": "ALL TRT old-def trend (%/yr)",
+  "value": -7.2,
+  "period": "old def.",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-4": {
+  "claim": "ALL TRT revised start (h)",
+  "value": 50.9,
+  "period": "FY2019-20",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-5": {
+  "claim": "ALL TRT revised end (h)",
+  "value": 58.6,
+  "period": "FY2024-25",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-6": {
+  "claim": "DPA TRT revised start (h)",
+  "value": 61.0,
+  "period": "FY2019-20",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-7": {
+  "claim": "DPA TRT revised end (h)",
+  "value": 125.8,
+  "period": "FY2024-25",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-8": {
+  "claim": "JNPA TRT revised end (h)",
+  "value": 26.4,
+  "period": "FY2024-25",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-9": {
+  "claim": "PPA TRT revised end (h)",
+  "value": 44.9,
+  "period": "FY2024-25",
+  "source": "A2_TRT_period_change"
+ },
+ "A2-10": {
+  "claim": "ALL TRT step at definition break (%)",
+  "value": -22.3,
+  "period": "FY2018-19->FY2019-20",
+  "source": "port_year_panel ALL"
+ },
+ "A2-11": {
+  "claim": "ALL PBDT FY2024-25 (h)",
+  "value": 23.55,
+  "period": "FY2024-25",
+  "source": "port_year_panel ALL"
+ },
+ "A2-12": {
+  "claim": "DPA PBDT FY2024-25 (h)",
+  "value": 68.8,
+  "period": "FY2024-25",
+  "source": "port_year_panel DPA"
+ },
+ "A2-13": {
+  "claim": "ALL OSBD 2-yr avg FY2010-12 (t)",
+  "value": 9858.0,
+  "period": "FY2010-12",
+  "source": "port_year_panel ALL"
+ },
+ "A2-14": {
+  "claim": "ALL OSBD 2-yr avg FY2017-19 (t)",
+  "value": 21210.0,
+  "period": "FY2017-19",
+  "source": "port_year_panel ALL"
+ },
+ "B-1": {
+  "claim": "SUM12 operating income FY2010-11 nominal (Rs cr)",
+  "value": 7577.0,
+  "period": "FY2010-11",
+  "source": "B1_revenue_trends"
+ },
+ "B-2": {
+  "claim": "SUM12 operating income FY2024-25 (Rs cr)",
+  "value": 21243.0,
+  "period": "FY2024-25",
+  "source": "B1_revenue_trends"
+ },
+ "B-3": {
+  "claim": "SUM12 nominal income CAGR (%)",
+  "value": 7.6,
+  "period": "FY2010-11..FY2024-25",
+  "source": "B1_revenue_trends"
+ },
+ "B-4": {
+  "claim": "SUM12 real income CAGR (%)",
+  "value": 3.0,
+  "period": "FY2010-11..FY2024-25",
+  "source": "B1_revenue_trends"
+ },
+ "B-5": {
+  "claim": "SUM12 real revenue per tonne FY2010-11 (Rs)",
+  "value": 247.7,
+  "period": "FY2010-11",
+  "source": "B1_revenue_per_tonne"
+ },
+ "B-6": {
+  "claim": "SUM12 real revenue per tonne FY2024-25 (Rs)",
+  "value": 248.5,
+  "period": "FY2024-25",
+  "source": "B1_revenue_per_tonne"
+ },
+ "B-7": {
+  "claim": "SUM12 real opex per tonne FY2010-11 (Rs)",
+  "value": 160.0,
+  "period": "FY2010-11",
+  "source": "B3 + B1 deflator"
+ },
+ "B-8": {
+  "claim": "SUM12 real opex per tonne FY2024-25 (Rs)",
+  "value": 105.0,
+  "period": "FY2024-25",
+  "source": "B3 + B1 deflator"
+ },
+ "B-9": {
+  "claim": "SUM12 operating ratio 2-yr avg FY2010-12 (%)",
+  "value": 65.9,
+  "period": "FY2010-12",
+  "source": "B3_operating_ratio"
+ },
+ "B-10": {
+  "claim": "SUM12 operating ratio 2-yr avg FY2023-25 (%)",
+  "value": 42.6,
+  "period": "FY2023-25",
+  "source": "B3_operating_ratio"
+ },
+ "B-11": {
+  "claim": "Mumbai loss years (of 15)",
+  "value": 11.0,
+  "period": "FY2010-11..FY2024-25",
+  "source": "B4_surplus_and_profitability"
+ },
+ "C-1": {
+  "claim": "System utilisation FY2024-25 (%)",
+  "value": 50.9,
+  "period": "FY2024-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "C-2": {
+  "claim": "System headroom FY2024-25 (MT)",
+  "value": 826.0,
+  "period": "FY2024-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "C-MbPA": {
+  "claim": "MbPA utilisation 2-yr avg FY2023-25 (%)",
+  "value": 79.7,
+  "period": "FY2023-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "C-SMP": {
+  "claim": "SMP utilisation 2-yr avg FY2023-25 (%)",
+  "value": 70.1,
+  "period": "FY2023-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "C-JNPA": {
+  "claim": "JNPA utilisation 2-yr avg FY2023-25 (%)",
+  "value": 61.0,
+  "period": "FY2023-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "C-MoPA": {
+  "claim": "MoPA utilisation 2-yr avg FY2023-25 (%)",
+  "value": 30.6,
+  "period": "FY2023-25",
+  "source": "C1_capacity_vs_cargo_growth"
+ },
+ "D-1": {
+  "claim": "Official overseas cargo CAGR, 11 geographies (%)",
+  "value": 5.78,
+  "period": "FY2020-21..FY2024-25",
+  "source": "D2_cargo_growth_agreement"
+ },
+ "D-2": {
+  "claim": "PortWatch trade CAGR, 11 geographies (%)",
+  "value": 5.84,
+  "period": "FY2020-21..FY2024-25",
+  "source": "D2_cargo_growth_agreement"
+ },
+ "D-3": {
+  "claim": "DPA PortWatch/official ratio (mean)",
+  "value": 0.315,
+  "period": "FY2020-21..FY2024-25",
+  "source": "D2_cargo_growth_agreement"
+ },
+ "D-4": {
+  "claim": "Paradip coastal share of FY2020-25 increase (%)",
+  "value": 92.0,
+  "period": "FY2020-21..FY2024-25",
+  "source": "port_year_panel PPA"
+ },
+ "E-1": {
+  "claim": "FY2029-30 central (MT)",
+  "value": 946.2,
+  "period": "FY2029-30",
+  "source": "E3_aggregate_cargo_forecast"
+ },
+ "E-2": {
+  "claim": "FY2029-30 80% low (MT)",
+  "value": 884.0,
+  "period": "FY2029-30",
+  "source": "E3_aggregate_cargo_forecast"
+ },
+ "E-3": {
+  "claim": "FY2029-30 80% high (MT)",
+  "value": 1091.0,
+  "period": "FY2029-30",
+  "source": "E3_aggregate_cargo_forecast"
+ },
+ "E-4": {
+  "claim": "Forecast CAGR FY2024-25..FY2029-30 (%)",
+  "value": 2.05,
+  "period": "FY2024-25..FY2029-30",
+  "source": "E3 + panel"
+ },
+ "E-MbPAc": {
+  "claim": "MbPA projected utilisation FY2029-30 central (%)",
+  "value": 79.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-MbPAh": {
+  "claim": "MbPA projected utilisation FY2029-30 80% high (%)",
+  "value": 104.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-JNPAc": {
+  "claim": "JNPA projected utilisation FY2029-30 central (%)",
+  "value": 70.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-JNPAh": {
+  "claim": "JNPA projected utilisation FY2029-30 80% high (%)",
+  "value": 100.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-SMPc": {
+  "claim": "SMP projected utilisation FY2029-30 central (%)",
+  "value": 69.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-SMPh": {
+  "claim": "SMP projected utilisation FY2029-30 80% high (%)",
+  "value": 83.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-KPLc": {
+  "claim": "KPL projected utilisation FY2029-30 central (%)",
+  "value": 64.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-KPLh": {
+  "claim": "KPL projected utilisation FY2029-30 80% high (%)",
+  "value": 105.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-PPAc": {
+  "claim": "PPA projected utilisation FY2029-30 central (%)",
+  "value": 63.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-PPAh": {
+  "claim": "PPA projected utilisation FY2029-30 80% high (%)",
+  "value": 71.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "E-5": {
+  "claim": "System projected utilisation FY2029-30 (%)",
+  "value": 56.0,
+  "period": "FY2029-30",
+  "source": "E5_capacity_adequacy"
+ },
+ "F-1": {
+  "claim": "Plan vs actual gap (MT)",
+  "value": 740.2,
+  "period": "plan FY2025-26 vs actual FY2024-25",
+  "source": "S03 p36; panel ALL"
+ },
+ "F-2": {
+  "claim": "Major share FY2007-08 (%)",
+  "value": 70.24,
+  "period": "FY2007-08",
+  "source": "S03 p2"
+ },
+ "F-3": {
+  "claim": "Constant-share counterfactual (MT)",
+  "value": 1121.9,
+  "period": "FY2024-25",
+  "source": "calculated"
+ },
+ "F-4": {
+  "claim": "Share-shift component (%)",
+  "value": 36.0,
+  "period": null,
+  "source": "calculated"
+ },
+ "F-5": {
+  "claim": "Slower-growth component (%)",
+  "value": 64.0,
+  "period": null,
+  "source": "calculated"
+ },
+ "F-6": {
+  "claim": "Plan implied CAGR (%)",
+  "value": 6.43,
+  "period": "FY2007-08..FY2025-26",
+  "source": "calculated"
+ },
+ "F-7": {
+  "claim": "Actual major CAGR since FY2007-08 (%)",
+  "value": 2.98,
+  "period": "FY2007-08..FY2024-25",
+  "source": "calculated"
+ },
+ "F-8": {
+  "claim": "Actual all-India CAGR since FY2007-08 (%)",
+  "value": 4.64,
+  "period": "FY2007-08..FY2024-25",
+  "source": "calculated"
+ },
+ "F-9": {
+  "claim": "All-India cargo FY2024-25 (MT)",
+  "value": 1597.27,
+  "period": "FY2024-25",
+  "source": "port_year_panel INDIA"
+ },
+ "F-10": {
+  "claim": "Mumbai deficit before tax = op. surplus + F&M income - F&M expenditure (Rs cr)",
+  "value": -1031.73,
+  "period": "FY2024-25",
+  "source": "F2_mumbai_fy2025_bridge"
+ },
+ "F-11": {
+  "claim": "Retirement charges / operating surplus (x)",
+  "value": 1.83,
+  "period": "FY2024-25",
+  "source": "F2_mumbai_fy2025_bridge"
+ },
+ "F-12": {
+  "claim": "Pension + gratuity charges (Rs cr)",
+  "value": 2493.71,
+  "period": "FY2024-25",
+  "source": "F2_mumbai_fy2025_bridge"
+ },
+ "F-13": {
+  "claim": "Schedule XII components sum to total (Rs cr)",
+  "value": 2761.29,
+  "period": "FY2024-25",
+  "source": "F2_mumbai_fy2025_bridge"
+ }
+}

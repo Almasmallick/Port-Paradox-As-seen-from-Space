@@ -1,0 +1,386 @@
+{
+ "DPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Strong cargo and financial performance",
+    "evidence": "cargo 4.4%/yr; real income 8.4%/yr; real opex 2.5%/yr; real rev/t +3.8%/yr; op ratio 79->38% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 4.1%/yr; real income 5.7%/yr; real opex 2.6%/yr; real rev/t +1.5%/yr; op ratio 43->38% (no consistent trend); surplus improving"
+   }
+  ],
+  "capacity": "High growth, adequate capacity",
+  "outlook": "Strong growth outlook, adequate apparent capacity",
+  "risk": "turnaround time deteriorating since FY2019-20 (A2)",
+  "portwatch_confidence": "partial support"
+ },
+ "MbPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 1.6%/yr; real income 2.3%/yr; real opex -1.9%/yr; real rev/t +0.7%/yr; op ratio 81->45% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 2.5%/yr; real income 3.6%/yr; real opex -5.9%/yr; real rev/t +1.1%/yr; op ratio 69->45% (improving); surplus improving"
+   }
+  ],
+  "capacity": "Mixed or insufficient evidence",
+  "outlook": "Moderate growth, potential capacity pressure",
+  "risk": "projected 79% of stated capacity by FY2029-30 (high case 104%); high case exceeds stated capacity",
+  "portwatch_confidence": "supports official trend"
+ },
+ "JNPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Weak growth",
+    "verdict": "improving",
+    "classification": "Weak growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 2.6%/yr; real income 3.2%/yr; real opex 2.2%/yr; real rev/t +0.6%/yr; op ratio 41->35% (no consistent trend); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 6.1%/yr; real income 6.7%/yr; real opex 0.8%/yr; real rev/t +0.6%/yr; op ratio 49->35% (no consistent trend); surplus no consistent trend"
+   }
+  ],
+  "capacity": "High growth, capacity pressure",
+  "outlook": "Strong growth outlook, potential capacity pressure",
+  "risk": "projected 70% of stated capacity by FY2029-30 (high case 100%); high case exceeds stated capacity",
+  "portwatch_confidence": "supports official trend"
+ },
+ "MoPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Weak growth",
+    "verdict": "improving",
+    "classification": "Weak growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo -7.0%/yr; real income -1.7%/yr; real opex -2.8%/yr; real rev/t +5.7%/yr; op ratio 69->54% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 2.5%/yr; real income 0.3%/yr; real opex -0.2%/yr; real rev/t -2.1%/yr; op ratio 57->54% (no consistent trend); surplus no consistent trend"
+   }
+  ],
+  "capacity": "Weak productivity despite available capacity",
+  "outlook": "Forecast uncertainty too high for classification",
+  "risk": "45 MT apparent headroom: growth depends on attracting new cargo; satellite signal diverges from official cargo (D)",
+  "portwatch_confidence": "divergent: lower confidence"
+ },
+ "NMPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 2.7%/yr; real income 3.4%/yr; real opex -0.8%/yr; real rev/t +0.7%/yr; op ratio 57->34% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 3.3%/yr; real income 5.4%/yr; real opex -1.7%/yr; real rev/t +2.0%/yr; op ratio 46->34% (improving); surplus improving"
+   }
+  ],
+  "capacity": "Low growth, underutilised capacity",
+  "outlook": "Moderate growth, substantial apparent headroom",
+  "risk": "no flags",
+  "portwatch_confidence": "supports official trend"
+ },
+ "CoPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Strong cargo and financial performance",
+    "evidence": "cargo 5.5%/yr; real income 4.5%/yr; real opex -1.4%/yr; real rev/t -1.0%/yr; op ratio 96->45% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 2.1%/yr; real income 3.3%/yr; real opex -0.9%/yr; real rev/t +1.2%/yr; op ratio 53->45% (no consistent trend); surplus no consistent trend"
+   }
+  ],
+  "capacity": "Mixed or insufficient evidence",
+  "outlook": "Strong growth outlook, adequate apparent capacity",
+  "risk": "post-COVID level shift (below pre-COVID path)",
+  "portwatch_confidence": "partial support"
+ },
+ "VOCPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Strong cargo and financial performance",
+    "evidence": "cargo 3.5%/yr; real income 5.4%/yr; real opex 1.8%/yr; real rev/t +1.8%/yr; op ratio 55->29% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 2.9%/yr; real income 7.0%/yr; real opex -1.9%/yr; real rev/t +3.9%/yr; op ratio 43->29% (improving); surplus improving"
+   }
+  ],
+  "capacity": "Weak productivity despite available capacity",
+  "outlook": "Weak growth, underutilised capacity",
+  "risk": "82 MT apparent headroom: growth depends on attracting new cargo; turnaround time deteriorating since FY2019-20 (A2); post-COVID level shift (below pre-COVID path)",
+  "portwatch_confidence": "supports official trend"
+ },
+ "ChPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Weak growth",
+    "verdict": "improving",
+    "classification": "Weak growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo -0.8%/yr; real income -1.1%/yr; real opex -3.3%/yr; real rev/t -0.3%/yr; op ratio 87->62% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 3.3%/yr; real income 2.3%/yr; real opex -1.2%/yr; real rev/t -0.9%/yr; op ratio 72->62% (improving); surplus improving"
+   }
+  ],
+  "capacity": "Weak productivity despite available capacity",
+  "outlook": "Moderate growth, substantial apparent headroom",
+  "risk": "satellite signal diverges from official cargo (D); post-COVID level shift (above pre-COVID path)",
+  "portwatch_confidence": "divergent: lower confidence"
+ },
+ "KPL": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Cargo growth with cost pressure",
+    "evidence": "cargo 11.2%/yr; real income 9.7%/yr; real opex 11.5%/yr; real rev/t -1.3%/yr; op ratio 19->24% (deteriorating); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 8.8%/yr; real income 5.5%/yr; real opex 3.5%/yr; real rev/t -3.0%/yr; op ratio 33->24% (no consistent trend); surplus improving"
+   }
+  ],
+  "capacity": "High growth, adequate capacity",
+  "outlook": "Strong growth outlook, potential capacity pressure",
+  "risk": "projected 64% of stated capacity by FY2029-30 (high case 105%); high case exceeds stated capacity; post-COVID level shift (below pre-COVID path)",
+  "portwatch_confidence": "partial support"
+ },
+ "VPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "mixed",
+    "classification": "Mixed or insufficient evidence"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 1.4%/yr; real income 3.1%/yr; real opex 0.3%/yr; real rev/t +1.7%/yr; op ratio 58->38% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Revenue productivity improvement",
+    "evidence": "cargo 2.6%/yr; real income 4.0%/yr; real opex -0.8%/yr; real rev/t +1.4%/yr; op ratio 46->38% (no consistent trend); surplus improving"
+   }
+  ],
+  "capacity": "Mixed or insufficient evidence",
+  "outlook": "Moderate growth, substantial apparent headroom",
+  "risk": "satellite signal diverges from official cargo (D)",
+  "portwatch_confidence": "divergent: lower confidence"
+ },
+ "PPA": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Strong cargo and financial performance",
+    "evidence": "cargo 7.3%/yr; real income 4.6%/yr; real opex 1.1%/yr; real rev/t -2.6%/yr; op ratio 60->35% (improving); surplus improving"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Strong cargo and financial performance",
+    "evidence": "cargo 5.9%/yr; real income 4.8%/yr; real opex 0.5%/yr; real rev/t -1.0%/yr; op ratio 42->35% (improving); surplus improving"
+   }
+  ],
+  "capacity": "High growth, adequate capacity",
+  "outlook": "Strong growth outlook, potential capacity pressure",
+  "risk": "projected 63% of stated capacity by FY2029-30 (high case 71%); growth mostly coastal, not verifiable from space (D); post-COVID level shift (below pre-COVID path)",
+  "portwatch_confidence": "not informative: growth mainly coastal"
+ },
+ "SMP": {
+  "operations": [
+   {
+    "window": "long-run FY2010-11..FY2018-19",
+    "growth": "Growth",
+    "verdict": "improving",
+    "classification": "Growth with improving operational performance"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "growth": "Weak growth",
+    "verdict": "improving",
+    "classification": "Weak growth with improving operational performance"
+   }
+  ],
+  "finance": [
+   {
+    "window": "full FY2010-11..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo 2.1%/yr; real income -0.8%/yr; real opex -0.5%/yr; real rev/t -2.9%/yr; op ratio 72->69% (no consistent trend); surplus no consistent trend"
+   },
+   {
+    "window": "recent FY2019-20..FY2024-25",
+    "category": "Mixed or insufficient evidence",
+    "evidence": "cargo -0.0%/yr; real income -2.6%/yr; real opex -1.3%/yr; real rev/t -2.6%/yr; op ratio 68->69% (no consistent trend); surplus no consistent trend"
+   }
+  ],
+  "capacity": "Strong productivity, limited capacity",
+  "outlook": "Moderate growth, potential capacity pressure",
+  "risk": "projected 69% of stated capacity by FY2029-30 (high case 83%); satellite signal diverges from official cargo (D); post-COVID level shift (below pre-COVID path)",
+  "portwatch_confidence": "divergent: lower confidence"
+ }
+}

@@ -1,0 +1,387 @@
+[
+ {
+  "geography": "DPA",
+  "fy": "FY2020-21",
+  "official_mt": 102.41,
+  "portwatch_mt": 41.3091,
+  "ratio": 0.4034
+ },
+ {
+  "geography": "DPA",
+  "fy": "FY2021-22",
+  "official_mt": 111.08,
+  "portwatch_mt": 31.7472,
+  "ratio": 0.2858
+ },
+ {
+  "geography": "DPA",
+  "fy": "FY2022-23",
+  "official_mt": 122.24,
+  "portwatch_mt": 36.9443,
+  "ratio": 0.3022
+ },
+ {
+  "geography": "DPA",
+  "fy": "FY2023-24",
+  "official_mt": 114.74,
+  "portwatch_mt": 31.5374,
+  "ratio": 0.2749
+ },
+ {
+  "geography": "DPA",
+  "fy": "FY2024-25",
+  "official_mt": 134.41,
+  "portwatch_mt": 41.5298,
+  "ratio": 0.309
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "fy": "FY2020-21",
+  "official_mt": 89.68,
+  "portwatch_mt": 98.0355,
+  "ratio": 1.0932
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "fy": "FY2021-22",
+  "official_mt": 107.67,
+  "portwatch_mt": 124.8519,
+  "ratio": 1.1596
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "fy": "FY2022-23",
+  "official_mt": 119.89,
+  "portwatch_mt": 136.9983,
+  "ratio": 1.1427
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "fy": "FY2023-24",
+  "official_mt": 124.4,
+  "portwatch_mt": 145.6327,
+  "ratio": 1.1707
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "fy": "FY2024-25",
+  "official_mt": 131.52,
+  "portwatch_mt": 153.089,
+  "ratio": 1.164
+ },
+ {
+  "geography": "MoPA",
+  "fy": "FY2020-21",
+  "official_mt": 20.58,
+  "portwatch_mt": 12.0936,
+  "ratio": 0.5876
+ },
+ {
+  "geography": "MoPA",
+  "fy": "FY2021-22",
+  "official_mt": 16.34,
+  "portwatch_mt": 12.2011,
+  "ratio": 0.7467
+ },
+ {
+  "geography": "MoPA",
+  "fy": "FY2022-23",
+  "official_mt": 15.6,
+  "portwatch_mt": 11.8452,
+  "ratio": 0.7593
+ },
+ {
+  "geography": "MoPA",
+  "fy": "FY2023-24",
+  "official_mt": 16.73,
+  "portwatch_mt": 13.562,
+  "ratio": 0.8106
+ },
+ {
+  "geography": "MoPA",
+  "fy": "FY2024-25",
+  "official_mt": 13.73,
+  "portwatch_mt": 13.9659,
+  "ratio": 1.0172
+ },
+ {
+  "geography": "NMPA",
+  "fy": "FY2020-21",
+  "official_mt": 25.83,
+  "portwatch_mt": 18.1772,
+  "ratio": 0.7037
+ },
+ {
+  "geography": "NMPA",
+  "fy": "FY2021-22",
+  "official_mt": 29.41,
+  "portwatch_mt": 28.1318,
+  "ratio": 0.9565
+ },
+ {
+  "geography": "NMPA",
+  "fy": "FY2022-23",
+  "official_mt": 32.34,
+  "portwatch_mt": 30.3354,
+  "ratio": 0.938
+ },
+ {
+  "geography": "NMPA",
+  "fy": "FY2023-24",
+  "official_mt": 34.79,
+  "portwatch_mt": 36.3516,
+  "ratio": 1.0449
+ },
+ {
+  "geography": "NMPA",
+  "fy": "FY2024-25",
+  "official_mt": 37.28,
+  "portwatch_mt": 27.9002,
+  "ratio": 0.7484
+ },
+ {
+  "geography": "CoPA",
+  "fy": "FY2020-21",
+  "official_mt": 20.4,
+  "portwatch_mt": 6.8857,
+  "ratio": 0.3375
+ },
+ {
+  "geography": "CoPA",
+  "fy": "FY2021-22",
+  "official_mt": 22.71,
+  "portwatch_mt": 10.5865,
+  "ratio": 0.4662
+ },
+ {
+  "geography": "CoPA",
+  "fy": "FY2022-23",
+  "official_mt": 23.15,
+  "portwatch_mt": 10.9904,
+  "ratio": 0.4747
+ },
+ {
+  "geography": "CoPA",
+  "fy": "FY2023-24",
+  "official_mt": 23.72,
+  "portwatch_mt": 12.1471,
+  "ratio": 0.5121
+ },
+ {
+  "geography": "CoPA",
+  "fy": "FY2024-25",
+  "official_mt": 25.2,
+  "portwatch_mt": 12.66,
+  "ratio": 0.5024
+ },
+ {
+  "geography": "VOCPA",
+  "fy": "FY2020-21",
+  "official_mt": 21.14,
+  "portwatch_mt": 16.0949,
+  "ratio": 0.7614
+ },
+ {
+  "geography": "VOCPA",
+  "fy": "FY2021-22",
+  "official_mt": 23.56,
+  "portwatch_mt": 16.5968,
+  "ratio": 0.7044
+ },
+ {
+  "geography": "VOCPA",
+  "fy": "FY2022-23",
+  "official_mt": 25.47,
+  "portwatch_mt": 22.4187,
+  "ratio": 0.8802
+ },
+ {
+  "geography": "VOCPA",
+  "fy": "FY2023-24",
+  "official_mt": 28.8,
+  "portwatch_mt": 24.4897,
+  "ratio": 0.8503
+ },
+ {
+  "geography": "VOCPA",
+  "fy": "FY2024-25",
+  "official_mt": 29.74,
+  "portwatch_mt": 23.0275,
+  "ratio": 0.7743
+ },
+ {
+  "geography": "ChPA",
+  "fy": "FY2020-21",
+  "official_mt": 37.96,
+  "portwatch_mt": 20.8626,
+  "ratio": 0.5496
+ },
+ {
+  "geography": "ChPA",
+  "fy": "FY2021-22",
+  "official_mt": 41.39,
+  "portwatch_mt": 20.791,
+  "ratio": 0.5023
+ },
+ {
+  "geography": "ChPA",
+  "fy": "FY2022-23",
+  "official_mt": 43.03,
+  "portwatch_mt": 23.2844,
+  "ratio": 0.5411
+ },
+ {
+  "geography": "ChPA",
+  "fy": "FY2023-24",
+  "official_mt": 46.04,
+  "portwatch_mt": 24.1863,
+  "ratio": 0.5253
+ },
+ {
+  "geography": "ChPA",
+  "fy": "FY2024-25",
+  "official_mt": 48.82,
+  "portwatch_mt": 23.2322,
+  "ratio": 0.4759
+ },
+ {
+  "geography": "KPL",
+  "fy": "FY2020-21",
+  "official_mt": 14.7,
+  "portwatch_mt": 20.8682,
+  "ratio": 1.4196
+ },
+ {
+  "geography": "KPL",
+  "fy": "FY2021-22",
+  "official_mt": 22.5,
+  "portwatch_mt": 25.7538,
+  "ratio": 1.1446
+ },
+ {
+  "geography": "KPL",
+  "fy": "FY2022-23",
+  "official_mt": 26.01,
+  "portwatch_mt": 25.8325,
+  "ratio": 0.9932
+ },
+ {
+  "geography": "KPL",
+  "fy": "FY2023-24",
+  "official_mt": 27.71,
+  "portwatch_mt": 28.4663,
+  "ratio": 1.0273
+ },
+ {
+  "geography": "KPL",
+  "fy": "FY2024-25",
+  "official_mt": 28.71,
+  "portwatch_mt": 29.8417,
+  "ratio": 1.0394
+ },
+ {
+  "geography": "VPA",
+  "fy": "FY2020-21",
+  "official_mt": 52.99,
+  "portwatch_mt": 74.8574,
+  "ratio": 1.4127
+ },
+ {
+  "geography": "VPA",
+  "fy": "FY2021-22",
+  "official_mt": 47.76,
+  "portwatch_mt": 75.9227,
+  "ratio": 1.5897
+ },
+ {
+  "geography": "VPA",
+  "fy": "FY2022-23",
+  "official_mt": 54.6,
+  "portwatch_mt": 83.8112,
+  "ratio": 1.535
+ },
+ {
+  "geography": "VPA",
+  "fy": "FY2023-24",
+  "official_mt": 62.88,
+  "portwatch_mt": 62.7976,
+  "ratio": 0.9987
+ },
+ {
+  "geography": "VPA",
+  "fy": "FY2024-25",
+  "official_mt": 63.19,
+  "portwatch_mt": 63.4152,
+  "ratio": 1.0036
+ },
+ {
+  "geography": "PPA",
+  "fy": "FY2020-21",
+  "official_mt": 83.92,
+  "portwatch_mt": 50.1464,
+  "ratio": 0.5975
+ },
+ {
+  "geography": "PPA",
+  "fy": "FY2021-22",
+  "official_mt": 73.93,
+  "portwatch_mt": 64.1294,
+  "ratio": 0.8674
+ },
+ {
+  "geography": "PPA",
+  "fy": "FY2022-23",
+  "official_mt": 76.94,
+  "portwatch_mt": 72.7229,
+  "ratio": 0.9452
+ },
+ {
+  "geography": "PPA",
+  "fy": "FY2023-24",
+  "official_mt": 86.19,
+  "portwatch_mt": 53.7948,
+  "ratio": 0.6241
+ },
+ {
+  "geography": "PPA",
+  "fy": "FY2024-25",
+  "official_mt": 86.69,
+  "portwatch_mt": 63.4155,
+  "ratio": 0.7315
+ },
+ {
+  "geography": "SMP",
+  "fy": "FY2020-21",
+  "official_mt": 55.72,
+  "portwatch_mt": 24.3719,
+  "ratio": 0.4374
+ },
+ {
+  "geography": "SMP",
+  "fy": "FY2021-22",
+  "official_mt": 52.37,
+  "portwatch_mt": 21.1173,
+  "ratio": 0.4032
+ },
+ {
+  "geography": "SMP",
+  "fy": "FY2022-23",
+  "official_mt": 60.32,
+  "portwatch_mt": 19.8319,
+  "ratio": 0.3288
+ },
+ {
+  "geography": "SMP",
+  "fy": "FY2023-24",
+  "official_mt": 62.4,
+  "portwatch_mt": 22.4173,
+  "ratio": 0.3593
+ },
+ {
+  "geography": "SMP",
+  "fy": "FY2024-25",
+  "official_mt": 58.43,
+  "portwatch_mt": 29.4849,
+  "ratio": 0.5046
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "the-port-paradox-website",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "data": "node scripts/run-data.mjs",
+    "map": "node scripts/build_map.mjs",
+    "check:public": "node scripts/check-public.mjs",
+    "check:home": "node --experimental-strip-types --no-warnings scripts/check-home-data.mjs",
+    "build": "node scripts/check-public.mjs && tsc -b && vite build && node scripts/check-public.mjs dist && node scripts/make-sitemap.mjs",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "generated": "2026-12-01",
+ "generator": "website/scripts/build_data.py",
+ "claims_verified": 79,
+ "export_cross_checks": [
+  "A1-1",
+  "A1-2",
+  "A2-11",
+  "A2-12",
+  "F-9"
+ ],
+ "inputs_sha256": {
+  "deliverables/report/source/audit_claims.py": "56514eb3fdc91c5f9b724a303a2b69f4756d31232fabc98f92db99f07583abf5",
+  "deliverables/report/source/claim_checks.csv": "cfba6311c316f9494c0d5d595bf52b9bc1e7ddf06a3d5861fa75ca0afce84d24",
+  "outputs/tables/port_year_panel.csv": "7fd3b294ad610c4083e8dd4b1967a09dd50e90f047dfbc765f13bb60a50118f3",
+  "excel/PortParadox_CLEAN_v4.xlsx": "ec85e1969c84cfb04fe245f53f1247cc4c35856bd16934e8b212268f68a3bc9d",
+  "data/raw/portwatch/ports_database.csv": "59e74cdcaaa0e2f14515b73d0b7224fc060984a5a020133326ee138f714022f6",
+  "outputs/tables/commodity_long.csv": "7c3ae2e3f1de8ddef6710a6cacd8a74e53bd8f839da85cd4d139a34a406a91d0",
+  "outputs/tables/A2_operational_summary.csv": "eae22320b8d2445d317c8f8aecd80bb42db9ce47d550c2992ae42fb50eeae924",
+  "outputs/tables/B1_revenue_per_tonne.csv": "bb8ff5769de05b2eff0d85f463e434e4b00c857e2f7f9f9e9e8303c6f7a2e87a",
+  "outputs/tables/B1_revenue_trends.csv": "1ab3a4e8f1fb034bd80fe4256459c72fffd25f30158f7b8bc477da516be5a6fc",
+  "outputs/tables/B3_operating_ratio.csv": "f9d584b7eb92d1fe6e6877f8a1f18a858bc78efa14698820652947921fb2b3f9",
+  "outputs/tables/C1_capacity_utilisation.csv": "7d00a1d1c936ea2ca0a30b1dd606846df37cc445640a519bc97c36f00ee51855",
+  "outputs/tables/D2_overseas_cargo_comparison.csv": "15accdd151ec5bcc54f3c184396f247842d1acfc3e83909c05204fb03f24831e",
+  "outputs/tables/D2_cargo_growth_agreement.csv": "42c7be09f881793004ce399180f2d11fc44fe93533ab73a9e928ebc462035a27",
+  "outputs/tables/E3_aggregate_cargo_forecast.csv": "d93a8ba3bb27e5f1abf6114ec6efca45bfd2a9792cf816c55c65878face6c754",
+  "outputs/tables/E3_port_cargo_forecasts.csv": "06c865266b96a8e0e651410bd4e1ea5963af7a75dd6adb2cf243596fefd8ca5c",
+  "outputs/tables/E5_capacity_adequacy.csv": "fd31dd6270954163a193cca21369fbc3dbf6957de88bee0f3e0008a723b303c2",
+  "outputs/tables/E6_integrated_port_outlook.csv": "b04a365b21ae6bda49d0ca056c381b3a54317995a846279d86d44b04f7923699",
+  "outputs/tables/A2_growth_efficiency_comparison.csv": "88ed63b3a9f00664dbdc6a2af403a42f4da2e4a350cd38b096d48a5c3e61e60c",
+  "outputs/tables/B6_financial_summary.csv": "782f24d2e350f5ae81b66ae992504b68468eef24e65ec713bda5e1e240021594",
+  "outputs/tables/C5_capacity_productivity_summary.csv": "4b742fb5733b05c611a18667c93e53887789d0d26a0546b82643f90c31a0b42e",
+  "outputs/tables/F2_mumbai_fy2025_bridge.csv": "04e0efbff4cd9be1a75473e1058df6752dfd3e903607a7afe703a0b4bd88e1b2",
+  "docs/future_readiness/FR_PORT_EVIDENCE_MATRIX.csv": "49e6675e1e50f1667d43722141ca19c94feafc71f58714429039cff93941fcc9",
+  "docs/future_readiness/FR_SOURCE_REGISTER.csv": "5276f8fac3d878515b7ce564b0661e95e586bb50e68857dcb85963b920d8b343"
+ },
+ "attribution": {
+  "MoPSW": "Ministry of Ports, Shipping and Waterways, Basic Port Statistics of India, FY2010-11 to FY2024-25",
+  "NGA": "Mumbai and JNPA positions: NGA World Port Index (Pub. 150), US National Geospatial-Intelligence Agency.",
+  "IMF PortWatch": "Source: IMF PortWatch (portwatch.imf.org). Port coordinates as published; activity figures are author calculations (aggregated, materially transformed)."
+ }
+}

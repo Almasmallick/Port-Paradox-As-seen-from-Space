@@ -1,0 +1,211 @@
+[
+ {
+  "code": "DPA",
+  "name": "Deendayal (Kandla)",
+  "former_name": "Kandla Port Trust",
+  "state": "Gujarat",
+  "coast": "West",
+  "portwatch_id": "port540",
+  "portwatch_note": "1:1 - offshore oil terminals (Vadinar) may sit outside the PortWatch polygon",
+  "cargo_fy2024_25_mt": 150.16,
+  "location": {
+   "lat": 23.0091192,
+   "lon": 70.21565487
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "MbPA",
+  "name": "Mumbai",
+  "former_name": "Mumbai Port Trust (Bombay)",
+  "state": "Maharashtra",
+  "coast": "West",
+  "portwatch_id": "port776",
+  "portwatch_note": "MANY:1 - see JNPA",
+  "cargo_fy2024_25_mt": 68.63,
+  "location": {
+   "lat": 18.9667,
+   "lon": 72.8167
+  },
+  "location_source": "NGA World Port Index (Pub. 150), Mumbai (Bombay), 18°58'N 72°49'E",
+  "components": []
+ },
+ {
+  "code": "JNPA",
+  "name": "Jawaharlal Nehru",
+  "former_name": "JNPT, Nhava Sheva",
+  "state": "Maharashtra",
+  "coast": "West",
+  "portwatch_id": "port776",
+  "portwatch_note": "MANY:1 - PortWatch merges Mumbai + JNPA; sum official MbPA+JNPA before comparing",
+  "cargo_fy2024_25_mt": 92.12,
+  "location": {
+   "lat": 18.95,
+   "lon": 72.95
+  },
+  "location_source": "NGA World Port Index (Pub. 150), Jawaharlal Nehru (Nhava Sheva), 18°57'N 72°57'E",
+  "components": []
+ },
+ {
+  "code": "MoPA",
+  "name": "Mormugao",
+  "former_name": "Mormugao Port Trust",
+  "state": "Goa",
+  "coast": "West",
+  "portwatch_id": "port709",
+  "portwatch_note": "1:1",
+  "cargo_fy2024_25_mt": 18.13,
+  "location": {
+   "lat": 15.40731887,
+   "lon": 73.80153102
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "NMPA",
+  "name": "New Mangalore",
+  "former_name": "New Mangalore Port Trust",
+  "state": "Karnataka",
+  "coast": "West",
+  "portwatch_id": "port811",
+  "portwatch_note": "1:1",
+  "cargo_fy2024_25_mt": 46.01,
+  "location": {
+   "lat": 12.93776393,
+   "lon": 74.81887955
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "CoPA",
+  "name": "Cochin",
+  "former_name": "Cochin Port Trust (Kochi)",
+  "state": "Kerala",
+  "coast": "West",
+  "portwatch_id": "port583",
+  "portwatch_note": "1:1 - Vizhinjam (port2150) is a separate non-major port",
+  "cargo_fy2024_25_mt": 37.75,
+  "location": {
+   "lat": 9.969351911,
+   "lon": 76.25922208
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "VOCPA",
+  "name": "V.O. Chidambaranar (Tuticorin)",
+  "former_name": "Tuticorin Port Trust",
+  "state": "Tamil Nadu",
+  "coast": "East",
+  "portwatch_id": "port1331",
+  "portwatch_note": "1:1",
+  "cargo_fy2024_25_mt": 41.72,
+  "location": {
+   "lat": 8.765928225,
+   "lon": 78.18889725
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "ChPA",
+  "name": "Chennai",
+  "former_name": "Chennai Port Trust (Madras)",
+  "state": "Tamil Nadu",
+  "coast": "East",
+  "portwatch_id": "port235",
+  "portwatch_note": "1:1",
+  "cargo_fy2024_25_mt": 54.96,
+  "location": {
+   "lat": 13.10046724,
+   "lon": 80.29425074
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "KPL",
+  "name": "Kamarajar (Ennore)",
+  "former_name": "Ennore Port Ltd (a company, not a port trust)",
+  "state": "Tamil Nadu",
+  "coast": "East",
+  "portwatch_id": "port534",
+  "portwatch_note": "1:1 - Kattupalli (port2038; private) is adjacent and separate",
+  "cargo_fy2024_25_mt": 48.41,
+  "location": {
+   "lat": 13.27933099,
+   "lon": 80.33854581
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "VPA",
+  "name": "Visakhapatnam",
+  "former_name": "Visakhapatnam Port Trust (Vizag)",
+  "state": "Andhra Pradesh",
+  "coast": "East",
+  "portwatch_id": "port1367",
+  "portwatch_note": "1:1 - check whether PortWatch polygon also covers Gangavaram (private) next door",
+  "cargo_fy2024_25_mt": 82.62,
+  "location": {
+   "lat": 17.65545047,
+   "lon": 83.23140922
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "PPA",
+  "name": "Paradip",
+  "former_name": "Paradip Port Trust",
+  "state": "Odisha",
+  "coast": "East",
+  "portwatch_id": "port883",
+  "portwatch_note": "1:1",
+  "cargo_fy2024_25_mt": 150.41,
+  "location": {
+   "lat": 20.28045307,
+   "lon": 86.64892168
+  },
+  "location_source": "IMF PortWatch ports database",
+  "components": []
+ },
+ {
+  "code": "SMP",
+  "name": "Syama Prasad Mookerjee (Kolkata)",
+  "former_name": "Kolkata Port Trust (Calcutta)",
+  "state": "West Bengal",
+  "coast": "East",
+  "portwatch_id": "port207 + port442",
+  "portwatch_note": "sum KDS + HDC PortWatch ports",
+  "cargo_fy2024_25_mt": 63.95,
+  "location": {
+   "lat": 22.53574401,
+   "lon": 88.29958111
+  },
+  "location_source": "IMF PortWatch (Kolkata Dock System)",
+  "components": [
+   {
+    "code": "KDS",
+    "name": "Kolkata Dock System",
+    "location": {
+     "lat": 22.53574401,
+     "lon": 88.29958111
+    }
+   },
+   {
+    "code": "HDC",
+    "name": "Haldia Dock Complex",
+    "location": {
+     "lat": 22.0577906,
+     "lon": 88.10419444
+    }
+   }
+  ]
+ }
+]

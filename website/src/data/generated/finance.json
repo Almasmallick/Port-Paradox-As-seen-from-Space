@@ -1,0 +1,1682 @@
+[
+ {
+  "fy": "FY2010-11",
+  "entity": "ALL",
+  "operating_ratio": 64.7239,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "ALL",
+  "operating_ratio": 67.0656,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "ALL",
+  "operating_ratio": 73.8701,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "ALL",
+  "operating_ratio": 69.5522,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "ALL",
+  "operating_ratio": 64.329,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "ALL",
+  "operating_ratio": 63.736,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "ALL",
+  "operating_ratio": 56.8783,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "ALL",
+  "operating_ratio": 55.2478,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "ALL",
+  "operating_ratio": 53.8016,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "ALL",
+  "operating_ratio": 53.4162,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "ALL",
+  "operating_ratio": 53.2497,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "ALL",
+  "operating_ratio": 51.4382,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "ALL",
+  "operating_ratio": 48.2097,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "ALL",
+  "operating_ratio": 42.8584,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "ALL",
+  "operating_ratio": 42.4095,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "ChPA",
+  "operating_ratio": 84.767,
+  "rev_per_t_real": 207.3485,
+  "opex_per_t_real": 175.76295330643
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "ChPA",
+  "operating_ratio": 90.0639,
+  "rev_per_t_real": 192.9041,
+  "opex_per_t_real": 173.73709651023404
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "ChPA",
+  "operating_ratio": 93.0109,
+  "rev_per_t_real": 187.5638,
+  "opex_per_t_real": 174.45486411612077
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "ChPA",
+  "operating_ratio": 98.9739,
+  "rev_per_t_real": 175.6248,
+  "opex_per_t_real": 173.8228096698923
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "ChPA",
+  "operating_ratio": 80.8315,
+  "rev_per_t_real": 192.4419,
+  "opex_per_t_real": 155.5535681816373
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "ChPA",
+  "operating_ratio": 103.7499,
+  "rev_per_t_real": 153.1409,
+  "opex_per_t_real": 158.88353306517288
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "ChPA",
+  "operating_ratio": 71.9897,
+  "rev_per_t_real": 211.6371,
+  "opex_per_t_real": 152.35704776508763
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "ChPA",
+  "operating_ratio": 69.9203,
+  "rev_per_t_real": 194.195,
+  "opex_per_t_real": 135.78175332418547
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "ChPA",
+  "operating_ratio": 69.626,
+  "rev_per_t_real": 193.6504,
+  "opex_per_t_real": 134.83108738257576
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "ChPA",
+  "operating_ratio": 73.4188,
+  "rev_per_t_real": 208.6724,
+  "opex_per_t_real": 153.20476620422193
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "ChPA",
+  "operating_ratio": 70.1635,
+  "rev_per_t_real": 215.6013,
+  "opex_per_t_real": 151.2735017741585
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "ChPA",
+  "operating_ratio": 68.5713,
+  "rev_per_t_real": 187.3063,
+  "opex_per_t_real": 128.43829551390078
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "ChPA",
+  "operating_ratio": 66.3305,
+  "rev_per_t_real": 209.9126,
+  "opex_per_t_real": 139.23605988559754
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "ChPA",
+  "operating_ratio": 62.6984,
+  "rev_per_t_real": 208.8398,
+  "opex_per_t_real": 130.93917588990325
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "ChPA",
+  "operating_ratio": 61.6207,
+  "rev_per_t_real": 199.1157,
+  "opex_per_t_real": 122.69650655021834
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "CoPA",
+  "operating_ratio": 99.4241,
+  "rev_per_t_real": 287.8756,
+  "opex_per_t_real": 286.2174426781155
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "CoPA",
+  "operating_ratio": 91.8724,
+  "rev_per_t_real": 261.9574,
+  "opex_per_t_real": 240.66656256543945
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "CoPA",
+  "operating_ratio": 117.9006,
+  "rev_per_t_real": 249.2423,
+  "opex_per_t_real": 293.85836749416904
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "CoPA",
+  "operating_ratio": 105.5828,
+  "rev_per_t_real": 259.4891,
+  "opex_per_t_real": 273.9761284773575
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "CoPA",
+  "operating_ratio": 94.9329,
+  "rev_per_t_real": 258.4633,
+  "opex_per_t_real": 245.36649891571625
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "CoPA",
+  "operating_ratio": 83.7873,
+  "rev_per_t_real": 279.9087,
+  "opex_per_t_real": 234.5279833876821
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "CoPA",
+  "operating_ratio": 74.2619,
+  "rev_per_t_real": 271.8997,
+  "opex_per_t_real": 201.9180686421112
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "CoPA",
+  "operating_ratio": 69.709,
+  "rev_per_t_real": 238.2772,
+  "opex_per_t_real": 166.1005525499084
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "CoPA",
+  "operating_ratio": 63.9904,
+  "rev_per_t_real": 232.0052,
+  "opex_per_t_real": 148.46105891967431
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "CoPA",
+  "operating_ratio": 54.8002,
+  "rev_per_t_real": 236.2309,
+  "opex_per_t_real": 129.45501041933807
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "CoPA",
+  "operating_ratio": 50.259,
+  "rev_per_t_real": 256.4201,
+  "opex_per_t_real": 128.87428678559152
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "CoPA",
+  "operating_ratio": 51.3132,
+  "rev_per_t_real": 226.0131,
+  "opex_per_t_real": 115.97455188947397
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "CoPA",
+  "operating_ratio": 55.7172,
+  "rev_per_t_real": 229.6873,
+  "opex_per_t_real": 127.97539258082811
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "CoPA",
+  "operating_ratio": 45.364,
+  "rev_per_t_real": 258.6019,
+  "opex_per_t_real": 117.31217015790304
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "CoPA",
+  "operating_ratio": 44.5801,
+  "rev_per_t_real": 250.8291,
+  "opex_per_t_real": 111.81986754966887
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "DPA",
+  "operating_ratio": 77.689,
+  "rev_per_t_real": 111.9444,
+  "opex_per_t_real": 86.96840728736794
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "DPA",
+  "operating_ratio": 81.1242,
+  "rev_per_t_real": 129.5566,
+  "opex_per_t_real": 105.10186726970446
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "DPA",
+  "operating_ratio": 65.9871,
+  "rev_per_t_real": 132.3504,
+  "opex_per_t_real": 87.33423781740531
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "DPA",
+  "operating_ratio": 80.6617,
+  "rev_per_t_real": 127.872,
+  "opex_per_t_real": 103.14382199386543
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "DPA",
+  "operating_ratio": 70.1477,
+  "rev_per_t_real": 138.394,
+  "opex_per_t_real": 97.0802104824887
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "DPA",
+  "operating_ratio": 68.413,
+  "rev_per_t_real": 129.2376,
+  "opex_per_t_real": 88.41530915326734
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "DPA",
+  "operating_ratio": 47.6297,
+  "rev_per_t_real": 179.7642,
+  "opex_per_t_real": 85.62117801355824
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "DPA",
+  "operating_ratio": 45.9545,
+  "rev_per_t_real": 176.6209,
+  "opex_per_t_real": 81.16527560225619
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "DPA",
+  "operating_ratio": 42.5588,
+  "rev_per_t_real": 182.232,
+  "opex_per_t_real": 77.55585815347114
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "DPA",
+  "operating_ratio": 41.3179,
+  "rev_per_t_real": 174.6302,
+  "opex_per_t_real": 72.1535709108333
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "DPA",
+  "operating_ratio": 45.1986,
+  "rev_per_t_real": 172.724,
+  "opex_per_t_real": 78.06887977114351
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "DPA",
+  "operating_ratio": 41.3945,
+  "rev_per_t_real": 169.2528,
+  "opex_per_t_real": 70.06128706913854
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "DPA",
+  "operating_ratio": 36.3403,
+  "rev_per_t_real": 201.3562,
+  "opex_per_t_real": 73.17347098865949
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "DPA",
+  "operating_ratio": 39.6797,
+  "rev_per_t_real": 192.9925,
+  "opex_per_t_real": 76.57884378320156
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "DPA",
+  "operating_ratio": 35.7224,
+  "rev_per_t_real": 187.801,
+  "opex_per_t_real": 67.08710708577517
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "HDC",
+  "operating_ratio": 64.2548,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "HDC",
+  "operating_ratio": 70.0475,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "HDC",
+  "operating_ratio": 90.2349,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "HDC",
+  "operating_ratio": 75.0376,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "HDC",
+  "operating_ratio": 72.6454,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "HDC",
+  "operating_ratio": 73.4855,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "HDC",
+  "operating_ratio": 67.3123,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "HDC",
+  "operating_ratio": 62.9901,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "HDC",
+  "operating_ratio": 62.7939,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "HDC",
+  "operating_ratio": 60.1759,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "HDC",
+  "operating_ratio": 54.5181,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "HDC",
+  "operating_ratio": 58.7628,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "HDC",
+  "operating_ratio": 62.6122,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "HDC",
+  "operating_ratio": 56.7446,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "HDC",
+  "operating_ratio": 64.6709,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "JNPA",
+  "operating_ratio": 39.5901,
+  "rev_per_t_real": 325.2259,
+  "opex_per_t_real": 128.75704385563202
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "JNPA",
+  "operating_ratio": 42.8077,
+  "rev_per_t_real": 304.2943,
+  "opex_per_t_real": 130.2614490131137
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "JNPA",
+  "operating_ratio": 55.141,
+  "rev_per_t_real": 267.1483,
+  "opex_per_t_real": 147.3081928803064
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "JNPA",
+  "operating_ratio": 45.4199,
+  "rev_per_t_real": 322.7159,
+  "opex_per_t_real": 146.57750767600083
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "JNPA",
+  "operating_ratio": 44.5275,
+  "rev_per_t_real": 342.0358,
+  "opex_per_t_real": 152.29984963372092
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "JNPA",
+  "operating_ratio": 41.6263,
+  "rev_per_t_real": 367.905,
+  "opex_per_t_real": 153.14535234514705
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "JNPA",
+  "operating_ratio": 47.3242,
+  "rev_per_t_real": 375.0549,
+  "opex_per_t_real": 177.4917453234858
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "JNPA",
+  "operating_ratio": 39.7296,
+  "rev_per_t_real": 377.6195,
+  "opex_per_t_real": 150.02687625549646
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "JNPA",
+  "operating_ratio": 38.3969,
+  "rev_per_t_real": 356.8918,
+  "opex_per_t_real": 137.03534616039164
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "JNPA",
+  "operating_ratio": 45.7531,
+  "rev_per_t_real": 343.8368,
+  "opex_per_t_real": 157.31584554054209
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "JNPA",
+  "operating_ratio": 53.0676,
+  "rev_per_t_real": 350.4022,
+  "opex_per_t_real": 185.95017305114584
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "JNPA",
+  "operating_ratio": 55.4095,
+  "rev_per_t_real": 313.8685,
+  "opex_per_t_real": 173.9129470043194
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "JNPA",
+  "operating_ratio": 47.5087,
+  "rev_per_t_real": 322.0425,
+  "opex_per_t_real": 152.99812226091106
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "JNPA",
+  "operating_ratio": 35.2032,
+  "rev_per_t_real": 325.0332,
+  "opex_per_t_real": 114.42215111620013
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "JNPA",
+  "operating_ratio": 34.4291,
+  "rev_per_t_real": 354.0697,
+  "opex_per_t_real": 121.90295267042987
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "KDS",
+  "operating_ratio": 87.5242,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "KDS",
+  "operating_ratio": 74.4179,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "KDS",
+  "operating_ratio": 89.6229,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "KDS",
+  "operating_ratio": 96.872,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "KDS",
+  "operating_ratio": 89.4752,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "KDS",
+  "operating_ratio": 86.2713,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "KDS",
+  "operating_ratio": 54.7696,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "KDS",
+  "operating_ratio": 71.3075,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "KDS",
+  "operating_ratio": 66.2959,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "KDS",
+  "operating_ratio": 95.3063,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "KDS",
+  "operating_ratio": 99.8448,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "KDS",
+  "operating_ratio": 83.914,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "KDS",
+  "operating_ratio": 92.6648,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "KDS",
+  "operating_ratio": 78.9962,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "KDS",
+  "operating_ratio": 103.8434,
+  "rev_per_t_real": null,
+  "opex_per_t_real": null
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "KPL",
+  "operating_ratio": 19.5027,
+  "rev_per_t_real": 283.1581,
+  "opex_per_t_real": 55.22349350204984
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "KPL",
+  "operating_ratio": 17.7881,
+  "rev_per_t_real": 284.8313,
+  "opex_per_t_real": 50.66597162646905
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "KPL",
+  "operating_ratio": 13.8037,
+  "rev_per_t_real": 289.0625,
+  "opex_per_t_real": 39.901314536263115
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "KPL",
+  "operating_ratio": 10.9668,
+  "rev_per_t_real": 284.7458,
+  "opex_per_t_real": 31.22766590321928
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "KPL",
+  "operating_ratio": 10.3771,
+  "rev_per_t_real": 270.9545,
+  "opex_per_t_real": 28.117187146215475
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "KPL",
+  "operating_ratio": 16.3636,
+  "rev_per_t_real": 261.3307,
+  "opex_per_t_real": 42.76305591319766
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "KPL",
+  "operating_ratio": 20.7821,
+  "rev_per_t_real": 270.4596,
+  "opex_per_t_real": 56.207308477432306
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "KPL",
+  "operating_ratio": 24.6553,
+  "rev_per_t_real": 273.1258,
+  "opex_per_t_real": 67.33995984563148
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "KPL",
+  "operating_ratio": 25.6745,
+  "rev_per_t_real": 260.3674,
+  "opex_per_t_real": 66.84794689573248
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "KPL",
+  "operating_ratio": 27.0102,
+  "rev_per_t_real": 274.4001,
+  "opex_per_t_real": 74.11583727101574
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "KPL",
+  "operating_ratio": 38.9905,
+  "rev_per_t_real": 265.3077,
+  "opex_per_t_real": 103.44486876585414
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "KPL",
+  "operating_ratio": 30.0149,
+  "rev_per_t_real": 234.4646,
+  "opex_per_t_real": 70.37426055770597
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "KPL",
+  "operating_ratio": 23.0239,
+  "rev_per_t_real": 239.5583,
+  "opex_per_t_real": 55.15554216501953
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "KPL",
+  "operating_ratio": 23.7446,
+  "rev_per_t_real": 240.3762,
+  "opex_per_t_real": 57.07640853272822
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "KPL",
+  "operating_ratio": 24.5112,
+  "rev_per_t_real": 235.1622,
+  "opex_per_t_real": 57.640983267919864
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "MbPA",
+  "operating_ratio": 81.1518,
+  "rev_per_t_real": 325.9753,
+  "opex_per_t_real": 264.5347501897749
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "MbPA",
+  "operating_ratio": 80.2962,
+  "rev_per_t_real": 312.0101,
+  "opex_per_t_real": 250.5322883868161
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "MbPA",
+  "operating_ratio": 81.8657,
+  "rev_per_t_real": 315.802,
+  "opex_per_t_real": 258.5336072229323
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "MbPA",
+  "operating_ratio": 74.016,
+  "rev_per_t_real": 329.6835,
+  "opex_per_t_real": 244.01872854510057
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "MbPA",
+  "operating_ratio": 76.3048,
+  "rev_per_t_real": 328.4915,
+  "opex_per_t_real": 250.65482179820384
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "MbPA",
+  "operating_ratio": 72.784,
+  "rev_per_t_real": 342.0948,
+  "opex_per_t_real": 248.99044323944167
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "MbPA",
+  "operating_ratio": 75.2247,
+  "rev_per_t_real": 320.7888,
+  "opex_per_t_real": 241.31243067128753
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "MbPA",
+  "operating_ratio": 78.5614,
+  "rev_per_t_real": 326.9915,
+  "opex_per_t_real": 256.8891626931576
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "MbPA",
+  "operating_ratio": 81.5249,
+  "rev_per_t_real": 313.4836,
+  "opex_per_t_real": 255.5674418162699
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "MbPA",
+  "operating_ratio": 72.5303,
+  "rev_per_t_real": 339.3068,
+  "opex_per_t_real": 246.10007742172772
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "MbPA",
+  "operating_ratio": 65.7882,
+  "rev_per_t_real": 378.1187,
+  "opex_per_t_real": 248.7574807941895
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "MbPA",
+  "operating_ratio": 58.554,
+  "rev_per_t_real": 345.4818,
+  "opex_per_t_real": 202.2932776282294
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "MbPA",
+  "operating_ratio": 51.2833,
+  "rev_per_t_real": 353.6865,
+  "opex_per_t_real": 181.38197119949695
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "MbPA",
+  "operating_ratio": 45.3313,
+  "rev_per_t_real": 348.0065,
+  "opex_per_t_real": 157.7557373714605
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "MbPA",
+  "operating_ratio": 44.7532,
+  "rev_per_t_real": 358.5546,
+  "opex_per_t_real": 160.4648113070086
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "MoPA",
+  "operating_ratio": 65.003,
+  "rev_per_t_real": 138.415,
+  "opex_per_t_real": 89.97375847173002
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "MoPA",
+  "operating_ratio": 72.0741,
+  "rev_per_t_real": 157.6326,
+  "opex_per_t_real": 113.61227779470401
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "MoPA",
+  "operating_ratio": 117.0776,
+  "rev_per_t_real": 198.571,
+  "opex_per_t_real": 232.48230438816887
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "MoPA",
+  "operating_ratio": 114.002,
+  "rev_per_t_real": 269.3285,
+  "opex_per_t_real": 307.0400387365798
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "MoPA",
+  "operating_ratio": 86.1203,
+  "rev_per_t_real": 282.0711,
+  "opex_per_t_real": 242.92042180833164
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "MoPA",
+  "operating_ratio": 69.7769,
+  "rev_per_t_real": 233.4197,
+  "opex_per_t_real": 162.87296017535743
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "MoPA",
+  "operating_ratio": 60.4125,
+  "rev_per_t_real": 183.2123,
+  "opex_per_t_real": 110.68322499970013
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "MoPA",
+  "operating_ratio": 64.3262,
+  "rev_per_t_real": 208.5814,
+  "opex_per_t_real": 134.17235566578555
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "MoPA",
+  "operating_ratio": 67.8713,
+  "rev_per_t_real": 274.6239,
+  "opex_per_t_real": 186.3909474846596
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "MoPA",
+  "operating_ratio": 57.1283,
+  "rev_per_t_real": 333.4628,
+  "opex_per_t_real": 190.50147587456058
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "MoPA",
+  "operating_ratio": 56.263,
+  "rev_per_t_real": 240.1044,
+  "opex_per_t_real": 135.08998067640854
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "MoPA",
+  "operating_ratio": 59.7222,
+  "rev_per_t_real": 256.1163,
+  "opex_per_t_real": 152.95819222596214
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "MoPA",
+  "operating_ratio": 60.631,
+  "rev_per_t_real": 286.3255,
+  "opex_per_t_real": 173.60198378534335
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "MoPA",
+  "operating_ratio": 53.0643,
+  "rev_per_t_real": 281.384,
+  "opex_per_t_real": 149.31456629668813
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "MoPA",
+  "operating_ratio": 55.6569,
+  "rev_per_t_real": 299.487,
+  "opex_per_t_real": 166.68505239933813
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "NMPA",
+  "operating_ratio": 60.9236,
+  "rev_per_t_real": 181.8523,
+  "opex_per_t_real": 110.7909897486784
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "NMPA",
+  "operating_ratio": 52.8072,
+  "rev_per_t_real": 193.6661,
+  "opex_per_t_real": 102.26964905318167
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "NMPA",
+  "operating_ratio": 60.6897,
+  "rev_per_t_real": 143.4339,
+  "opex_per_t_real": 87.04972798191324
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "NMPA",
+  "operating_ratio": 64.5706,
+  "rev_per_t_real": 138.6666,
+  "opex_per_t_real": 89.53784433852309
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "NMPA",
+  "operating_ratio": 63.189,
+  "rev_per_t_real": 155.7629,
+  "opex_per_t_real": 98.42508485327271
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "NMPA",
+  "operating_ratio": 67.9746,
+  "rev_per_t_real": 145.0176,
+  "opex_per_t_real": 98.57504731323733
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "NMPA",
+  "operating_ratio": 62.2319,
+  "rev_per_t_real": 155.9462,
+  "opex_per_t_real": 97.04825264155242
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "NMPA",
+  "operating_ratio": 57.6908,
+  "rev_per_t_real": 158.1795,
+  "opex_per_t_real": 91.2549435188897
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "NMPA",
+  "operating_ratio": 46.3181,
+  "rev_per_t_real": 179.2283,
+  "opex_per_t_real": 83.01514035382209
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "NMPA",
+  "operating_ratio": 47.6876,
+  "rev_per_t_real": 181.0639,
+  "opex_per_t_real": 86.34505191467122
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "NMPA",
+  "operating_ratio": 43.9175,
+  "rev_per_t_real": 192.8988,
+  "opex_per_t_real": 84.71627903894999
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "NMPA",
+  "operating_ratio": 40.356,
+  "rev_per_t_real": 179.0041,
+  "opex_per_t_real": 72.23893362591693
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "NMPA",
+  "operating_ratio": 37.2923,
+  "rev_per_t_real": 190.294,
+  "opex_per_t_real": 70.96495074360212
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "NMPA",
+  "operating_ratio": 33.9369,
+  "rev_per_t_real": 193.3801,
+  "opex_per_t_real": 65.62722666677375
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "NMPA",
+  "operating_ratio": 33.685,
+  "rev_per_t_real": 200.2521,
+  "opex_per_t_real": 67.45490110845469
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "PPA",
+  "operating_ratio": 55.4524,
+  "rev_per_t_real": 234.5414,
+  "opex_per_t_real": 130.05867651746718
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "PPA",
+  "operating_ratio": 65.3216,
+  "rev_per_t_real": 201.9747,
+  "opex_per_t_real": 131.93322281800334
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "PPA",
+  "operating_ratio": 64.5152,
+  "rev_per_t_real": 191.9654,
+  "opex_per_t_real": 123.84701277550906
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "PPA",
+  "operating_ratio": 60.0973,
+  "rev_per_t_real": 201.1055,
+  "opex_per_t_real": 120.85906939622964
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "PPA",
+  "operating_ratio": 58.825,
+  "rev_per_t_real": 207.0647,
+  "opex_per_t_real": 121.80573617594071
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "PPA",
+  "operating_ratio": 56.1988,
+  "rev_per_t_real": 189.6021,
+  "opex_per_t_real": 106.55417887966942
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "PPA",
+  "operating_ratio": 53.1908,
+  "rev_per_t_real": 176.7177,
+  "opex_per_t_real": 93.99765665037216
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "PPA",
+  "operating_ratio": 48.9276,
+  "rev_per_t_real": 171.4134,
+  "opex_per_t_real": 83.86838921884005
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "PPA",
+  "operating_ratio": 46.1601,
+  "rev_per_t_real": 166.0273,
+  "opex_per_t_real": 76.63848260183262
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "PPA",
+  "operating_ratio": 42.6621,
+  "rev_per_t_real": 171.8728,
+  "opex_per_t_real": 73.32457308829727
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "PPA",
+  "operating_ratio": 41.4968,
+  "rev_per_t_real": 168.3815,
+  "opex_per_t_real": 69.8729608737169
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "PPA",
+  "operating_ratio": 39.3928,
+  "rev_per_t_real": 162.7323,
+  "opex_per_t_real": 64.10483442555339
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "PPA",
+  "operating_ratio": 37.3409,
+  "rev_per_t_real": 162.4859,
+  "opex_per_t_real": 60.67371533096926
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "PPA",
+  "operating_ratio": 35.6036,
+  "rev_per_t_real": 169.9929,
+  "opex_per_t_real": 60.52368894270268
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "PPA",
+  "operating_ratio": 34.6179,
+  "rev_per_t_real": 163.0477,
+  "opex_per_t_real": 56.443720497307375
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "SMP",
+  "operating_ratio": 71.4116,
+  "rev_per_t_real": 586.0303,
+  "opex_per_t_real": 418.49305504771684
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "SMP",
+  "operating_ratio": 71.645,
+  "rev_per_t_real": 613.6178,
+  "opex_per_t_real": 439.6266054665873
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "SMP",
+  "operating_ratio": 89.998,
+  "rev_per_t_real": 517.8008,
+  "opex_per_t_real": 466.0106452093104
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "SMP",
+  "operating_ratio": 82.4084,
+  "rev_per_t_real": 568.9305,
+  "opex_per_t_real": 468.84684875817646
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "SMP",
+  "operating_ratio": 78.3101,
+  "rev_per_t_real": 554.4136,
+  "opex_per_t_real": 434.16165683883855
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "SMP",
+  "operating_ratio": 78.2687,
+  "rev_per_t_real": 489.2932,
+  "opex_per_t_real": 382.96358677436774
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "SMP",
+  "operating_ratio": 63.193,
+  "rev_per_t_real": 487.5522,
+  "opex_per_t_real": 308.09915197126105
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "SMP",
+  "operating_ratio": 65.9423,
+  "rev_per_t_real": 529.0742,
+  "opex_per_t_real": 348.88332995147965
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "SMP",
+  "operating_ratio": 64.0408,
+  "rev_per_t_real": 499.4012,
+  "opex_per_t_real": 319.82070516242214
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "SMP",
+  "operating_ratio": 70.3219,
+  "rev_per_t_real": 441.847,
+  "opex_per_t_real": 310.7148997980123
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "SMP",
+  "operating_ratio": 66.0767,
+  "rev_per_t_real": 467.2873,
+  "opex_per_t_real": 308.7679775097268
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "SMP",
+  "operating_ratio": 66.3737,
+  "rev_per_t_real": 454.7763,
+  "opex_per_t_real": 301.8515624824098
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "SMP",
+  "operating_ratio": 71.1937,
+  "rev_per_t_real": 429.2612,
+  "opex_per_t_real": 305.6069074748706
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "SMP",
+  "operating_ratio": 63.0636,
+  "rev_per_t_real": 456.0369,
+  "opex_per_t_real": 287.593475140686
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "SMP",
+  "operating_ratio": 75.4149,
+  "rev_per_t_real": 386.7271,
+  "opex_per_t_real": 291.6497263487099
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "SUM12",
+  "operating_ratio": 64.7239,
+  "rev_per_t_real": 247.6505,
+  "opex_per_t_real": 160.2890361954732
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "SUM12",
+  "operating_ratio": 67.0656,
+  "rev_per_t_real": 243.2061,
+  "opex_per_t_real": 163.1078292804361
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "SUM12",
+  "operating_ratio": 73.8701,
+  "rev_per_t_real": 229.7133,
+  "opex_per_t_real": 169.6896752962223
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "SUM12",
+  "operating_ratio": 69.5522,
+  "rev_per_t_real": 245.5266,
+  "opex_per_t_real": 170.7692961964266
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "SUM12",
+  "operating_ratio": 64.329,
+  "rev_per_t_real": 253.6465,
+  "opex_per_t_real": 163.16812924498635
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "SUM12",
+  "operating_ratio": 63.736,
+  "rev_per_t_real": 242.9365,
+  "opex_per_t_real": 154.83791234157724
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "SUM12",
+  "operating_ratio": 56.8783,
+  "rev_per_t_real": 249.3536,
+  "opex_per_t_real": 141.8280673738596
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "SUM12",
+  "operating_ratio": 55.2478,
+  "rev_per_t_real": 254.2841,
+  "opex_per_t_real": 140.4862843632662
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "SUM12",
+  "operating_ratio": 53.8016,
+  "rev_per_t_real": 252.0825,
+  "opex_per_t_real": 135.62434579065643
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "SUM12",
+  "operating_ratio": 53.4162,
+  "rev_per_t_real": 250.7154,
+  "opex_per_t_real": 133.92259233702734
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "SUM12",
+  "operating_ratio": 53.2497,
+  "rev_per_t_real": 254.7783,
+  "opex_per_t_real": 135.66863272604138
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "SUM12",
+  "operating_ratio": 51.4382,
+  "rev_per_t_real": 239.3149,
+  "opex_per_t_real": 123.09919140574094
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "SUM12",
+  "operating_ratio": 48.2097,
+  "rev_per_t_real": 248.8245,
+  "opex_per_t_real": 119.9574925447846
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "SUM12",
+  "operating_ratio": 42.8584,
+  "rev_per_t_real": 254.9853,
+  "opex_per_t_real": 109.28266958484515
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "SUM12",
+  "operating_ratio": 42.4095,
+  "rev_per_t_real": 248.4978,
+  "opex_per_t_real": 105.38678395545521
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "VOCPA",
+  "operating_ratio": 45.8477,
+  "rev_per_t_real": 189.058,
+  "opex_per_t_real": 86.67866285968138
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "VOCPA",
+  "operating_ratio": 63.2788,
+  "rev_per_t_real": 187.5664,
+  "opex_per_t_real": 118.6899178493976
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "VOCPA",
+  "operating_ratio": 57.9693,
+  "rev_per_t_real": 204.5145,
+  "opex_per_t_real": 118.55577198500714
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "VOCPA",
+  "operating_ratio": 61.3689,
+  "rev_per_t_real": 196.8621,
+  "opex_per_t_real": 120.81226733738777
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "VOCPA",
+  "operating_ratio": 49.0811,
+  "rev_per_t_real": 208.4284,
+  "opex_per_t_real": 102.29881261316505
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "VOCPA",
+  "operating_ratio": 59.8043,
+  "rev_per_t_real": 153.7755,
+  "opex_per_t_real": 91.96433729345905
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "VOCPA",
+  "operating_ratio": 41.4614,
+  "rev_per_t_real": 213.0495,
+  "opex_per_t_real": 88.33328126285615
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "VOCPA",
+  "operating_ratio": 39.2834,
+  "rev_per_t_real": 221.5404,
+  "opex_per_t_real": 87.02853614269148
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "VOCPA",
+  "operating_ratio": 51.4264,
+  "rev_per_t_real": 191.942,
+  "opex_per_t_real": 98.70885293143664
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "VOCPA",
+  "operating_ratio": 43.5924,
+  "rev_per_t_real": 200.1654,
+  "opex_per_t_real": 87.25680698552405
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "VOCPA",
+  "operating_ratio": 41.4726,
+  "rev_per_t_real": 204.3297,
+  "opex_per_t_real": 84.74076807011167
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "VOCPA",
+  "operating_ratio": 41.2828,
+  "rev_per_t_real": 190.817,
+  "opex_per_t_real": 78.77460875949133
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "VOCPA",
+  "operating_ratio": 41.3383,
+  "rev_per_t_real": 205.4709,
+  "opex_per_t_real": 84.9381153995794
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "VOCPA",
+  "operating_ratio": 29.4465,
+  "rev_per_t_real": 243.735,
+  "opex_per_t_real": 71.7713704554181
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "VOCPA",
+  "operating_ratio": 28.2647,
+  "rev_per_t_real": 242.9434,
+  "opex_per_t_real": 68.6673058485139
+ },
+ {
+  "fy": "FY2010-11",
+  "entity": "VPA",
+  "operating_ratio": 55.1974,
+  "rev_per_t_real": 202.2847,
+  "opex_per_t_real": 111.65577260365012
+ },
+ {
+  "fy": "FY2011-12",
+  "entity": "VPA",
+  "operating_ratio": 60.0699,
+  "rev_per_t_real": 184.6417,
+  "opex_per_t_real": 110.91421623045977
+ },
+ {
+  "fy": "FY2012-13",
+  "entity": "VPA",
+  "operating_ratio": 69.6307,
+  "rev_per_t_real": 189.0191,
+  "opex_per_t_real": 131.6153689369642
+ },
+ {
+  "fy": "FY2013-14",
+  "entity": "VPA",
+  "operating_ratio": 72.1198,
+  "rev_per_t_real": 204.6825,
+  "opex_per_t_real": 147.616753039452
+ },
+ {
+  "fy": "FY2014-15",
+  "entity": "VPA",
+  "operating_ratio": 60.9792,
+  "rev_per_t_real": 202.0433,
+  "opex_per_t_real": 123.20432088491371
+ },
+ {
+  "fy": "FY2015-16",
+  "entity": "VPA",
+  "operating_ratio": 60.7903,
+  "rev_per_t_real": 225.1316,
+  "opex_per_t_real": 136.8581398837395
+ },
+ {
+  "fy": "FY2016-17",
+  "entity": "VPA",
+  "operating_ratio": 57.9394,
+  "rev_per_t_real": 206.0683,
+  "opex_per_t_real": 119.39469866619804
+ },
+ {
+  "fy": "FY2017-18",
+  "entity": "VPA",
+  "operating_ratio": 50.9207,
+  "rev_per_t_real": 220.6741,
+  "opex_per_t_real": 112.36884668511132
+ },
+ {
+  "fy": "FY2018-19",
+  "entity": "VPA",
+  "operating_ratio": 49.1939,
+  "rev_per_t_real": 233.4294,
+  "opex_per_t_real": 114.83297310766207
+ },
+ {
+  "fy": "FY2019-20",
+  "entity": "VPA",
+  "operating_ratio": 47.1841,
+  "rev_per_t_real": 239.2381,
+  "opex_per_t_real": 112.88233090921554
+ },
+ {
+  "fy": "FY2020-21",
+  "entity": "VPA",
+  "operating_ratio": 45.2483,
+  "rev_per_t_real": 244.6862,
+  "opex_per_t_real": 110.71633824326412
+ },
+ {
+  "fy": "FY2021-22",
+  "entity": "VPA",
+  "operating_ratio": 48.5065,
+  "rev_per_t_real": 241.145,
+  "opex_per_t_real": 116.97082801355539
+ },
+ {
+  "fy": "FY2022-23",
+  "entity": "VPA",
+  "operating_ratio": 46.2128,
+  "rev_per_t_real": 248.3508,
+  "opex_per_t_real": 114.76980710237287
+ },
+ {
+  "fy": "FY2023-24",
+  "entity": "VPA",
+  "operating_ratio": 39.5431,
+  "rev_per_t_real": 262.1693,
+  "opex_per_t_real": 103.66985072243752
+ },
+ {
+  "fy": "FY2024-25",
+  "entity": "VPA",
+  "operating_ratio": 37.2541,
+  "rev_per_t_real": 256.3314,
+  "opex_per_t_real": 95.49382716049384
+ }
+]

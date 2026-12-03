@@ -1,0 +1,457 @@
+[
+ {
+  "entity": "DPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 117.57,
+  "capacity_mt": 267.1,
+  "utilisation_pct": 44.0172
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 127.1,
+  "capacity_mt": 267.1,
+  "utilisation_pct": 47.5852
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 137.56,
+  "capacity_mt": 269.1,
+  "utilisation_pct": 51.1185
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 132.37,
+  "capacity_mt": 269.32,
+  "utilisation_pct": 49.1497
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 150.16,
+  "capacity_mt": 295.77,
+  "utilisation_pct": 50.7692
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 53.32,
+  "capacity_mt": 84.0,
+  "utilisation_pct": 63.4762
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 59.89,
+  "capacity_mt": 84.0,
+  "utilisation_pct": 71.2976
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 63.61,
+  "capacity_mt": 84.0,
+  "utilisation_pct": 75.7262
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 67.26,
+  "capacity_mt": 84.0,
+  "utilisation_pct": 80.0714
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 68.63,
+  "capacity_mt": 86.5,
+  "utilisation_pct": 79.341
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 64.81,
+  "capacity_mt": 141.37,
+  "utilisation_pct": 45.8442
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 76.0,
+  "capacity_mt": 141.37,
+  "utilisation_pct": 53.7596
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 83.86,
+  "capacity_mt": 141.37,
+  "utilisation_pct": 59.3195
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 85.82,
+  "capacity_mt": 145.87,
+  "utilisation_pct": 58.8332
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 92.12,
+  "capacity_mt": 145.87,
+  "utilisation_pct": 63.1521
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 21.99,
+  "capacity_mt": 63.4,
+  "utilisation_pct": 34.6845
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 18.46,
+  "capacity_mt": 63.4,
+  "utilisation_pct": 29.1167
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 17.33,
+  "capacity_mt": 63.4,
+  "utilisation_pct": 27.3344
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 20.63,
+  "capacity_mt": 63.4,
+  "utilisation_pct": 32.5394
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 18.13,
+  "capacity_mt": 63.4,
+  "utilisation_pct": 28.5962
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 36.5,
+  "capacity_mt": 104.73,
+  "utilisation_pct": 34.8515
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 39.3,
+  "capacity_mt": 108.96,
+  "utilisation_pct": 36.0683
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 41.42,
+  "capacity_mt": 114.96,
+  "utilisation_pct": 36.0299
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 45.71,
+  "capacity_mt": 114.96,
+  "utilisation_pct": 39.7617
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 46.01,
+  "capacity_mt": 114.96,
+  "utilisation_pct": 40.0226
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 31.5,
+  "capacity_mt": 78.6,
+  "utilisation_pct": 40.0763
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 34.55,
+  "capacity_mt": 78.6,
+  "utilisation_pct": 43.9567
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 35.26,
+  "capacity_mt": 79.9,
+  "utilisation_pct": 44.1302
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 36.32,
+  "capacity_mt": 79.9,
+  "utilisation_pct": 45.4568
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 37.75,
+  "capacity_mt": 80.5,
+  "utilisation_pct": 46.8944
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 31.79,
+  "capacity_mt": 111.46,
+  "utilisation_pct": 28.5214
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 34.12,
+  "capacity_mt": 111.46,
+  "utilisation_pct": 30.6119
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 38.04,
+  "capacity_mt": 111.46,
+  "utilisation_pct": 34.1288
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 41.4,
+  "capacity_mt": 111.46,
+  "utilisation_pct": 37.1434
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 41.72,
+  "capacity_mt": 123.46,
+  "utilisation_pct": 33.7923
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 43.55,
+  "capacity_mt": 135.0,
+  "utilisation_pct": 32.2593
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 48.56,
+  "capacity_mt": 135.0,
+  "utilisation_pct": 35.9704
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 48.95,
+  "capacity_mt": 136.0,
+  "utilisation_pct": 35.9926
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 51.6,
+  "capacity_mt": 136.0,
+  "utilisation_pct": 37.9412
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 54.96,
+  "capacity_mt": 136.0,
+  "utilisation_pct": 40.4118
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2020-21",
+  "cargo_mt": 25.89,
+  "capacity_mt": 91.0,
+  "utilisation_pct": 28.4505
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2021-22",
+  "cargo_mt": 38.74,
+  "capacity_mt": 91.0,
+  "utilisation_pct": 42.5714
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2022-23",
+  "cargo_mt": 43.51,
+  "capacity_mt": 91.0,
+  "utilisation_pct": 47.8132
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2023-24",
+  "cargo_mt": 45.28,
+  "capacity_mt": 94.0,
+  "utilisation_pct": 48.1702
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2024-25",
+  "cargo_mt": 48.41,
+  "capacity_mt": 97.0,
+  "utilisation_pct": 49.9072
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 69.84,
+  "capacity_mt": 134.18,
+  "utilisation_pct": 52.0495
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 69.03,
+  "capacity_mt": 134.18,
+  "utilisation_pct": 51.4458
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 73.75,
+  "capacity_mt": 143.68,
+  "utilisation_pct": 51.3293
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 81.09,
+  "capacity_mt": 148.18,
+  "utilisation_pct": 54.724
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 82.62,
+  "capacity_mt": 154.71,
+  "utilisation_pct": 53.4031
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2020-21",
+  "cargo_mt": 114.55,
+  "capacity_mt": 259.0,
+  "utilisation_pct": 44.2278
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2021-22",
+  "cargo_mt": 116.13,
+  "capacity_mt": 289.75,
+  "utilisation_pct": 40.0794
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2022-23",
+  "cargo_mt": 135.36,
+  "capacity_mt": 289.75,
+  "utilisation_pct": 46.7161
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2023-24",
+  "cargo_mt": 145.38,
+  "capacity_mt": 289.75,
+  "utilisation_pct": 50.1743
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2024-25",
+  "cargo_mt": 150.41,
+  "capacity_mt": 289.75,
+  "utilisation_pct": 51.9103
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2020-21",
+  "cargo_mt": 61.37,
+  "capacity_mt": 90.77,
+  "utilisation_pct": 67.6104
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2021-22",
+  "cargo_mt": 58.18,
+  "capacity_mt": 92.77,
+  "utilisation_pct": 62.7142
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2022-23",
+  "cargo_mt": 65.66,
+  "capacity_mt": 92.77,
+  "utilisation_pct": 70.7772
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2023-24",
+  "cargo_mt": 66.45,
+  "capacity_mt": 93.02,
+  "utilisation_pct": 71.4363
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2024-25",
+  "cargo_mt": 63.95,
+  "capacity_mt": 93.02,
+  "utilisation_pct": 68.7487
+ },
+ {
+  "entity": "SUM12",
+  "fy": "FY2020-21",
+  "cargo_mt": 672.68,
+  "capacity_mt": 1560.61,
+  "utilisation_pct": 43.1037
+ },
+ {
+  "entity": "SUM12",
+  "fy": "FY2021-22",
+  "cargo_mt": 720.06,
+  "capacity_mt": 1597.59,
+  "utilisation_pct": 45.0716
+ },
+ {
+  "entity": "SUM12",
+  "fy": "FY2022-23",
+  "cargo_mt": 784.31,
+  "capacity_mt": 1617.39,
+  "utilisation_pct": 48.4923
+ },
+ {
+  "entity": "SUM12",
+  "fy": "FY2023-24",
+  "cargo_mt": 819.31,
+  "capacity_mt": 1629.86,
+  "utilisation_pct": 50.2687
+ },
+ {
+  "entity": "SUM12",
+  "fy": "FY2024-25",
+  "cargo_mt": 854.87,
+  "capacity_mt": 1680.94,
+  "utilisation_pct": 50.8567
+ }
+]

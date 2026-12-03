@@ -1,0 +1,106 @@
+[
+ {
+  "entity": "DPA",
+  "capacity_mt": 295.77,
+  "util_central": 59.014,
+  "util_low80": 54.6863,
+  "util_high80": 67.2213,
+  "band": "40-60%"
+ },
+ {
+  "entity": "MbPA",
+  "capacity_mt": 86.5,
+  "util_central": 79.341,
+  "util_low80": 67.9651,
+  "util_high80": 104.0727,
+  "band": "above 60% band"
+ },
+ {
+  "entity": "JNPA",
+  "capacity_mt": 145.87,
+  "util_central": 69.9586,
+  "util_low80": 64.9913,
+  "util_high80": 100.0261,
+  "band": "above 60% band"
+ },
+ {
+  "entity": "MoPA",
+  "capacity_mt": 63.4,
+  "util_central": 28.5962,
+  "util_low80": 18.5613,
+  "util_high80": 39.3831,
+  "band": "below 40% (substantial apparent headroom)"
+ },
+ {
+  "entity": "NMPA",
+  "capacity_mt": 114.96,
+  "util_central": 41.7526,
+  "util_low80": 32.3906,
+  "util_high80": 46.9411,
+  "band": "40-60%"
+ },
+ {
+  "entity": "CoPA",
+  "capacity_mt": 80.5,
+  "util_central": 57.446,
+  "util_low80": 53.0678,
+  "util_high80": 67.0909,
+  "band": "40-60%"
+ },
+ {
+  "entity": "VOCPA",
+  "capacity_mt": 123.46,
+  "util_central": 33.7923,
+  "util_low80": 29.5669,
+  "util_high80": 45.4267,
+  "band": "below 40% (substantial apparent headroom)"
+ },
+ {
+  "entity": "ChPA",
+  "capacity_mt": 136.0,
+  "util_central": 40.4118,
+  "util_low80": 33.0438,
+  "util_high80": 49.6218,
+  "band": "40-60%"
+ },
+ {
+  "entity": "KPL",
+  "capacity_mt": 97.0,
+  "util_central": 63.6775,
+  "util_low80": 40.1842,
+  "util_high80": 104.6862,
+  "band": "above 60% band"
+ },
+ {
+  "entity": "VPA",
+  "capacity_mt": 154.71,
+  "util_central": 53.4031,
+  "util_low80": 52.9571,
+  "util_high80": 66.9335,
+  "band": "40-60%"
+ },
+ {
+  "entity": "PPA",
+  "capacity_mt": 289.75,
+  "util_central": 63.3652,
+  "util_low80": 57.4123,
+  "util_high80": 70.7579,
+  "band": "above 60% band"
+ },
+ {
+  "entity": "SMP",
+  "capacity_mt": 93.02,
+  "util_central": 68.7487,
+  "util_low80": 61.6988,
+  "util_high80": 83.0802,
+  "band": "above 60% band"
+ },
+ {
+  "entity": "SUM12",
+  "capacity_mt": 1680.94,
+  "util_central": 56.2908,
+  "util_low80": 52.5936,
+  "util_high80": 64.8936,
+  "band": "40-60%"
+ }
+]

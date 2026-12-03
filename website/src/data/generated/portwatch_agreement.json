@@ -1,0 +1,86 @@
+[
+ {
+  "geography": "DPA",
+  "cagr_official": 7.0341,
+  "cagr_portwatch": 0.1333,
+  "same_direction_of_4": 3.0,
+  "mean_ratio": 0.315
+ },
+ {
+  "geography": "MBPA_JNPA",
+  "cagr_official": 10.0459,
+  "cagr_portwatch": 11.7867,
+  "same_direction_of_4": 4.0,
+  "mean_ratio": 1.146
+ },
+ {
+  "geography": "MoPA",
+  "cagr_official": -9.6233,
+  "cagr_portwatch": 3.6641,
+  "same_direction_of_4": 2.0,
+  "mean_ratio": 0.7843
+ },
+ {
+  "geography": "NMPA",
+  "cagr_official": 9.6069,
+  "cagr_portwatch": 11.3065,
+  "same_direction_of_4": 3.0,
+  "mean_ratio": 0.8783
+ },
+ {
+  "geography": "CoPA",
+  "cagr_official": 5.4248,
+  "cagr_portwatch": 16.4451,
+  "same_direction_of_4": 4.0,
+  "mean_ratio": 0.4586
+ },
+ {
+  "geography": "VOCPA",
+  "cagr_official": 8.9078,
+  "cagr_portwatch": 9.3678,
+  "same_direction_of_4": 3.0,
+  "mean_ratio": 0.7941
+ },
+ {
+  "geography": "ChPA",
+  "cagr_official": 6.4922,
+  "cagr_portwatch": 2.726,
+  "same_direction_of_4": 2.0,
+  "mean_ratio": 0.5188
+ },
+ {
+  "geography": "KPL",
+  "cagr_official": 18.2167,
+  "cagr_portwatch": 9.354,
+  "same_direction_of_4": 4.0,
+  "mean_ratio": 1.1248
+ },
+ {
+  "geography": "VPA",
+  "cagr_official": 4.4994,
+  "cagr_portwatch": -4.0622,
+  "same_direction_of_4": 2.0,
+  "mean_ratio": 1.3079
+ },
+ {
+  "geography": "PPA",
+  "cagr_official": 0.8152,
+  "cagr_portwatch": 6.0447,
+  "same_direction_of_4": 2.0,
+  "mean_ratio": 0.7532
+ },
+ {
+  "geography": "SMP",
+  "cagr_official": 1.1943,
+  "cagr_portwatch": 4.8763,
+  "same_direction_of_4": 2.0,
+  "mean_ratio": 0.4067
+ },
+ {
+  "geography": "ALL 11 GEOGRAPHIES",
+  "cagr_official": 5.7797,
+  "cagr_portwatch": 5.8435,
+  "same_direction_of_4": null,
+  "mean_ratio": 0.7533
+ }
+]

@@ -1,0 +1,1994 @@
+[
+ {
+  "entity": "DPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "TRT",
+  "window": "old def. FY2010-11..FY2018-19",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained deterioration",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "mixed / not significant",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "mixed / not significant",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained deterioration",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "mixed / not significant",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "sustained improvement",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "TRT",
+  "window": "revised def. FY2019-20..FY2024-25",
+  "class": "stable (|trend| < 2%/yr)",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT total",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "deteriorating",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT total",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT total",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT non-port account",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT non-port account",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "SMP",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "PBDT non-port account",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "hours",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "idle time",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "idle time",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "deteriorating",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "idle time",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "% of working-berth time",
+  "better": "lower"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "OSBD",
+  "window": "long-run FY2010-11..FY2018-19",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "OSBD",
+  "window": "recent FY2019-20..FY2024-25",
+  "class": "no consistent trend",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "DPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MbPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "JNPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "MoPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "NMPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "CoPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VOCPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ChPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KPL",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "VPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "PPA",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "KDS",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "HDC",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ },
+ {
+  "entity": "ALL",
+  "indicator": "OSBD",
+  "window": "full FY2010-11..FY2024-25",
+  "class": "improving",
+  "unit": "tonnes per ship-berth-day",
+  "better": "higher"
+ }
+]

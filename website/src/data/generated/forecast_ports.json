@@ -1,0 +1,482 @@
+[
+ {
+  "entity": "DPA",
+  "fy": "FY2025-26",
+  "central": 155.0371,
+  "low80": 149.8454,
+  "high80": 164.3337,
+  "model": "drift"
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2026-27",
+  "central": 159.9143,
+  "low80": 152.3939,
+  "high80": 173.6416,
+  "model": "drift"
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2027-28",
+  "central": 164.7914,
+  "low80": 155.3508,
+  "high80": 182.2802,
+  "model": "drift"
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2028-29",
+  "central": 169.6686,
+  "low80": 158.4954,
+  "high80": 190.6264,
+  "model": "drift"
+ },
+ {
+  "entity": "DPA",
+  "fy": "FY2029-30",
+  "central": 174.5457,
+  "low80": 161.7455,
+  "high80": 198.8205,
+  "model": "drift"
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2025-26",
+  "central": 68.63,
+  "low80": 64.0407,
+  "high80": 77.4842,
+  "model": "naive"
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2026-27",
+  "central": 68.63,
+  "low80": 62.2308,
+  "high80": 81.4783,
+  "model": "naive"
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2027-28",
+  "central": 68.63,
+  "low80": 60.8768,
+  "high80": 84.6821,
+  "model": "naive"
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2028-29",
+  "central": 68.63,
+  "low80": 59.7582,
+  "high80": 87.4808,
+  "model": "naive"
+ },
+ {
+  "entity": "MbPA",
+  "fy": "FY2029-30",
+  "central": 68.63,
+  "low80": 58.7898,
+  "high80": 90.0229,
+  "model": "naive"
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2025-26",
+  "central": 94.1057,
+  "low80": 91.0566,
+  "high80": 110.4221,
+  "model": "drift"
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2026-27",
+  "central": 96.0914,
+  "low80": 91.7181,
+  "high80": 120.4724,
+  "model": "drift"
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2027-28",
+  "central": 98.0771,
+  "low80": 92.6385,
+  "high80": 129.3723,
+  "model": "drift"
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2028-29",
+  "central": 100.0629,
+  "low80": 93.6837,
+  "high80": 137.7694,
+  "model": "drift"
+ },
+ {
+  "entity": "JNPA",
+  "fy": "FY2029-30",
+  "central": 102.0486,
+  "low80": 94.8028,
+  "high80": 145.9081,
+  "model": "drift"
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2025-26",
+  "central": 18.13,
+  "low80": 14.9436,
+  "high80": 20.92,
+  "model": "naive"
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2026-27",
+  "central": 18.13,
+  "low80": 13.7938,
+  "high80": 22.1978,
+  "model": "naive"
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2027-28",
+  "central": 18.13,
+  "low80": 12.972,
+  "high80": 23.231,
+  "model": "naive"
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2028-29",
+  "central": 18.13,
+  "low80": 12.3172,
+  "high80": 24.1393,
+  "model": "naive"
+ },
+ {
+  "entity": "MoPA",
+  "fy": "FY2029-30",
+  "central": 18.13,
+  "low80": 11.7678,
+  "high80": 24.9689,
+  "model": "naive"
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2025-26",
+  "central": 45.0136,
+  "low80": 40.1821,
+  "high80": 47.4344,
+  "model": "linear"
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2026-27",
+  "central": 45.7599,
+  "low80": 38.9716,
+  "high80": 49.2786,
+  "model": "linear"
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2027-28",
+  "central": 46.5062,
+  "low80": 38.2033,
+  "high80": 50.923,
+  "model": "linear"
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2028-29",
+  "central": 47.2525,
+  "low80": 37.6532,
+  "high80": 52.4716,
+  "model": "linear"
+ },
+ {
+  "entity": "NMPA",
+  "fy": "FY2029-30",
+  "central": 47.9988,
+  "low80": 37.2363,
+  "high80": 53.9635,
+  "model": "linear"
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2025-26",
+  "central": 40.118,
+  "low80": 38.7206,
+  "high80": 43.0015,
+  "model": "linear"
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2026-27",
+  "central": 41.6495,
+  "low80": 39.6128,
+  "high80": 45.9452,
+  "model": "linear"
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2027-28",
+  "central": 43.181,
+  "low80": 40.6092,
+  "high80": 48.6972,
+  "model": "linear"
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2028-29",
+  "central": 44.7125,
+  "low80": 41.6519,
+  "high80": 51.3709,
+  "model": "linear"
+ },
+ {
+  "entity": "CoPA",
+  "fy": "FY2029-30",
+  "central": 46.244,
+  "low80": 42.7195,
+  "high80": 54.0082,
+  "model": "linear"
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2025-26",
+  "central": 41.72,
+  "low80": 39.3007,
+  "high80": 47.622,
+  "model": "naive"
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2026-27",
+  "central": 41.72,
+  "low80": 38.3402,
+  "high80": 50.3049,
+  "model": "naive"
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2027-28",
+  "central": 41.72,
+  "low80": 37.6191,
+  "high80": 52.4656,
+  "model": "naive"
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2028-29",
+  "central": 41.72,
+  "low80": 37.0217,
+  "high80": 54.359,
+  "model": "naive"
+ },
+ {
+  "entity": "VOCPA",
+  "fy": "FY2029-30",
+  "central": 41.72,
+  "low80": 36.5033,
+  "high80": 56.0838,
+  "model": "naive"
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2025-26",
+  "central": 54.96,
+  "low80": 50.2287,
+  "high80": 60.2452,
+  "model": "naive"
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2026-27",
+  "central": 54.96,
+  "low80": 48.3903,
+  "high80": 62.5805,
+  "model": "naive"
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2027-28",
+  "central": 54.96,
+  "low80": 47.0254,
+  "high80": 64.4337,
+  "model": "naive"
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2028-29",
+  "central": 54.96,
+  "low80": 45.9047,
+  "high80": 66.0386,
+  "model": "naive"
+ },
+ {
+  "entity": "ChPA",
+  "fy": "FY2029-30",
+  "central": 54.96,
+  "low80": 44.9395,
+  "high80": 67.4856,
+  "model": "naive"
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2025-26",
+  "central": 51.0814,
+  "low80": 41.5768,
+  "high80": 63.7996,
+  "model": "drift"
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2026-27",
+  "central": 53.7529,
+  "low80": 40.1749,
+  "high80": 73.6124,
+  "model": "drift"
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2027-28",
+  "central": 56.4243,
+  "low80": 39.5003,
+  "high80": 82.9286,
+  "model": "drift"
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2028-29",
+  "central": 59.0957,
+  "low80": 39.1501,
+  "high80": 92.1863,
+  "model": "drift"
+ },
+ {
+  "entity": "KPL",
+  "fy": "FY2029-30",
+  "central": 61.7671,
+  "low80": 38.9787,
+  "high80": 101.5456,
+  "model": "drift"
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2025-26",
+  "central": 82.62,
+  "low80": 82.3106,
+  "high80": 91.4001,
+  "model": "naive"
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2026-27",
+  "central": 82.62,
+  "low80": 82.1828,
+  "high80": 95.3047,
+  "model": "naive"
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2027-28",
+  "central": 82.62,
+  "low80": 82.0849,
+  "high80": 98.4136,
+  "model": "naive"
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2028-29",
+  "central": 82.62,
+  "low80": 82.0024,
+  "high80": 101.1132,
+  "model": "naive"
+ },
+ {
+  "entity": "VPA",
+  "fy": "FY2029-30",
+  "central": 82.62,
+  "low80": 81.9299,
+  "high80": 103.5528,
+  "model": "naive"
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2025-26",
+  "central": 154.7796,
+  "low80": 148.0991,
+  "high80": 162.6095,
+  "model": "linear"
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2026-27",
+  "central": 161.9849,
+  "low80": 152.1866,
+  "high80": 173.6938,
+  "model": "linear"
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2027-28",
+  "central": 169.1902,
+  "low80": 156.7426,
+  "high80": 184.2879,
+  "model": "linear"
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2028-29",
+  "central": 176.3955,
+  "low80": 161.4972,
+  "high80": 194.6937,
+  "model": "linear"
+ },
+ {
+  "entity": "PPA",
+  "fy": "FY2029-30",
+  "central": 183.6008,
+  "low80": 166.3523,
+  "high80": 205.021,
+  "model": "linear"
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2025-26",
+  "central": 63.95,
+  "low80": 60.9294,
+  "high80": 69.6012,
+  "model": "naive"
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2026-27",
+  "central": 63.95,
+  "low80": 59.7204,
+  "high80": 72.0858,
+  "model": "naive"
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2027-28",
+  "central": 63.95,
+  "low80": 58.809,
+  "high80": 74.0523,
+  "model": "naive"
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2028-29",
+  "central": 63.95,
+  "low80": 58.0515,
+  "high80": 75.7517,
+  "model": "naive"
+ },
+ {
+  "entity": "SMP",
+  "fy": "FY2029-30",
+  "central": 63.95,
+  "low80": 57.3922,
+  "high80": 77.2812,
+  "model": "naive"
+ }
+]

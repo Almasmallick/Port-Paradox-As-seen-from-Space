@@ -1,0 +1,98 @@
+[
+ {
+  "line": "Surplus brought forward from operating section",
+  "fy2024_25": "1359.49",
+  "fy2023_24": "1248.82",
+  "source": "S41 P&L printed p12 (PDF p16)",
+  "value_type": "reported",
+  "note": "Operating income less operating expenditure as presented"
+ },
+ {
+  "line": "Operating expenditure (typewise total)",
+  "fy2024_25": "1101.27",
+  "fy2023_24": "1035.52",
+  "source": "S41 printed p14 (PDF p18)",
+  "value_type": "reported",
+  "note": "Includes salaries 526.95, depreciation 73.50, maintenance dredging 86.02"
+ },
+ {
+  "line": "Add: finance & miscellaneous income",
+  "fy2024_25": "370.07",
+  "fy2023_24": "273.18",
+  "source": "S41 printed p12 (PDF p16)",
+  "value_type": "reported",
+  "note": "Incl. prior-period income 238.48, interest on reserve investments 81.72"
+ },
+ {
+  "line": "Less: finance & misc. expenditure (Schedule XII total)",
+  "fy2024_25": "2761.29",
+  "fy2023_24": "1772.13",
+  "source": "S41 printed p12, Sched. XII printed p31 (PDF p16, p37)",
+  "value_type": "reported",
+  "note": "P&L shows 2136.52 + pension provision 600.00 + gratuity provision 24.77; FY2023-24 Schedule XII prints 1772.15 vs P&L 1772.13"
+ },
+ {
+  "line": "  of which contribution to pension fund",
+  "fy2024_25": "2176.50",
+  "fy2023_24": "1579.30",
+  "source": "S41 Sched. XII printed p31 (PDF p37)",
+  "value_type": "reported",
+  "note": "Includes the 600.00 provision shown separately on the P&L (inferred from totals reconciling)"
+ },
+ {
+  "line": "  of which contribution to group gratuity fund",
+  "fy2024_25": "317.21",
+  "fy2023_24": "121.75",
+  "source": "S41 Sched. XII printed p31",
+  "value_type": "reported",
+  "note": "Includes 24.77 provision (inferred)"
+ },
+ {
+  "line": "  of which prior-period items (depreciation, rectification, refunds, wage arrears)",
+  "fy2024_25": "203.64",
+  "fy2023_24": "51.72",
+  "source": "S41 Sched. XII printed p31",
+  "value_type": "calculated (sum of reported lines)",
+  "note": "32.20 + 154.57 + 1.63 + 15.24 (FY2023-24: 0.09 + 39.69 + 1.29 + 10.65)"
+ },
+ {
+  "line": "  of which other (insurance, capital-disposal transfer, bank charges, others)",
+  "fy2024_25": "63.94",
+  "fy2023_24": "19.38",
+  "source": "S41 Sched. XII printed p31",
+  "value_type": "calculated (sum of reported lines)",
+  "note": "14.54 + 3.53 + 0.03 + 45.84. No interest-on-borrowings line exists in Schedule XII"
+ },
+ {
+  "line": "Surplus / (deficit) before tax",
+  "fy2024_25": "-1031.73",
+  "fy2023_24": "-250.13",
+  "source": "S41 printed p12, p13, p15 (PDF p16, p17, p19)",
+  "value_type": "reported",
+  "note": "Reconciles: 1359.49 + 370.07 - 2761.29 = -1031.73"
+ },
+ {
+  "line": "Retirement-benefit charges as multiple of operating surplus",
+  "fy2024_25": "1.83x",
+  "fy2023_24": "1.36x",
+  "source": "calculated",
+  "value_type": "calculated",
+  "note": "(2176.50 + 317.21) / 1359.49; (1579.30 + 121.75) / 1248.82"
+ },
+ {
+  "line": "Profit after tax (after deferred-tax credit)",
+  "fy2024_25": "-900.01",
+  "fy2023_24": "209.46",
+  "source": "S41 printed p13 (PDF p17)",
+  "value_type": "reported",
+  "note": "FY2023-24 positive only because of a 459.59 deferred-tax credit"
+ },
+ {
+  "line": "Pension liability per actuarial valuation vs fund balance (31 Mar 2025)",
+  "fy2024_25": "13061.43 vs 11742.17",
+  "fy2023_24": null,
+  "source": "S41 Audit comment B.1, printed p84 (PDF p90)",
+  "value_type": "reported (audit)",
+  "note": "Audit: under-provision of 905.95 cr across pension, gratuity and leave funds, flagged since 2012-13; management reply puts shortfall at 678.43 cr"
+ }
+]
